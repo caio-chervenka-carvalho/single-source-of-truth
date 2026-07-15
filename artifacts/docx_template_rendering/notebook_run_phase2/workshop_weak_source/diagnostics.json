@@ -1,0 +1,54 @@
+{
+  "run_id": "c17ff601-91d6-4bb9-8574-dbcb94b88017",
+  "generated_at": "2026-07-15T14:23:57.232056+00:00",
+  "module_version": "docx_template_rendering.v1",
+  "schema_version": "docx_template_rendering_manifest.v1",
+  "source_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process",
+  "template_path": "src/modules/l4_taxonomy/template/failed_level_4_taxonomy_template.docx",
+  "output_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/workshop_weak_source",
+  "rendering_status": "completed",
+  "normalized_l4_input_count": 0,
+  "generated_docx_count": 1,
+  "failure_docx_generated": true,
+  "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_c17ff601-91d6-4bb9-8574-dbcb94b88017_rfszdo8r",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/workshop_weak_source/manifest.json",
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/workshop_weak_source/diagnostics.json",
+  "diagnostics": {
+    "template_warnings": [
+      "{{introduction_purpose}} is split across runs at body.paragraph[3].",
+      "{{failure_reason}} is split across runs at body.paragraph[6].",
+      "{{sub_process_general_concepts}} is split across runs at body.paragraph[9]."
+    ],
+    "input_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process",
+    "output_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/workshop_weak_source",
+    "template_path": "src/modules/l4_taxonomy/template/failed_level_4_taxonomy_template.docx",
+    "normalized_l4_files": [],
+    "document_diagnostics": [
+      {
+        "input_json_path": null,
+        "l4_document_id": null,
+        "candidate_id": null,
+        "l4_title": "L4 Document Not Generated",
+        "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/workshop_weak_source/failed_BSR – Control 2 & CRP Process.docx",
+        "rendered_page_count": null,
+        "validation_status": "passed",
+        "render_smoke_status": "skipped",
+        "failure_document": true,
+        "failure_reasons": [
+          "Candidate plan status is no_plan; no normalized L4 generated.",
+          "Candidate is not eligible for normalized L4 generation: no_plan.",
+          "Executable procedural step sequence",
+          "Supported L4 generation scope",
+          "Generation status: empty"
+        ],
+        "warnings": [
+          "LibreOffice soffice executable was not found."
+        ],
+        "errors": []
+      }
+    ],
+    "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_c17ff601-91d6-4bb9-8574-dbcb94b88017_rfszdo8r",
+    "upstream_manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/manifest.json",
+    "upstream_diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/diagnostics.json"
+  }
+}

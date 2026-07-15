@@ -1,0 +1,400 @@
+--- PAGE 1 ---
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows the Cargill corporate logo, indicating the document is likely branded by or associated with Cargill and may relate to the company�s business operations, internal materials, supplier/customer communications, or corporate documentation. The presence of a standalone brand mark suggests the image is functioning primarily as a company identifier rather than conveying process details, but it provides useful context that the surrounding document is likely connected to the agriculture, food, commodities, supply chain, or industrial products domain in which Cargill operates.
+Image hints: Cargill, corporate branding, agribusiness, food industry, commodities
+
+
+Record-to-Report (RTR)
+
+Job Aid
+
+Title:
+CFIN Business Validation Report  – ZFIN60
+
+Version History
+
+Effective Date
+Version
+
+Version
+Description
+Author
+
+#
+
+June 2023
+0.0
+Initial Version
+Debapriyo Das, Business Analyst
+Hari Babu Kunchala CFIN Business Analyst
+Kristina Dimitrova RTR Process Expert
+Anna Tzerovska, RTR GPO Process Architect
+
+Table of Contents
+
+Purpose ............................................................................................................................................................................................... 2
+
+Business Condition ............................................................................................................................................................................. 2
+
+App Name ........................................................................................................................................................................................... 2
+
+CFIN Roles ........................................................................................................................................................................................... 2
+
+Process for Executing the Business Validation report ZFIN60 ............................................................................................................ 2
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 1 of 6
+
+--- PAGE 2 ---
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image displays the Cargill corporate logo, indicating the document is likely associated with Cargill branding, corporate communications, supplier or customer materials, or internal business documentation from the agribusiness, food, commodities, or supply chain domain. This suggests the content may relate to a Cargill business unit, operational process, policy, or system used within the company�s agriculture, trading, food production, or logistics environment.
+Image hints: Cargill, corporate branding, agribusiness, food industry, commodities, supply chain
+
+
+Business Validation Report – ZFIN60
+
+Purpose
+
+The purpose of this job aid is to understand how to use the Business Validation Report ZFIN60 app to review and validate data
+replicated in Central Finance (CFIN) from source SAP instances in preparation for using CFIN data for financial reporting purposes
+and the extract submission to the consolidation system.
+
+Business Condition
+
+CFIN (i.e. target system) replicates data from the SAP TCX instances (i.e. source system) on a real time basis and this
+report enables Reporting Analysts to compare G/L data in CFIN to G/L data from the source system by Company Code,
+Profit center, Trading Partner, Partner Profit Center, Functional Area, Cost Center in company code currency and group
+currency.
+
+App Name
+
+•  Business Validation Report ZFIN60
+
+CFIN Roles
+
+•
+Reporting Analyst
+•
+Global Reporting Analyst
+
+Process for Executing the Business Validation Report ZFIN60
+
+For general navigation, please refer to the Navigation Basic Features and Navigation Quick Tips courses and articles as part of
+the  Central Finance Overview Central Finance (CFIN) | Pathway | Degreed.
+
+The following steps guide you to execute the report:
+
+1. Login to CFIN. Access to the Business Validation Report ZFIN60 is enabled through the Reporting Analyst role.
+
+2. When accessing for the first time, there are a couple of options:
+
+Click Business Validation Report ZFIN60 on the Home page under the Reporting Analyst role.
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 2 of 6
+
+--- PAGE 3 ---
+
+Business Validation Report – ZFIN60
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be a screenshot of an SAP Fiori-style home screen for a user role labeled "Reporting Analyst," showing a tile-based menu of finance and controlling applications. Visible tiles include Business Partner Financial Overview, Display Customer Balances, Display Customer List, Payment Statistics in the Last 90 Days, Manage Customer Line Items, Cost Centers Plan/Actual, Working Capital Report, Cost Centers Actuals, SG&A Report, Offset PPM Accounting Reconciliation, and a highlighted Business Validation Report (ZFIN60). The screen suggests a finance reporting and analysis workspace used by accounting, controlling, or shared services teams to review customer balances, cost center performance, working capital, reconciliations, and business validation activities within SAP.
+Image hints: SAP, Fiori, reporting analyst, finance, accounting, controlling, business validation, cost centers
+
+
+Use the search function
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image appears to show an SAP Fiori-style enterprise reporting portal used by a Reporting Analyst, with tile-based navigation to finance and controlling reports such as Business Partner Financial Overview, Display Customer Balances, Cost Centers Plan/Actual, Working Capital Report, SG&A Report, P&L Plan/Actual, currency exchange rates, and offset PPM accounting reconciliation. A highlighted tile and browser label indicate a �Business Validation Report - ZFIN60,� suggesting the screen is part of a finance reporting, validation, or month-end control process within an ERP environment. The presence of customer, cost center, reconciliation, and planning/actual comparison functions suggests this document is likely related to SAP finance reporting, management accounting, or business validation procedures used by finance, controlling, or reporting support teams.
+Image hints: SAP, Fiori, finance, reporting, controlling, ERP, business validation, ZFIN60
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image appears to be a nearly solid black or blank frame with no readable interface elements, text, diagrams, or identifiable business content visible. It does not provide enough visual detail to infer a specific process, team, system, or domain, and may represent a missing, redacted, corrupted, or placeholder image extracted from the source document rather than an actual business screenshot or figure.
+Image hints: blank image, redacted, missing visual, placeholder
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The extracted image appears to contain no discernible visual content and looks like a nearly solid black or blank area, providing no identifiable business interface, chart, workflow, document text, or branding. It does not suggest a specific function, process, team, system, or domain, and is likely a placeholder, redacted region, or non-informative image segment within the source document.
+Image hints: blank image, redacted, non-informative, placeholder
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, interface elements, chart structure, or document layout visible. It does not clearly suggest a specific process, team, system, or domain, and may be an empty, corrupted, or heavily cropped image extract rather than a meaningful screenshot or document figure. As a result, it provides little contextual value for identifying whether the source document relates to operations, finance, HR, IT, reporting, or another business function.
+Image hints: unreadable, no visible content, cropped image, insufficient context
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The provided image appears to be essentially blank or fully black with no discernible text, interface elements, figures, or business content visible. It does not provide usable visual evidence of a specific business process, system, team, workflow, reporting portal, or document type, so the surrounding document context would need to determine its relevance.
+Image hints: blank image, no visible content, unclassifiable
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image contains only a small solid black shape on an otherwise blank background, with no visible interface elements, text, business content, or identifiable document structure. It does not appear to show a screenshot, workflow, report, form, or system screen, so it provides no clear indication of a business process, team, function, or domain and is likely an uninformative artifact or cropped fragment rather than meaningful document content.
+Image hints: artifact, cropped fragment, no readable content, non-informative
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image appears to be a solid black rectangular area with no visible text, interface elements, graphics, or identifiable business content. It does not show a readable screenshot, document page, workflow, dashboard, or system screen, so it provides no clear indication of a specific business function, process, team, application, or domain. This suggests the source extraction may be blank, obscured, or missing visual content, and it offers little contextual value for determining the document�s subject matter.
+Image hints: blank image, no visible content, unreadable, missing visual context
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The visible content appears to be a nearly solid black image with no discernible business interface, text, chart, workflow, document structure, or recognizable object, so it does not provide meaningful operational or domain-specific context. It does not suggest a particular business process, team, system, or function, and may represent a blank, obscured, corrupted, or improperly extracted image from the source document.
+Image hints: blank image, no visible content, unreadable, unknown
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image appears to be almost entirely black or blank, with no discernible interface elements, text, figures, workflow steps, branding, or business content visible. It does not provide enough visual evidence to infer a specific business process, team, system, document type, or domain, and therefore suggests the source page may be a placeholder, divider, redacted page, or an extraction artifact rather than a meaningful operational screenshot or document section.
+Image hints: blank page, redacted, placeholder, extraction artifact, no visible content
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The extracted image contains no discernible business content and appears to be entirely black or blank, with no visible interface elements, text, diagrams, tables, or process indicators. It does not suggest a specific business function, system, team, or operational workflow, and is likely either a placeholder, a failed image extraction, or a non-informative separator graphic within the source document.
+Image hints: blank image, no visible content, placeholder, non-informative
+
+
+Hint:
+
+Use the App Finder functionality and add Balance Validation Report
+
+Z
+
+FIN
+
+60
+
+to My Home/
+
+Favorites
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The visual contains only a very small, solid black shape on an otherwise blank background and does not present readable text, interface elements, charts, tables, or recognizable business content. It does not appear to show a business system screen, workflow, report, or document page, so the image provides little domain or process context and may be an artifact, cropped fragment, or non-informative graphic extracted from the source document.
+Image hints: non-informative image, artifact, cropped fragment, no business context
+
+
+–
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP Fiori home or favorites screen configured for Record-to-Report activities, showing tiles and navigation for a G/L Consolidations Processor along with role-based areas such as RTR Accounting Analyst Persona, RTR Accounting Supervisor Persona, and RTR IT Support Display. Visible options like "Extract for FC10" and "FR Line Balance Sheet and Income" suggest a finance close and consolidation process, likely related to general ledger consolidation, financial reporting, and balance sheet/income statement extraction within an enterprise ERP environment. The user menu and app navigation indicate this is likely a system access or process entry page used by finance or accounting teams to launch consolidation and reporting tasks.
+Image hints: SAP, Fiori, finance, record-to-report, general ledger, consolidation, financial reporting, ERP
+
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 3 of 6
+
+--- PAGE 4 ---
+
+Business Validation Report – ZFIN60
+
+3. Fields for selection to compare GL data between source system and CFIN for selected RU(s)
+
+•
+Source Logical System
+List of Source logical system is as per below:
+
+Source SAP   Logical System
+TCL
+PSFCLNT100
+TCE
+CCPCLNT200
+TCG
+GSPCLNT100
+TC2
+PW1CLNT100
+TCC
+CEPCLNT100
+TCD
+EDPCLNT100
+TCA
+PSACLNT300
+TC1
+PEPCLNT100
+
+•
+Fiscal Year- select current FY
+•
+Ledger – 0L (if required can select and review L2 data)
+•
+Company Code - select the company code of the selected RU(s)
+•
+Period Range- select current period for the validation exercise (see below example- validating only period 5).
+Previous periods are expected to be validated and not have any variances. If required can select a range.
+•
+Profit Center- select the respective profit centers for the selected RU(s)
+•
+G/L Account Number, Partner Profit center, trading partner- keep those fields blank to review data for
+preparation for extract submission to consolidation system. If required to review data for a particular G/L account,
+Partner Profit center or trading partner on an ad hoc basis fill in the respective desired selection.
+•
+Detailed report box- check it
+•
+AIF logic and Send account - not applicable, keep them blank.
+•
+Cost center- If validation is needed for cost Center, check Cost center box and select cost centers in Cost center
+field to narrow down selection as required
+
+Once selections are completed hit the Execute button.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image appears to be a screenshot of an ERP or financial reporting portal showing a parameter entry screen labeled "Fields for Selection" for running a general ledger or chart-of-accounts report. Visible fields include Chart of Accounts, Source Logical System, Fiscal Year, Ledger, Company Code, Period Range, G/L Account Number, Profit Center, Partner Profit Center, Trading Partner, Functional Area, and Cost Center, along with checkboxes such as Detailed Report, A/F Logic, Send Account, and Cost Center. Red callout annotations indicate this is likely a job aid or process guide instructing users to check the detailed report option and then press the execute button after prompts are filled in. The content strongly suggests a finance or accounting reporting procedure, likely used by controllership, accounting operations, or SAP/ERP users to generate ledger-based financial reports.
+Image hints: finance, accounting, ERP, general ledger, financial reporting, SAP, job aid, report execution
+
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 4 of 6
+
+--- PAGE 5 ---
+
+Business Validation Report – ZFIN60
+
+4. Once report is run, review the last two columns for any differences between source system (TCX) and CFIN.
+
+•
+Actual_HSL shows difference in company code currency.
+•
+Actual KSL shows difference in group currency.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 from source logic system PSACLNT300. The top section lists report filters such as GL account, profit center, partner profit center, trading partner, functional area, and cost center, many marked as having no filter applied, which suggests a broad finance reconciliation or accounting analysis view. The lower section is a transactional-style table with columns for company code, GL account, profit center, partner/trading partner fields, transaction indicators, and multiple HSL/KSL source, target, difference, and actual amount fields, indicating comparison or validation of financial balances, likely related to general ledger reporting, intercompany accounting, or SAP S/4HANA finance controls and reconciliation processes used by accounting or controlling teams.
+Image hints: finance, ERP, general ledger, company code 1141, fiscal year 2024, SAP, accounting reconciliation, controlling
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The extracted image area appears to be entirely black or blank, with no visible text, interface elements, graphics, or business content that would indicate a specific process, system, team, or domain. It does not provide recognizable evidence of a screenshot, workflow, reporting view, form, or document page, so it is likely a non-informative image segment, separator, redacted region, or failed extraction rather than meaningful business material.
+Image hints: blank image, non-informative, redacted or failed extraction, no visible business content
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image appears to be essentially blank or fully black, with no readable text, interface elements, diagrams, tables, or identifiable business content visible. It does not provide enough visual evidence to infer a specific business process, system, team, domain, or document type, and therefore suggests either a missing image, a redacted page region, or an extraction artifact rather than meaningful document content.
+Image hints: blank image, redacted content, extraction artifact, no visible business context
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The image appears to be a very dark or blank graphic with no legible business content, interface elements, text, or identifiable objects visible. It does not clearly show a screenshot, process diagram, dashboard, document page, or operational workflow, so it provides little evidence about the underlying business function, system, team, or domain and may represent a missing, corrupted, or intentionally blank visual placeholder within the document.
+Image hints: blank image, no visible content, placeholder, unreadable
+
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The visible content appears to be a very dark or blank image with no discernible interface elements, text, diagram structure, or business objects. It does not provide identifiable evidence of a specific process, system, team, or domain, and therefore suggests either a missing image, a rendering issue, or a redacted/empty document segment rather than a usable business screenshot or workflow artifact.
+Image hints: blank image, unreadable, missing content, redacted or rendering issue
+
+
+Additional
+
+Column
+
+Names and
+
+Explanations
+
+Column Name
+Explanation
+Column Name
+Explanation
+
+HSL#_SRC
+Value in Company code currency of source
+TCX
+
+KSL#_SRC
+Value in Group currency of source TCX
+
+HSL#_TRG
+Value in Company code currency in CFIN
+KSL#_TRG
+Value in Group currency in CFIN
+
+HSL#_DIFF
+Difference of above in Local currency
+KSL#_DIFF
+Difference of above in Group currency
+
+SRC_CUM_HSL
+Cum Value in Company code currency of
+source TCX
+
+SRC_CUM_KSL
+Cum Value in Group currency of source
+TCX
+
+TRG_CUM_HSL
+Cum Value in Company code currency in
+CFIN.
+
+TRG_CUM_KSL
+Cum Value in Group currency in CFIN.
+
+CUM_DIFF_HSL
+Difference of above in Local currency
+CUM_DIFF_KSL
+Difference of above in Group currency
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 5 of 6
+
+--- PAGE 6 ---
+
+Business Validation Report – ZFIN60
+
+SR_HSL
+Manual Journal entry in CIFIN in LOC
+SR_KSL
+Manual Journal entry in CIFIN in Group
+Currency
+
+Actual_HSL_DIFF  Final difference between source & CIFIN in
+
+Actual_KSL_DIFF  Final difference between source & CIFIN in
+
+Group currency
+
+LOC
+
+5. Identify differences in company code and group currency:
+
+•
+Download the report in spreadsheet format.
+•
+Filter in Actual_HSL_DiFF column to identify differences in company code currency (all values different from
+0)
+•
+Filter in Actual_KSL_DiFF column to identify differences in group currency (all values different from 0)
+
+[IMAGE BLOCK]
+Image type: table
+Image description: The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit Center, Part Profit Center, Functional, Trading Partner, Transaction Type, and mapping and variance fields including SR_HSL, SR_KSL, ACTUAL_HSL_DIFF, and ACTUAL_KSL_DIFF. The visible rows show company code 1141, multiple general ledger accounts, profit centers like C0359 and C0360, and transaction type Z02, along with positive and negative difference amounts, suggesting this is likely a finance reporting or accounting control file used to analyze posting differences, mapping gaps, intercompany activity, or profit center allocation issues in an SAP or similar ERP environment.
+Image hints: finance, accounting, ERP, SAP, GL account, profit center, reconciliation, variance analysis
+
+
+© Copyright Cargill, Incorporated 2022. All rights reserved.
+
+Page 6 of 6

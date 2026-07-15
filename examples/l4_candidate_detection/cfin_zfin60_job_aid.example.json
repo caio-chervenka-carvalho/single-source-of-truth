@@ -1,0 +1,242 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "contract_example",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": {
+    "primary_role": "single_l4",
+    "roles": [
+      "single_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.92,
+      "label": "high",
+      "rationale": "Document presents as a single procedural job aid."
+    },
+    "evidence_ids": [
+      "zfin60-purpose",
+      "zfin60-app-name"
+    ],
+    "notes": [
+      "Document presents as a single procedural job aid."
+    ]
+  },
+  "detected_candidates": [
+    {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "candidate_title": "Execute Business Validation Report ZFIN60",
+      "process_name": "Business Validation Report ZFIN60 execution and variance review",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "ZFIN60",
+        "reference_type": "report",
+        "role": "primary",
+        "description": "Business Validation Report used to compare source TCX and CFIN data."
+      },
+      "supporting_t_codes_or_apps": [
+        {
+          "name": "CFIN",
+          "reference_type": "system",
+          "role": "supporting",
+          "description": "Central Finance target system where the report is executed."
+        }
+      ],
+      "business_domain": "Record-to-Report / Finance Reporting",
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "zfin60-purpose",
+          "evidence_type": "text_span",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 61,
+          "line_end": 65,
+          "heading": "Purpose",
+          "text_snippet": "Use the Business Validation Report ZFIN60 app to review and validate CFIN data.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "zfin60-app-name",
+          "evidence_type": "bullet_list",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 74,
+          "line_end": 76,
+          "heading": "App Name",
+          "text_snippet": "Business Validation Report ZFIN60",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "zfin60-login-step",
+          "evidence_type": "numbered_step",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 85,
+          "line_end": 92,
+          "heading": "Process for Executing the Business Validation Report ZFIN60",
+          "text_snippet": "Login to CFIN. Access is enabled through the Reporting Analyst role.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "zfin60-navigation-screenshot",
+          "evidence_type": "image_description",
+          "page_number": 3,
+          "source_unit_id": "page-3",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Business Validation Report - ZFIN60 navigation",
+          "text_snippet": null,
+          "image_id": "image_004",
+          "image_placeholder": "{{image_004}}",
+          "image_description": "SAP Fiori home screen with the Business Validation Report ZFIN60 tile.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "zfin60-selection-fields",
+          "evidence_type": "bullet_list",
+          "page_number": 4,
+          "source_unit_id": "page-4",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Fields for selection to compare GL data",
+          "text_snippet": "Source Logical System, fiscal year, ledger, company code, period range, profit center, and detailed report selections are described.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "zfin60-difference-review-table",
+          "evidence_type": "table",
+          "page_number": 6,
+          "source_unit_id": "page-6",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Identify differences in company code and group currency",
+          "text_snippet": "Download the report and filter Actual_HSL_DIFF and Actual_KSL_DIFF for non-zero values.",
+          "image_id": "image_022",
+          "image_placeholder": "{{image_022}}",
+          "image_description": null,
+          "table_reference": "ZFIN60 variance spreadsheet columns",
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source is a clean job aid with purpose, app name, roles, execution steps, screenshots, field guidance, and variance-review instructions.",
+      "procedural_strength": {
+        "score": 0.94,
+        "label": "very_high",
+        "rationale": "Numbered steps and field-level report guidance are present."
+      },
+      "confidence": {
+        "score": 0.93,
+        "label": "very_high",
+        "rationale": "Single primary report is strongly supported by the document."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "high",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 2,
+          "end_page": 6,
+          "included_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "zfin60-purpose",
+          "end_evidence_id": "zfin60-difference-review-table",
+          "rationale": "Pages 2-6 contain the complete ZFIN60 procedure.",
+          "confidence": {
+            "score": 0.9,
+            "label": "high",
+            "rationale": "Pages 2-6 contain the complete ZFIN60 procedure."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    }
+  ],
+  "rejected_candidates": [],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [],
+  "confidence_summary": {
+    "score": 0.92,
+    "label": "high",
+    "rationale": "One strong primary L4 candidate is supported by procedural evidence."
+  },
+  "traceability_summary": {
+    "candidate_count": 1,
+    "generatable_candidate_count": 1,
+    "rejected_candidate_count": 0,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 6,
+    "pages_with_evidence_count": 4,
+    "image_evidence_count": 2,
+    "table_evidence_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Example output uses representative extracted pages and source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pdf",
+    "page_count": 6,
+    "processed_text_path": "temp/CFIN ZFIN60 job Aid/Processed/text.txt",
+    "processed_images_dir": "temp/CFIN ZFIN60 job Aid/Processed/images",
+    "source_document_id": "CFIN ZFIN60 job Aid",
+    "source_schema_version": null,
+    "notes": []
+  }
+}

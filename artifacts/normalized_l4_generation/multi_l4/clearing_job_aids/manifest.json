@@ -1,0 +1,164 @@
+{
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "generation_status": "completed",
+  "generated_l4_count": 4,
+  "generated_l4_documents": [
+    {
+      "candidate_id": "clearing-automatic-f13",
+      "l4_document_id": "l4-clearing-automatic-f13",
+      "output_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/run_automatic_clearing_with_f_13.normalized_l4.json",
+      "document_status": "ready_for_docx"
+    },
+    {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "l4_document_id": "l4-clearing-assignment-correction-fb02",
+      "output_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/correct_assignment_fields_with_fb02.normalized_l4.json",
+      "document_status": "ready_for_docx"
+    },
+    {
+      "candidate_id": "clearing-manual-gl-f03",
+      "l4_document_id": "l4-clearing-manual-gl-f03",
+      "output_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manually_clear_g_l_open_items_with_f_03.normalized_l4.json",
+      "document_status": "ready_for_docx"
+    },
+    {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "l4_document_id": "l4-clearing-charge-off-write-off-difference",
+      "output_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/charge_off_or_write_off_clearing_differences.normalized_l4.json",
+      "document_status": "ready_for_docx"
+    }
+  ],
+  "blocked_candidates": [],
+  "skipped_candidates": [
+    {
+      "candidate_id": "clearing-fagll03-investigation-support",
+      "generation_plan_id": null,
+      "reason": "Candidate plan status is no_plan; no normalized L4 generated.",
+      "review_flags": [
+        {
+          "code": "human_review_required",
+          "severity": "warning",
+          "message": "Candidate is not eligible for normalized L4 generation: no_plan.",
+          "candidate_id": "clearing-fagll03-investigation-support",
+          "affected_section": null,
+          "source_evidence": null,
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Executable procedural step sequence",
+          "candidate_id": "clearing-fagll03-investigation-support",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              7
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Supported L4 generation scope",
+          "candidate_id": "clearing-fagll03-investigation-support",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              7
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        }
+      ]
+    },
+    {
+      "candidate_id": "clearing-fbb1-journal-support",
+      "generation_plan_id": null,
+      "reason": "Candidate plan status is no_plan; no normalized L4 generated.",
+      "review_flags": [
+        {
+          "code": "human_review_required",
+          "severity": "warning",
+          "message": "Candidate is not eligible for normalized L4 generation: no_plan.",
+          "candidate_id": "clearing-fbb1-journal-support",
+          "affected_section": null,
+          "source_evidence": null,
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Executable procedural step sequence",
+          "candidate_id": "clearing-fbb1-journal-support",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              7
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Supported L4 generation scope",
+          "candidate_id": "clearing-fbb1-journal-support",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              7
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "diagnostics_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/diagnostics.json",
+  "manifest_path": "artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manifest.json",
+  "metadata": {
+    "planning_status": "completed",
+    "document_role": "multi_l4",
+    "input_fingerprint": "97e2165a1a5dc843dfd093912dbcebeea631521813a06b37b10436c3bc668d09",
+    "ai_attempted": true,
+    "ai_model_name": "gpt-5.5"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "run_id": "b82db6ac-89f8-4a5f-b0db-9c758565d1c7",
+  "generated_at": "2026-07-15T14:23:57.212905+00:00",
+  "module_version": "docx_template_rendering.v1",
+  "schema_version": "docx_template_rendering_manifest.v1",
+  "source_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck",
+  "template_path": "src/modules/l4_taxonomy/template/level_4_taxonomy_template.docx",
+  "output_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference",
+  "rendering_status": "completed",
+  "normalized_l4_input_count": 2,
+  "generated_docx_count": 2,
+  "failure_docx_generated": false,
+  "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_b82db6ac-89f8-4a5f-b0db-9c758565d1c7_egrb067t",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference/manifest.json",
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference/diagnostics.json",
+  "diagnostics": {
+    "template_warnings": [
+      "{{introduction_purpose}} is split across runs at body.paragraph[3].",
+      "{{sub_process_general_concepts}} is split across runs at body.paragraph[6].",
+      "{{exceptions_and_troubleshooting}} is split across runs at body.paragraph[12].",
+      "{{Appendix}} is split across runs at body.paragraph[15]."
+    ],
+    "input_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck",
+    "output_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference",
+    "template_path": "src/modules/l4_taxonomy/template/level_4_taxonomy_template.docx",
+    "normalized_l4_files": [
+      "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_account_usage_guidance.normalized_l4.json",
+      "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_reconciliation_responsibilities.normalized_l4.json"
+    ],
+    "document_diagnostics": [
+      {
+        "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_account_usage_guidance.normalized_l4.json",
+        "l4_document_id": "l4-a100-account-usage-guidance-reference",
+        "candidate_id": "a100-account-usage-guidance-reference",
+        "l4_title": "A100 Account Usage Guidance",
+        "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference/A100 Account Usage Guidance.docx",
+        "rendered_page_count": null,
+        "validation_status": "passed",
+        "render_smoke_status": "skipped",
+        "failure_document": false,
+        "failure_reasons": [],
+        "warnings": [
+          "LibreOffice soffice executable was not found."
+        ],
+        "errors": []
+      },
+      {
+        "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_reconciliation_responsibilities.normalized_l4.json",
+        "l4_document_id": "l4-a100-reconciliation-responsibilities-reference",
+        "candidate_id": "a100-reconciliation-responsibilities-reference",
+        "l4_title": "A100 Reconciliation Responsibilities",
+        "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/training_reference/A100 Reconciliation Responsibilities.docx",
+        "rendered_page_count": null,
+        "validation_status": "passed",
+        "render_smoke_status": "skipped",
+        "failure_document": false,
+        "failure_reasons": [],
+        "warnings": [
+          "LibreOffice soffice executable was not found."
+        ],
+        "errors": []
+      }
+    ],
+    "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_b82db6ac-89f8-4a5f-b0db-9c758565d1c7_egrb067t",
+    "upstream_manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/manifest.json",
+    "upstream_diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/training_reference/a100_slide_deck/diagnostics.json"
+  }
+}

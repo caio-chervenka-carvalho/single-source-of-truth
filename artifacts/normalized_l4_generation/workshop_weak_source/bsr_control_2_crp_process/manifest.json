@@ -1,0 +1,86 @@
+{
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "generation_status": "empty",
+  "generated_l4_count": 0,
+  "generated_l4_documents": [],
+  "blocked_candidates": [],
+  "skipped_candidates": [
+    {
+      "candidate_id": "bsr-crp-process-overview",
+      "generation_plan_id": null,
+      "reason": "Candidate plan status is no_plan; no normalized L4 generated.",
+      "review_flags": [
+        {
+          "code": "human_review_required",
+          "severity": "warning",
+          "message": "Candidate is not eligible for normalized L4 generation: no_plan.",
+          "candidate_id": "bsr-crp-process-overview",
+          "affected_section": null,
+          "source_evidence": null,
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Executable procedural step sequence",
+          "candidate_id": "bsr-crp-process-overview",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              1,
+              5,
+              6,
+              9
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        },
+        {
+          "code": "missing_required_information",
+          "severity": "error",
+          "message": "Supported L4 generation scope",
+          "candidate_id": "bsr-crp-process-overview",
+          "affected_section": null,
+          "source_evidence": {
+            "source_pages": [
+              1,
+              5,
+              6,
+              9
+            ],
+            "source_unit_ids": [],
+            "text_span_ids": [],
+            "evidence_ids": [],
+            "boundary_range_ids": [],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": null,
+          "recommended_action": "Review upstream plan and source evidence before generating this L4."
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "diagnostics_path": "artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/diagnostics.json",
+  "manifest_path": "artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/manifest.json",
+  "metadata": {
+    "planning_status": "requires_review",
+    "document_role": "workshop_weak_source",
+    "input_fingerprint": "35735257bb59e0b557ecd95fd9725a068561a95923ff19921f51aab7c499c6fb",
+    "ai_attempted": false,
+    "ai_model_name": "gpt-5.5"
+  }
+}

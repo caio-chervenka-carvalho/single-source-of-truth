@@ -1,0 +1,1270 @@
+{
+  "$defs": {
+    "BoundaryDiagnostics": {
+      "additionalProperties": false,
+      "description": "Non-secret diagnostics preserved inside the strict result.",
+      "properties": {
+        "ai_attempted": {
+          "title": "Ai Attempted",
+          "type": "boolean"
+        },
+        "validation_error_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Validation Error Count",
+          "type": "integer"
+        },
+        "repair_attempt_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Repair Attempt Count",
+          "type": "integer"
+        },
+        "fallback_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fallback Reason"
+        },
+        "analyzed_page_count": {
+          "minimum": 0,
+          "title": "Analyzed Page Count",
+          "type": "integer"
+        },
+        "input_validation_notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Validation Notes",
+          "type": "array"
+        },
+        "reconciliation_notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reconciliation Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ai_attempted",
+        "analyzed_page_count"
+      ],
+      "title": "BoundaryDiagnostics",
+      "type": "object"
+    },
+    "BoundaryRangeType": {
+      "description": "Semantic type of a boundary range.",
+      "enum": [
+        "core",
+        "support",
+        "shared",
+        "excluded",
+        "transition",
+        "unresolved"
+      ],
+      "title": "BoundaryRangeType",
+      "type": "string"
+    },
+    "BoundaryTraceabilitySummary": {
+      "additionalProperties": false,
+      "description": "Traceability coverage summary for boundary-stage output.",
+      "properties": {
+        "candidate_resolution_count": {
+          "minimum": 0,
+          "title": "Candidate Resolution Count",
+          "type": "integer"
+        },
+        "confirmed_candidate_count": {
+          "minimum": 0,
+          "title": "Confirmed Candidate Count",
+          "type": "integer"
+        },
+        "review_required_candidate_count": {
+          "minimum": 0,
+          "title": "Review Required Candidate Count",
+          "type": "integer"
+        },
+        "rejected_candidate_count": {
+          "minimum": 0,
+          "title": "Rejected Candidate Count",
+          "type": "integer"
+        },
+        "relationship_count": {
+          "minimum": 0,
+          "title": "Relationship Count",
+          "type": "integer"
+        },
+        "page_assignment_count": {
+          "minimum": 0,
+          "title": "Page Assignment Count",
+          "type": "integer"
+        },
+        "unassigned_page_count": {
+          "minimum": 0,
+          "title": "Unassigned Page Count",
+          "type": "integer"
+        },
+        "pages_with_candidate_ownership_count": {
+          "minimum": 0,
+          "title": "Pages With Candidate Ownership Count",
+          "type": "integer"
+        },
+        "overlap_page_count": {
+          "minimum": 0,
+          "title": "Overlap Page Count",
+          "type": "integer"
+        },
+        "transition_page_count": {
+          "minimum": 0,
+          "title": "Transition Page Count",
+          "type": "integer"
+        },
+        "image_reference_count": {
+          "minimum": 0,
+          "title": "Image Reference Count",
+          "type": "integer"
+        },
+        "table_reference_count": {
+          "minimum": 0,
+          "title": "Table Reference Count",
+          "type": "integer"
+        },
+        "has_page_traceability": {
+          "title": "Has Page Traceability",
+          "type": "boolean"
+        },
+        "has_visual_traceability": {
+          "title": "Has Visual Traceability",
+          "type": "boolean"
+        },
+        "coverage_notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Coverage Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_resolution_count",
+        "confirmed_candidate_count",
+        "review_required_candidate_count",
+        "rejected_candidate_count",
+        "relationship_count",
+        "page_assignment_count",
+        "unassigned_page_count",
+        "pages_with_candidate_ownership_count",
+        "overlap_page_count",
+        "transition_page_count",
+        "image_reference_count",
+        "table_reference_count",
+        "has_page_traceability",
+        "has_visual_traceability"
+      ],
+      "title": "BoundaryTraceabilitySummary",
+      "type": "object"
+    },
+    "CandidateBoundaryResolution": {
+      "additionalProperties": false,
+      "description": "Final candidate resolution after primary/support and boundary analysis.",
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "candidate_title": {
+          "title": "Candidate Title",
+          "type": "string"
+        },
+        "upstream_candidate_type": {
+          "$ref": "#/$defs/CandidateType"
+        },
+        "candidate_status": {
+          "$ref": "#/$defs/CandidateResolutionStatus"
+        },
+        "should_generate_l4": {
+          "title": "Should Generate L4",
+          "type": "boolean"
+        },
+        "primary_process": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Primary Process"
+        },
+        "primary_t_code_or_app": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SystemReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "supporting_relationship_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Relationship Ids",
+          "type": "array"
+        },
+        "final_boundaries": {
+          "items": {
+            "$ref": "#/$defs/SourceBoundaryRange"
+          },
+          "title": "Final Boundaries",
+          "type": "array"
+        },
+        "core_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Core Pages",
+          "type": "array"
+        },
+        "support_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Support Pages",
+          "type": "array"
+        },
+        "shared_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Shared Pages",
+          "type": "array"
+        },
+        "excluded_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Excluded Pages",
+          "type": "array"
+        },
+        "transition_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Transition Pages",
+          "type": "array"
+        },
+        "unresolved_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Unresolved Pages",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore"
+        },
+        "review_flags": {
+          "items": {
+            "$ref": "#/$defs/ReviewFlag"
+          },
+          "title": "Review Flags",
+          "type": "array"
+        },
+        "resolution_notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Resolution Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "candidate_title",
+        "upstream_candidate_type",
+        "candidate_status",
+        "should_generate_l4",
+        "confidence"
+      ],
+      "title": "CandidateBoundaryResolution",
+      "type": "object"
+    },
+    "CandidateResolutionStatus": {
+      "description": "Candidate-level decision after primary/support and boundary analysis.",
+      "enum": [
+        "confirmed",
+        "downgraded",
+        "merged",
+        "split",
+        "rejected",
+        "requires_review"
+      ],
+      "title": "CandidateResolutionStatus",
+      "type": "string"
+    },
+    "CandidateType": {
+      "description": "Candidate or mention category.",
+      "enum": [
+        "primary_l4_candidate",
+        "supporting_process",
+        "reference_candidate",
+        "compound_candidate",
+        "rejected_candidate",
+        "non_l4_mention"
+      ],
+      "title": "CandidateType",
+      "type": "string"
+    },
+    "ConfidenceLabel": {
+      "description": "Qualitative confidence labels used with optional numeric scores.",
+      "enum": [
+        "very_high",
+        "high",
+        "medium",
+        "low",
+        "very_low",
+        "unknown"
+      ],
+      "title": "ConfidenceLabel",
+      "type": "string"
+    },
+    "ConfidenceScore": {
+      "additionalProperties": false,
+      "description": "Confidence score, label, and rationale for auditable decisions.",
+      "properties": {
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional numeric confidence score from 0.0 to 1.0.",
+          "title": "Score"
+        },
+        "label": {
+          "$ref": "#/$defs/ConfidenceLabel",
+          "description": "Qualitative confidence label."
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Short reason for the confidence.",
+          "title": "Rationale"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "title": "ConfidenceScore",
+      "type": "object"
+    },
+    "DecisionStatus": {
+      "description": "Status of a decision represented by an upstream or local contract record.",
+      "enum": [
+        "completed",
+        "ambiguous",
+        "abstained"
+      ],
+      "title": "DecisionStatus",
+      "type": "string"
+    },
+    "DocumentRole": {
+      "description": "Document-role categories consumed by candidate detection.",
+      "enum": [
+        "single_l4",
+        "multi_l4",
+        "training_reference",
+        "workshop_weak_source",
+        "unknown"
+      ],
+      "title": "DocumentRole",
+      "type": "string"
+    },
+    "DocumentRoleReference": {
+      "additionalProperties": false,
+      "description": "Reference to document-role classification consumed by candidate detection.",
+      "properties": {
+        "primary_role": {
+          "$ref": "#/$defs/DocumentRole",
+          "description": "Primary role assigned to the source document."
+        },
+        "roles": {
+          "description": "All applicable role labels for the source document.",
+          "items": {
+            "$ref": "#/$defs/DocumentRole"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "status": {
+          "$ref": "#/$defs/DecisionStatus",
+          "description": "Status of the document-role decision."
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in the document-role reference."
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs supporting the document-role reference.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "notes": {
+          "description": "Document-role notes.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "primary_role",
+        "status",
+        "confidence"
+      ],
+      "title": "DocumentRoleReference",
+      "type": "object"
+    },
+    "IssueSeverity": {
+      "description": "Severity for review flags and validation issues.",
+      "enum": [
+        "info",
+        "warning",
+        "error"
+      ],
+      "title": "IssueSeverity",
+      "type": "string"
+    },
+    "OutputStatus": {
+      "description": "Lifecycle status for a contract output artifact.",
+      "enum": [
+        "contract_example",
+        "draft_requires_manual_review",
+        "reviewed_gold",
+        "implementation_output"
+      ],
+      "title": "OutputStatus",
+      "type": "string"
+    },
+    "PageAssignment": {
+      "additionalProperties": false,
+      "description": "Global page/source-unit ownership assignment.",
+      "properties": {
+        "page_number": {
+          "minimum": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "source_unit_id": {
+          "title": "Source Unit Id",
+          "type": "string"
+        },
+        "ownership_type": {
+          "$ref": "#/$defs/PageOwnershipType"
+        },
+        "candidate_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Candidate Ids",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "image_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Ids",
+          "type": "array"
+        },
+        "image_placeholders": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Placeholders",
+          "type": "array"
+        },
+        "table_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Table Ids",
+          "type": "array"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore"
+        },
+        "review_flags": {
+          "items": {
+            "$ref": "#/$defs/ReviewFlag"
+          },
+          "title": "Review Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "page_number",
+        "source_unit_id",
+        "ownership_type",
+        "rationale",
+        "confidence"
+      ],
+      "title": "PageAssignment",
+      "type": "object"
+    },
+    "PageOwnershipType": {
+      "description": "Global ownership type for one source page or source unit.",
+      "enum": [
+        "candidate_core",
+        "candidate_support",
+        "shared_support",
+        "transition",
+        "noise",
+        "unrelated",
+        "unresolved"
+      ],
+      "title": "PageOwnershipType",
+      "type": "string"
+    },
+    "PrimarySupportBoundaryMetadata": {
+      "additionalProperties": false,
+      "description": "Source and execution metadata for the combined module.",
+      "properties": {
+        "source_file_type": {
+          "$ref": "#/$defs/SourceFileType"
+        },
+        "page_count": {
+          "minimum": 1,
+          "title": "Page Count",
+          "type": "integer"
+        },
+        "processed_text_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Text Path"
+        },
+        "processed_images_dir": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Images Dir"
+        },
+        "source_document_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Document Id"
+        },
+        "source_schema_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Schema Version"
+        },
+        "used_ai": {
+          "title": "Used Ai",
+          "type": "boolean"
+        },
+        "fallback_used": {
+          "title": "Fallback Used",
+          "type": "boolean"
+        },
+        "ai_model_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ai Model Name"
+        },
+        "retry_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Retry Count",
+          "type": "integer"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_file_type",
+        "page_count",
+        "used_ai",
+        "fallback_used"
+      ],
+      "title": "PrimarySupportBoundaryMetadata",
+      "type": "object"
+    },
+    "ProcessRelationship": {
+      "additionalProperties": false,
+      "description": "Primary/supporting relationship between a reference and candidate(s).",
+      "properties": {
+        "relationship_id": {
+          "description": "Stable relationship identifier.",
+          "title": "Relationship Id",
+          "type": "string"
+        },
+        "reference_name": {
+          "description": "Process, transaction, app, report, or context name.",
+          "title": "Reference Name",
+          "type": "string"
+        },
+        "t_code_or_app": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "T Code Or App"
+        },
+        "reference_type": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SystemReferenceType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "role": {
+          "$ref": "#/$defs/ProcessRelationshipRole",
+          "description": "Role assigned to this reference."
+        },
+        "related_candidate_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Related Candidate Ids",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "source_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Source Pages",
+          "type": "array"
+        },
+        "rationale": {
+          "description": "Evidence-based relationship rationale.",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in this relationship."
+        },
+        "review_flags": {
+          "items": {
+            "$ref": "#/$defs/ReviewFlag"
+          },
+          "title": "Review Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "relationship_id",
+        "reference_name",
+        "role",
+        "rationale",
+        "confidence"
+      ],
+      "title": "ProcessRelationship",
+      "type": "object"
+    },
+    "ProcessRelationshipRole": {
+      "description": "Role a process, transaction, application, or reference plays.",
+      "enum": [
+        "primary_process",
+        "supporting_process",
+        "prerequisite_process",
+        "validation_process",
+        "investigation_process",
+        "navigation_reference",
+        "post_process",
+        "alternative_process",
+        "shared_context",
+        "unrelated_process",
+        "rejected_reference"
+      ],
+      "title": "ProcessRelationshipRole",
+      "type": "string"
+    },
+    "ResultResolutionStatus": {
+      "description": "Overall completion status for the combined module.",
+      "enum": [
+        "completed",
+        "partial",
+        "requires_review",
+        "empty",
+        "failed"
+      ],
+      "title": "ResultResolutionStatus",
+      "type": "string"
+    },
+    "ReviewFlag": {
+      "additionalProperties": false,
+      "description": "Standard review flag raised when evidence is incomplete or ambiguous.",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ReviewFlagCode",
+          "description": "Standard review flag category."
+        },
+        "severity": {
+          "$ref": "#/$defs/IssueSeverity",
+          "description": "Severity of the review flag."
+        },
+        "message": {
+          "description": "Reviewer-facing explanation of the flag.",
+          "title": "Message",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs related to this flag, when available.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "title": "ReviewFlag",
+      "type": "object"
+    },
+    "ReviewFlagCode": {
+      "description": "Standard review flag categories for candidate-detection outputs.",
+      "enum": [
+        "ambiguous_candidate",
+        "weak_procedural_evidence",
+        "multiple_processes_in_candidate",
+        "supporting_tcode_only",
+        "insufficient_boundary_evidence",
+        "missing_steps",
+        "missing_screenshots",
+        "mostly_conceptual",
+        "mostly_training_material",
+        "mostly_image_based",
+        "requires_human_review"
+      ],
+      "title": "ReviewFlagCode",
+      "type": "string"
+    },
+    "SourceBoundaryRange": {
+      "additionalProperties": false,
+      "description": "One source range or page set assigned to a candidate.",
+      "properties": {
+        "range_id": {
+          "description": "Stable range identifier within this result.",
+          "title": "Range Id",
+          "type": "string"
+        },
+        "range_type": {
+          "$ref": "#/$defs/BoundaryRangeType",
+          "description": "Semantic type of this range."
+        },
+        "start_page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Page"
+        },
+        "end_page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End Page"
+        },
+        "included_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Included Pages",
+          "type": "array"
+        },
+        "excluded_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Excluded Pages",
+          "type": "array"
+        },
+        "source_unit_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Unit Ids",
+          "type": "array"
+        },
+        "text_span_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Text Span Ids",
+          "type": "array"
+        },
+        "image_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Ids",
+          "type": "array"
+        },
+        "image_placeholders": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Placeholders",
+          "type": "array"
+        },
+        "table_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Table Ids",
+          "type": "array"
+        },
+        "transition_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Transition Pages",
+          "type": "array"
+        },
+        "shared_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Shared Pages",
+          "type": "array"
+        },
+        "overlap_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Overlap Pages",
+          "type": "array"
+        },
+        "support_only_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Support Only Pages",
+          "type": "array"
+        },
+        "unresolved_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Unresolved Pages",
+          "type": "array"
+        },
+        "start_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Evidence Id"
+        },
+        "end_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End Evidence Id"
+        },
+        "rationale": {
+          "description": "Evidence-based boundary rationale.",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in this boundary range."
+        },
+        "review_flags": {
+          "items": {
+            "$ref": "#/$defs/ReviewFlag"
+          },
+          "title": "Review Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "range_id",
+        "range_type",
+        "rationale",
+        "confidence"
+      ],
+      "title": "SourceBoundaryRange",
+      "type": "object"
+    },
+    "SourceFileType": {
+      "description": "Supported processed source file types.",
+      "enum": [
+        "pdf",
+        "docx",
+        "pptx",
+        "unknown"
+      ],
+      "title": "SourceFileType",
+      "type": "string"
+    },
+    "SystemReference": {
+      "additionalProperties": false,
+      "description": "Reference to a system, SAP transaction, application, report, or course.",
+      "properties": {
+        "name": {
+          "description": "Display name such as F.13, F-03, FB02, FAGLL03, or ZFIN60.",
+          "title": "Name",
+          "type": "string"
+        },
+        "reference_type": {
+          "$ref": "#/$defs/SystemReferenceType",
+          "description": "Type of referenced system artifact."
+        },
+        "role": {
+          "$ref": "#/$defs/SystemReferenceRole",
+          "description": "How this reference relates to the candidate."
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional description of why the reference matters.",
+          "title": "Description"
+        }
+      },
+      "required": [
+        "name",
+        "reference_type",
+        "role"
+      ],
+      "title": "SystemReference",
+      "type": "object"
+    },
+    "SystemReferenceRole": {
+      "description": "Role a system reference plays in a candidate decision.",
+      "enum": [
+        "primary",
+        "supporting",
+        "mentioned_only"
+      ],
+      "title": "SystemReferenceRole",
+      "type": "string"
+    },
+    "SystemReferenceType": {
+      "description": "Type of referenced enterprise system, transaction, app, or artifact.",
+      "enum": [
+        "t_code",
+        "sap_app",
+        "report",
+        "system",
+        "course",
+        "other"
+      ],
+      "title": "SystemReferenceType",
+      "type": "string"
+    },
+    "UpstreamArtifactReference": {
+      "additionalProperties": false,
+      "description": "References to upstream artifacts consumed by this module.",
+      "properties": {
+        "classification_schema_version": {
+          "description": "Source-role schema version.",
+          "title": "Classification Schema Version",
+          "type": "string"
+        },
+        "candidate_schema_version": {
+          "description": "Candidate-detection schema version.",
+          "title": "Candidate Schema Version",
+          "type": "string"
+        },
+        "diagnostics_module_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Upstream diagnostics module version, when available.",
+          "title": "Diagnostics Module Version"
+        },
+        "classification_artifact_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Classification Artifact Path"
+        },
+        "candidate_artifact_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Candidate Artifact Path"
+        },
+        "diagnostics_artifact_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Diagnostics Artifact Path"
+        },
+        "input_fingerprint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Input Fingerprint"
+        }
+      },
+      "required": [
+        "classification_schema_version",
+        "candidate_schema_version"
+      ],
+      "title": "UpstreamArtifactReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Top-level combined primary/supporting and boundary-detection result.",
+  "properties": {
+    "schema_version": {
+      "const": "primary_support_boundary_detection.v1",
+      "default": "primary_support_boundary_detection.v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/OutputStatus"
+    },
+    "resolution_status": {
+      "$ref": "#/$defs/ResultResolutionStatus"
+    },
+    "document_id": {
+      "title": "Document Id",
+      "type": "string"
+    },
+    "source_file_name": {
+      "title": "Source File Name",
+      "type": "string"
+    },
+    "document_role": {
+      "$ref": "#/$defs/DocumentRoleReference"
+    },
+    "upstream_artifacts": {
+      "$ref": "#/$defs/UpstreamArtifactReference"
+    },
+    "candidate_resolutions": {
+      "items": {
+        "$ref": "#/$defs/CandidateBoundaryResolution"
+      },
+      "title": "Candidate Resolutions",
+      "type": "array"
+    },
+    "process_relationships": {
+      "items": {
+        "$ref": "#/$defs/ProcessRelationship"
+      },
+      "title": "Process Relationships",
+      "type": "array"
+    },
+    "page_assignments": {
+      "items": {
+        "$ref": "#/$defs/PageAssignment"
+      },
+      "title": "Page Assignments",
+      "type": "array"
+    },
+    "unassigned_pages": {
+      "items": {
+        "type": "integer"
+      },
+      "title": "Unassigned Pages",
+      "type": "array"
+    },
+    "global_review_flags": {
+      "items": {
+        "$ref": "#/$defs/ReviewFlag"
+      },
+      "title": "Global Review Flags",
+      "type": "array"
+    },
+    "confidence_summary": {
+      "$ref": "#/$defs/ConfidenceScore"
+    },
+    "traceability_summary": {
+      "$ref": "#/$defs/BoundaryTraceabilitySummary"
+    },
+    "metadata": {
+      "$ref": "#/$defs/PrimarySupportBoundaryMetadata"
+    },
+    "diagnostics": {
+      "$ref": "#/$defs/BoundaryDiagnostics"
+    }
+  },
+  "required": [
+    "status",
+    "resolution_status",
+    "document_id",
+    "source_file_name",
+    "document_role",
+    "upstream_artifacts",
+    "confidence_summary",
+    "traceability_summary",
+    "metadata",
+    "diagnostics"
+  ],
+  "title": "PrimarySupportBoundaryResult",
+  "type": "object"
+}

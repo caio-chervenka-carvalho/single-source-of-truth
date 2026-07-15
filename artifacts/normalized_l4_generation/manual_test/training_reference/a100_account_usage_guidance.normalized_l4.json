@@ -1,0 +1,1340 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-a100-account-usage-guidance-reference",
+  "candidate_id": "a100-account-usage-guidance-reference",
+  "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+  "source_document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_status": "ready_with_warnings",
+  "l4_title": "A100 Account Usage Guidance",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "This guide explains when to use Profit Center A100 Admin for account postings. A100 is the SAP admin profit center intended for Operating Cash & Equity use only. It is shared across all legal entities in the same instance and holds the cash, debt, and equity of the legal entity.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "A100 is used as a shared SAP admin profit center for specific balance sheet and cash-management-related areas. The core usage categories are equity, cash, and debt. Certain equity G/L accounts are booked in A100, all cash accounts should be booked in A100, and debt accounts should be booked in A100 except for treasury loans. A100 account guidance includes frequently used accounts, but other equity or cash accounts might apply in certain situations.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "Use A100 only within its intended scope for Operating Cash & Equity. OCI accounts are not automatically limited to A100; the correct profit center depends on the activity the OCI is related to. For example, OCI accounts related to pension are in A601 because pension accounts are booked in A601. Treasury loans are an exception to the general debt-account guidance for A100. Intercompany receivable and payable accounts not related to loans should normally be zero in A100.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Reference account groupings for A100 include equity accounts, cash accounts, debt accounts, and other accounts. Frequently referenced equity items include retained earnings accounts such as 35100010, 35150015, and 36000010. Frequently referenced cash items include bank account range 1111xxxx, 213xxxxx accounts, and P/L accounts related to 213xxxxx such as 47280010, 77320010, and 691xxxxx. Debt accounts are also identified as used in A100, with treasury loans treated as an exception. Other account guidance includes intercompany receivable and payable accounts not related to loans, which normally should be zero in A100.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-1"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "A100 account usage and profit center guidance",
+    "primary_t_code_or_app": null,
+    "normalized_text": "# A100 Account Usage Guidance\n\n## A100 Usage Rules\n\nUse Profit Center A100 Admin only for its intended A100 scope: Operating Cash & Equity. A100 is a shared SAP admin profit center across all legal entities in the same instance and holds the cash, debt, and equity of the legal entity.\n\nUse the following account-category guidance when deciding whether an account belongs in A100:\n\n| Account area | A100 usage guidance |\n|---|---|\n| Equity G/L accounts | Certain equity G/L accounts are booked in A100. Other equity accounts might apply in certain situations. |\n| Cash accounts | All cash accounts should be booked in A100. Other cash accounts might apply in certain situations. |\n| Debt accounts | Debt accounts should be booked in A100, except treasury loans. |\n| Intercompany receivable and payable accounts not related to loans | These accounts should normally be zero in A100. |\n\n## Practical Account Review Points\n\n### Equity accounts\n\nFor retained earnings, use the listed retained earnings examples as A100 reference points:\n- 35100010 — Beginning R/E current year retained earnings; result year-end program; each profit center.\n- 35150015 — Beginning R/E current year retained earnings equity close; used with data load.\n- 36000010 — Retained earnings account listed in the A100 retained earnings grouping.\n\nFor OCI, do not assume that every OCI account belongs in A100. OCI accounts can be used in each profit center depending on the activity the OCI is related to. For example, OCI accounts related to pension are in A601 because all pension accounts are booked in A601.\n\n### Cash accounts\n\nBook cash accounts in A100 unless a specific situation requires another cash account treatment.\n\nFor bank accounts, use range 1111xxxx for bank accounts with several banks. The available suffix guidance is:\n- 0 — main bank account.\n- 1 — applied non cheques in.\n- 2 — applied cheques in.\n- 3 — unapplied receipts.\n- 4 — trade deals in.\n- 5 — trade deals out.\n- 6 — cheques out.\n- 7 — non cheques out.\n\nFor 213xxxxx cash-related accounts, use the following A100 reference points:\n- 21311xxx — all in-house cash accounts.\n- 21390001 — wrong pocket cash between JDE and TCL.\n- 21380004 — wrong pocket cash between TC2 and TCL.\n- 21390004 — account for recording ZBA activity between an SAP external bank account and related activity.\n\nFor P/L accounts related to 213xxxxx accounts, use the following reference points:\n- 47280010 — interest income short term cash management.\n- 77320010 — short term interest expense cash management.\n- 691xxxxx — revaluation result.\n\n### Debt accounts\n\nBook debt accounts in A100 unless the account relates to treasury loans. Treasury loans are the stated exception to the A100 debt-account rule.\n\n### Other account checks\n\nReview intercompany receivable and payable accounts not related to loans for an expected normal balance of zero in A100.",
+    "images": {},
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [],
+      "covered_context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+      "context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-4"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15
+        ],
+        "source_unit_ids": [
+          "page-15"
+        ],
+        "text_span_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4"
+        ],
+        "evidence_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+      "context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          16,
+          19,
+          23
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-19",
+          "page-23"
+        ],
+        "text_span_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+        ],
+        "evidence_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+      "context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          18,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-18",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "evidence_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+      "context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-1"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-18",
+          "page-19",
+          "page-20",
+          "page-21",
+          "page-22",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "evidence_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+      "context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-18",
+          "page-19",
+          "page-20",
+          "page-21",
+          "page-22",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "evidence_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {},
+    "validation_statements": [
+      {
+        "candidate_id": "a100-account-usage-guidance-reference",
+        "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "a100-account-usage-guidance-reference",
+        "generation_plan_id": "plan-a100-account-usage-guidance-reference",
+        "context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            15,
+            18,
+            24
+          ],
+          "source_unit_ids": [
+            "page-15",
+            "page-18",
+            "page-24"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "warning",
+      "findings": [
+        {
+          "finding_id": "training-reference-guide-review",
+          "severity": "warning",
+          "code": "human_review_required",
+          "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+          "affected_section": "l4_information.normalized_text",
+          "source_evidence": {
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ],
+            "source_unit_ids": [
+              "page-15",
+              "page-16",
+              "page-17",
+              "page-18",
+              "page-19",
+              "page-20",
+              "page-21",
+              "page-22",
+              "page-23",
+              "page-24"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "generated_content_reference": "l4_information.normalized_text",
+          "repairable": false
+        }
+      ],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "explanation": "Why does A100 profit center exists?",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "item_type": "context:warning",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "explanation": "A100 is the SAP admin profit center that is intended for Operating Cash & Equity use only. A100 is a shared profit center across all legal entities in the same instance and holds the cash, debt and equity of the legal en",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+        "explanation": "15",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "explanation": "Profit Center A100 Admin",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+        "explanation": "Equity accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "explanation": "Certain equity G/L accounts are booked in A100. In the next slides you can find which equity accounts are frequently used in the A100 profit center. Please note that in certain situations other equity accounts might appl",
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+        "explanation": "Equity accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            17
+          ],
+          "source_unit_ids": [
+            "page-17"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+        "explanation": "Retained Earnings: 35100010 Beginning R/E current year retained earnings (result year-end program; each PC) 35150015 Beginning R/E current year retained earnings equity close (used with data load) 36000010 Retained earni",
+        "traceability": {
+          "source_pages": [
+            17
+          ],
+          "source_unit_ids": [
+            "page-17"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+        "explanation": "Equity accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [
+            "page-18"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "item_type": "context:warning",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "explanation": "OCI: OCI accounts can be used in each profit center. It will depend on the activity the OCI is related to. For example OCI accounts related to pension will be in A601 as all the pension accounts are booked in A601. OCI a",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [
+            "page-18"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+        "explanation": "Cash accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "page-19"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "explanation": "All cash accounts should be booked in A100. In the next slides you can find which cash accounts are frequently used in the A100 profit center. Please note that in certain situations other cash accounts might apply. Bank ",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "page-19"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+        "explanation": "Cash accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "page-20"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "explanation": "Bank accounts: 1111xxxx Bank accounts with several banks 0: main bank account 1: applied non cheques in 2: applied cheques in 3: unapplied receipts 4: Trade deals in 5: trade deals out 6: cheques out 7: non cheques out 8",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "page-20"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+        "explanation": "Cash accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "explanation": "213xxxxx accounts: 21311xxx All in house cash accounts. 21390001 Wrong pocket cash between JDE and TCL. 21380004 Wrong pocket cash between TC2 and TCL. 21390004 Accounts for recording ZBA activity between SAP external ba",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+        "explanation": "Cash accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [
+            "page-22"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+        "explanation": "P/L accounts related to 213xxxxx accounts: 47280010 Interest income short term cash management 77320010 Short term interest expense cash management 691xxxxx Revaluation result A link to a more detailed overview of the 21",
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [
+            "page-22"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+        "explanation": "Debt accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+        "explanation": "All accounts should be booked in A100. Exception are treasury loans. In the next slides you can find which debt accounts are frequently used in the A100 profit center. Please note that in certain situations other account",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-24-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+        "explanation": "Other accounts used in A100",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-account-usage-guidance-reference-page-24-block-2",
+        "item_type": "context:warning",
+        "source_reference_id": "ctx-a100-account-usage-guidance-reference-page-24-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-account-usage-guidance-reference-page-24-block-2",
+        "explanation": "Intercompany receivable & payable accounts not related to loans Should normally be zero in A100. Account 12210100 (A/R Trade NIB I/C) will be used when money is received from a certain intercompany counterparty, but it i",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 0,
+    "validation_passed": true,
+    "summary": "Quality checks found 0 error(s) and 1 warning(s)."
+  },
+  "review_flags": [
+    {
+      "code": "human_review_required",
+      "severity": "warning",
+      "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "affected_section": "l4_information.normalized_text",
+      "source_evidence": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-18",
+          "page-19",
+          "page-20",
+          "page-21",
+          "page-22",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "evidence_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "boundary_range_ids": [
+          "a100-account-usage-guidance-reference-support-1"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "generated_content_reference": "l4_information.normalized_text",
+      "recommended_action": "Repair the generated L4 content using only the referenced source evidence."
+    }
+  ],
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 0,
+    "notes": [
+      "No review-note content was available to populate the required review notes section.",
+      "Some account descriptions are only partially available in the retained context. The guide includes only the account descriptions that are fully or sufficiently available and avoids completing truncated descriptions.",
+      "The bank account suffix guidance includes suffixes 0 through 7 because those descriptions are fully available; suffix 8 appears to exist but its full description is not available.",
+      "Account 12210100 is associated with the intercompany receivable/payable warning context, but the full account description is not available."
+    ]
+  }
+}

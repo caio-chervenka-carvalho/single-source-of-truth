@@ -1,0 +1,17 @@
+{
+  "run_id": "68bd44f6-42d0-4e02-b3c5-4fa6dcd9c9f6",
+  "generated_at": "2026-07-11T21:25:08.023038+00:00",
+  "module_version": "l4_candidate_detection.v1",
+  "schema_version": "l4_candidate_detection.v1",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "document_role": "workshop_weak_source",
+  "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/workshop_weak_source/bsr_control_2_crp_process.classification.json",
+  "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/workshop_weak_source/bsr_control_2_crp_process.candidates.json",
+  "diagnostics": {
+    "detected_count": 0,
+    "rejected_count": 1,
+    "non_l4_count": 0
+  }
+}

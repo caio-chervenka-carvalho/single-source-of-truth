@@ -1,0 +1,300 @@
+{
+  "schema_version": "source_document_role_classification.v1",
+  "status": "implementation_output",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": {
+    "primary_role": "single_l4",
+    "roles": [
+      "single_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a job aid focused on a single SAP app/report (Business Validation Report ZFIN60) with a clear procedural scope, numbered steps, screenshots, and repeated system references without evidence of multiple distinct procedures."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-numbered-step",
+      "evidence-system-reference"
+    ],
+    "notes": [
+      "The document is a 6-page job aid titled 'CFIN Business Validation Report \u2013 ZFIN60' with 7 numbered steps, 5 screenshots, and 16 system references all related to the same app/report. It includes procedural verbs and instructions for executing the report, with no indication of multiple distinct procedures or broad training content. The presence of a single dominant system and app, repeated procedural steps, and clear procedural focus supports classification as single_l4."
+    ]
+  },
+  "confidence": {
+    "score": 0.95,
+    "label": "very_high",
+    "rationale": "The document is a job aid focused on a single SAP app/report (Business Validation Report ZFIN60) with a clear procedural scope, numbered steps, screenshots, and repeated system references without evidence of multiple distinct procedures."
+  },
+  "classification_evidence": [
+    {
+      "evidence_id": "evidence-document-start",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "[IMAGE BLOCK]",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "First non-empty source text."
+      }
+    },
+    {
+      "evidence_id": "evidence-job-aid-indicator",
+      "evidence_type": "heading",
+      "page_number": 1,
+      "source_unit_id": "line-11",
+      "line_start": 11,
+      "line_end": 11,
+      "heading": null,
+      "text_snippet": "Job Aid",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Job aid or procedural-document indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-procedural-action",
+      "evidence_type": "text_span",
+      "page_number": 2,
+      "source_unit_id": "line-63",
+      "line_start": 63,
+      "line_end": 63,
+      "heading": null,
+      "text_snippet": "The purpose of this job aid is to understand how to use the Business Validation Report ZFIN60 app to review and validate data",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Executable action or procedural instruction."
+      }
+    },
+    {
+      "evidence_id": "evidence-numbered-step",
+      "evidence_type": "numbered_step",
+      "page_number": 1,
+      "source_unit_id": "line-28",
+      "line_start": 28,
+      "line_end": 28,
+      "heading": null,
+      "text_snippet": "0.0",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Numbered step."
+      }
+    },
+    {
+      "evidence_id": "evidence-system-reference",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-14",
+      "line_start": 14,
+      "line_end": 14,
+      "heading": null,
+      "text_snippet": "CFIN Business Validation Report  \u2013 ZFIN60",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "System, app, report, or transaction reference."
+      }
+    },
+    {
+      "evidence_id": "evidence-training-indicator",
+      "evidence_type": "text_span",
+      "page_number": 2,
+      "source_unit_id": "line-87",
+      "line_start": 87,
+      "line_end": 87,
+      "heading": null,
+      "text_snippet": "For general navigation, please refer to the Navigation Basic Features and Navigation Quick Tips courses and articles as part of",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Training or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-conceptual-indicator",
+      "evidence_type": "text_span",
+      "page_number": 2,
+      "source_unit_id": "line-55",
+      "line_start": 55,
+      "line_end": 55,
+      "heading": null,
+      "text_snippet": "Image description: The image displays the Cargill corporate logo, indicating the document is likely associated with Cargill branding, corporate communications, supplier or customer materials, or internal business documentation from the agribusiness, food, commodities, or supply c",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Conceptual or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-screenshot-indicator",
+      "evidence_type": "image_description",
+      "page_number": 3,
+      "source_unit_id": "line-107",
+      "line_start": 107,
+      "line_end": 107,
+      "heading": null,
+      "text_snippet": "Image type: screenshot",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Screenshot indicator from extracted image metadata."
+      }
+    }
+  ],
+  "role_signals": [
+    {
+      "category": "procedural_density",
+      "name": "procedural_verb_density",
+      "present": true,
+      "count": 68,
+      "score": 1.0,
+      "rationale": "Counts executable verbs such as enter, select, run, execute, and save.",
+      "evidence_ids": [
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "category": "operational_actions",
+      "name": "distinct_operational_action_indicators",
+      "present": true,
+      "count": 3,
+      "score": 0.375,
+      "rationale": "Looks for repeated action phrases and procedure headings.",
+      "evidence_ids": [
+        "evidence-procedural-action",
+        "evidence-job-aid-indicator"
+      ]
+    },
+    {
+      "category": "system_references",
+      "name": "system_reference_mentions",
+      "present": true,
+      "count": 16,
+      "score": 0.3333333333333333,
+      "rationale": "Counts unique systems, reports, and transaction-like references.",
+      "evidence_ids": [
+        "evidence-system-reference"
+      ]
+    },
+    {
+      "category": "numbered_instructions",
+      "name": "numbered_steps",
+      "present": true,
+      "count": 7,
+      "score": 0.875,
+      "rationale": "Counts explicit numbered procedural steps.",
+      "evidence_ids": [
+        "evidence-numbered-step"
+      ]
+    },
+    {
+      "category": "screenshots",
+      "name": "instructional_screenshots",
+      "present": true,
+      "count": 5,
+      "score": 0.5,
+      "rationale": "Counts screenshots connected to extracted source content.",
+      "evidence_ids": [
+        "evidence-screenshot-indicator"
+      ]
+    },
+    {
+      "category": "training_indicators",
+      "name": "training_language",
+      "present": true,
+      "count": 2,
+      "score": 0.16666666666666666,
+      "rationale": "Counts training, participant, agenda, course, and practice language.",
+      "evidence_ids": [
+        "evidence-training-indicator"
+      ]
+    },
+    {
+      "category": "workshop_indicators",
+      "name": "workshop_language",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts workshop, Q&A, discussion, and contribution-point language.",
+      "evidence_ids": []
+    },
+    {
+      "category": "conceptual_density",
+      "name": "conceptual_language",
+      "present": true,
+      "count": 20,
+      "score": 1.0,
+      "rationale": "Counts policy, control, overview, responsibility, and conceptual terms.",
+      "evidence_ids": [
+        "evidence-conceptual-indicator"
+      ]
+    },
+    {
+      "category": "source_quality",
+      "name": "source_quality_issues",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Tracks missing payload, missing page markers, or unknown file type.",
+      "evidence_ids": []
+    }
+  ],
+  "estimated_l4_cardinality": "one",
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "pdf",
+    "page_count": 6,
+    "processed_text_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\text.txt",
+    "processed_images_dir": "temp\\CFIN ZFIN60 job Aid\\Processed\\images",
+    "source_document_id": "CFIN ZFIN60 job Aid",
+    "source_schema_version": null,
+    "used_ai": true,
+    "fallback_used": false,
+    "ai_model_name": "gpt-4.1-mini",
+    "retry_count": 0,
+    "notes": []
+  }
+}

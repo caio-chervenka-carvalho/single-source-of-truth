@@ -1,0 +1,55 @@
+{
+  "run_id": "325fafc9-4ee8-4c3e-8a57-66181b3bf153",
+  "generated_at": "2026-07-13T19:12:34.717677+00:00",
+  "module_version": "normalized_l4_generation.v1",
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "generation_status": "empty",
+  "generated_l4_count": 0,
+  "blocked_candidate_count": 0,
+  "skipped_candidate_count": 1,
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/manual_test/workshop_weak_source/manifest.json",
+  "diagnostics": {
+    "candidate_count": 1,
+    "eligible_candidate_count": 0,
+    "generated_l4_count": 0,
+    "blocked_candidate_count": 0,
+    "skipped_candidate_count": 1,
+    "ai_provider": "openai",
+    "ai_model_name": "gpt-5.5",
+    "candidate_diagnostics": [],
+    "upstream_diagnostics": {
+      "run_id": "4af99d85-2bf7-422d-82a8-ef7a076a925a",
+      "generated_at": "2026-07-12T19:27:54.364769+00:00",
+      "module_version": "support_context_and_l4_generation_plan.v1",
+      "schema_version": "support_context_and_l4_generation_plan.v1",
+      "document_id": "BSR – Control 2 & CRP Process",
+      "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+      "document_role": "workshop_weak_source",
+      "planning_status": "requires_review",
+      "upstream_artifacts": {
+        "boundary_schema_version": "primary_support_boundary_detection.v1",
+        "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+        "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/workshop_weak_source/bsr_control_2_crp_process.boundaries.json",
+        "boundary_diagnostics_artifact_path": null,
+        "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506"
+      },
+      "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506",
+      "result_artifact_path": "artifacts/support_context_and_l4_generation_plan/workshop_weak_source/bsr_control_2_crp_process.plan.json",
+      "diagnostics": {
+        "candidate_context_count": 1,
+        "generation_plan_count": 0,
+        "context_block_count": 26,
+        "shared_context_count": 0,
+        "retry_count": 0,
+        "ai_attempted": false,
+        "used_ai": false,
+        "fallback_used": true,
+        "fallback_reason": "AI support-context planner unavailable.",
+        "scenario": "workshop_weak_source",
+        "use_ai_requested": false
+      }
+    }
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "$defs": {
+    "ConfidenceLabel": {
+      "description": "Qualitative confidence labels used with optional numeric scores.",
+      "enum": [
+        "very_high",
+        "high",
+        "medium",
+        "low",
+        "very_low",
+        "unknown"
+      ],
+      "title": "ConfidenceLabel",
+      "type": "string"
+    },
+    "ConfidenceScore": {
+      "additionalProperties": false,
+      "description": "Confidence score, label, and rationale for auditable decisions.",
+      "properties": {
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional numeric confidence score from 0.0 to 1.0.",
+          "title": "Score"
+        },
+        "label": {
+          "$ref": "#/$defs/ConfidenceLabel",
+          "description": "Qualitative confidence label."
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Short reason for the confidence.",
+          "title": "Rationale"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "title": "ConfidenceScore",
+      "type": "object"
+    },
+    "DecisionStatus": {
+      "description": "Status of a decision represented by an upstream or local contract record.",
+      "enum": [
+        "completed",
+        "ambiguous",
+        "abstained"
+      ],
+      "title": "DecisionStatus",
+      "type": "string"
+    },
+    "DocumentRole": {
+      "description": "Document-role categories consumed by candidate detection.",
+      "enum": [
+        "single_l4",
+        "multi_l4",
+        "training_reference",
+        "workshop_weak_source",
+        "unknown"
+      ],
+      "title": "DocumentRole",
+      "type": "string"
+    },
+    "DocumentRoleReference": {
+      "additionalProperties": false,
+      "description": "Reference to document-role classification consumed by candidate detection.",
+      "properties": {
+        "primary_role": {
+          "$ref": "#/$defs/DocumentRole",
+          "description": "Primary role assigned to the source document."
+        },
+        "roles": {
+          "description": "All applicable role labels for the source document.",
+          "items": {
+            "$ref": "#/$defs/DocumentRole"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "status": {
+          "$ref": "#/$defs/DecisionStatus",
+          "description": "Status of the document-role decision."
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in the document-role reference."
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs supporting the document-role reference.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "notes": {
+          "description": "Document-role notes.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "primary_role",
+        "status",
+        "confidence"
+      ],
+      "title": "DocumentRoleReference",
+      "type": "object"
+    },
+    "EstimatedL4Cardinality": {
+      "description": "Document-level estimate of downstream L4 cardinality.",
+      "enum": [
+        "zero",
+        "one",
+        "multiple",
+        "unknown"
+      ],
+      "title": "EstimatedL4Cardinality",
+      "type": "string"
+    },
+    "EvidenceSpan": {
+      "additionalProperties": false,
+      "description": "Traceable evidence supporting a candidate decision.",
+      "properties": {
+        "evidence_id": {
+          "description": "Stable evidence identifier within the result.",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "evidence_type": {
+          "$ref": "#/$defs/EvidenceType",
+          "description": "Type of source evidence."
+        },
+        "page_number": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based source page number, if available.",
+          "title": "Page Number"
+        },
+        "source_unit_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Stable extraction source-unit identifier, if available.",
+          "title": "Source Unit Id"
+        },
+        "line_start": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based line start in extracted text, if available.",
+          "title": "Line Start"
+        },
+        "line_end": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based line end in extracted text, if available.",
+          "title": "Line End"
+        },
+        "heading": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Nearest source heading.",
+          "title": "Heading"
+        },
+        "text_snippet": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Short source text excerpt.",
+          "title": "Text Snippet"
+        },
+        "image_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Processed image identifier.",
+          "title": "Image Id"
+        },
+        "image_placeholder": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Image placeholder from extracted text, such as {{image_001}}.",
+          "title": "Image Placeholder"
+        },
+        "image_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Visual description produced by the upstream extraction pipeline.",
+          "title": "Image Description"
+        },
+        "table_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Table identifier or label.",
+          "title": "Table Reference"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence that this evidence is relevant."
+        }
+      },
+      "required": [
+        "evidence_id",
+        "evidence_type",
+        "confidence"
+      ],
+      "title": "EvidenceSpan",
+      "type": "object"
+    },
+    "EvidenceType": {
+      "description": "Source evidence category.",
+      "enum": [
+        "heading",
+        "text_span",
+        "numbered_step",
+        "bullet_list",
+        "image_placeholder",
+        "image_description",
+        "table",
+        "metadata",
+        "page_marker"
+      ],
+      "title": "EvidenceType",
+      "type": "string"
+    },
+    "IssueSeverity": {
+      "description": "Severity for review flags and validation issues.",
+      "enum": [
+        "info",
+        "warning",
+        "error"
+      ],
+      "title": "IssueSeverity",
+      "type": "string"
+    },
+    "OutputStatus": {
+      "description": "Lifecycle status for a contract output artifact.",
+      "enum": [
+        "contract_example",
+        "draft_requires_manual_review",
+        "reviewed_gold",
+        "implementation_output"
+      ],
+      "title": "OutputStatus",
+      "type": "string"
+    },
+    "ReviewFlag": {
+      "additionalProperties": false,
+      "description": "Standard review flag raised when evidence is incomplete or ambiguous.",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ReviewFlagCode",
+          "description": "Standard review flag category."
+        },
+        "severity": {
+          "$ref": "#/$defs/IssueSeverity",
+          "description": "Severity of the review flag."
+        },
+        "message": {
+          "description": "Reviewer-facing explanation of the flag.",
+          "title": "Message",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs related to this flag, when available.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "title": "ReviewFlag",
+      "type": "object"
+    },
+    "ReviewFlagCode": {
+      "description": "Standard review flag categories for candidate-detection outputs.",
+      "enum": [
+        "ambiguous_candidate",
+        "weak_procedural_evidence",
+        "multiple_processes_in_candidate",
+        "supporting_tcode_only",
+        "insufficient_boundary_evidence",
+        "missing_steps",
+        "missing_screenshots",
+        "mostly_conceptual",
+        "mostly_training_material",
+        "mostly_image_based",
+        "requires_human_review"
+      ],
+      "title": "ReviewFlagCode",
+      "type": "string"
+    },
+    "RoleSignal": {
+      "additionalProperties": false,
+      "description": "One deterministic or AI-confirmed signal supporting the role decision.",
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/RoleSignalCategory",
+          "description": "Business signal category."
+        },
+        "name": {
+          "description": "Stable signal name.",
+          "title": "Name",
+          "type": "string"
+        },
+        "present": {
+          "description": "Whether the signal was found.",
+          "title": "Present",
+          "type": "boolean"
+        },
+        "count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional raw signal count.",
+          "title": "Count"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional normalized signal score.",
+          "title": "Score"
+        },
+        "rationale": {
+          "description": "Short explanation of how this signal affected the result.",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs supporting this signal.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "category",
+        "name",
+        "present",
+        "rationale"
+      ],
+      "title": "RoleSignal",
+      "type": "object"
+    },
+    "RoleSignalCategory": {
+      "description": "Categories of evidence used for whole-document role classification.",
+      "enum": [
+        "procedural_density",
+        "operational_actions",
+        "system_references",
+        "numbered_instructions",
+        "screenshots",
+        "training_indicators",
+        "workshop_indicators",
+        "conceptual_density",
+        "procedural_completeness",
+        "source_quality",
+        "l4_cardinality"
+      ],
+      "title": "RoleSignalCategory",
+      "type": "string"
+    },
+    "SourceDocumentRoleClassificationMetadata": {
+      "additionalProperties": false,
+      "description": "Metadata copied from the extraction bundle and local classifier execution.",
+      "properties": {
+        "source_file_type": {
+          "$ref": "#/$defs/SourceFileType",
+          "description": "Source file type."
+        },
+        "page_count": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Total page count, if known.",
+          "title": "Page Count"
+        },
+        "processed_text_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Text Path"
+        },
+        "processed_images_dir": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Images Dir"
+        },
+        "source_document_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Document Id"
+        },
+        "source_schema_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Schema Version"
+        },
+        "used_ai": {
+          "description": "Whether an AI classifier produced the accepted decision.",
+          "title": "Used Ai",
+          "type": "boolean"
+        },
+        "fallback_used": {
+          "description": "Whether deterministic fallback was used.",
+          "title": "Fallback Used",
+          "type": "boolean"
+        },
+        "ai_model_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Non-secret AI model name.",
+          "title": "Ai Model Name"
+        },
+        "retry_count": {
+          "default": 0,
+          "description": "AI retry or repair attempts.",
+          "minimum": 0,
+          "title": "Retry Count",
+          "type": "integer"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_file_type",
+        "used_ai",
+        "fallback_used"
+      ],
+      "title": "SourceDocumentRoleClassificationMetadata",
+      "type": "object"
+    },
+    "SourceFileType": {
+      "description": "Supported processed source file types.",
+      "enum": [
+        "pdf",
+        "docx",
+        "pptx",
+        "unknown"
+      ],
+      "title": "SourceFileType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Top-level output for source document role classification.",
+  "properties": {
+    "schema_version": {
+      "const": "source_document_role_classification.v1",
+      "default": "source_document_role_classification.v1",
+      "description": "Source document role classification schema version.",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/OutputStatus",
+      "description": "Lifecycle status of this output artifact."
+    },
+    "document_id": {
+      "description": "Stable source document identifier.",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "source_file_name": {
+      "description": "Original source file name.",
+      "title": "Source File Name",
+      "type": "string"
+    },
+    "document_role": {
+      "$ref": "#/$defs/DocumentRoleReference",
+      "description": "Whole-document role classification reference."
+    },
+    "confidence": {
+      "$ref": "#/$defs/ConfidenceScore",
+      "description": "Overall classification confidence."
+    },
+    "classification_evidence": {
+      "description": "Traceable source evidence supporting the document-role decision.",
+      "items": {
+        "$ref": "#/$defs/EvidenceSpan"
+      },
+      "title": "Classification Evidence",
+      "type": "array"
+    },
+    "role_signals": {
+      "description": "Structured deterministic and AI-confirmed role signals.",
+      "items": {
+        "$ref": "#/$defs/RoleSignal"
+      },
+      "title": "Role Signals",
+      "type": "array"
+    },
+    "estimated_l4_cardinality": {
+      "$ref": "#/$defs/EstimatedL4Cardinality",
+      "description": "Document-level estimate only; does not contain actual candidates."
+    },
+    "review_flags": {
+      "items": {
+        "$ref": "#/$defs/ReviewFlag"
+      },
+      "title": "Review Flags",
+      "type": "array"
+    },
+    "metadata": {
+      "$ref": "#/$defs/SourceDocumentRoleClassificationMetadata",
+      "description": "Source and classifier metadata."
+    }
+  },
+  "required": [
+    "status",
+    "document_id",
+    "source_file_name",
+    "document_role",
+    "confidence",
+    "estimated_l4_cardinality",
+    "metadata"
+  ],
+  "title": "SourceDocumentRoleClassificationResult",
+  "type": "object"
+}

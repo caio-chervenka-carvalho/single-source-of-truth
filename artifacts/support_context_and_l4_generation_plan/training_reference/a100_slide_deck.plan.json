@@ -1,0 +1,2494 @@
+{
+  "schema_version": "support_context_and_l4_generation_plan.v1",
+  "status": "implementation_output",
+  "planning_status": "requires_review",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a 43-page PowerPoint slide deck with heavy training and workshop indicators, no numbered procedural steps or screenshots, and many conceptual and training signals. It is clearly training material rather than a procedural source. The presence of multiple system references is minimal and not tied to distinct procedures. The document is not image-heavy in a procedural sense but contains many logos and icons supporting training content. Thus, it fits best as training_reference with unknown L4 cardinality."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-system-reference",
+      "evidence-training-indicator"
+    ],
+    "notes": [
+      "The document is a 43-page PowerPoint slide deck titled 'Cascade Training' with many training and workshop indicators, no numbered steps or screenshots, and mostly conceptual and training content. It contains multiple logos and icons but no clear procedural boundaries or detailed step-by-step instructions. System references are minimal and not linked to distinct procedures. The content is focused on training participants, ground rules, and conceptual understanding rather than executable procedures."
+    ]
+  },
+  "upstream_artifacts": {
+    "boundary_schema_version": "primary_support_boundary_detection.v1",
+    "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+    "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/training_reference/a100_slide_deck.boundaries.json",
+    "boundary_diagnostics_artifact_path": null,
+    "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136"
+  },
+  "candidate_contexts": [
+    {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "candidate_title": "A100 Account Usage Guidance",
+      "candidate_planning_status": "review_required",
+      "context_blocks": [
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              15
+            ],
+            "source_unit_ids": [
+              "page-15"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Why does A100 profit center exists?",
+          "source_excerpt": "Why does A100 profit center exists?",
+          "ordering_hint": 0,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "warning",
+          "intended_l4_usage": "include_as_warning",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              15
+            ],
+            "source_unit_ids": [
+              "page-15"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "A100 is the SAP admin profit center that is intended for Operating Cash & Equity use only. A100 is a shared profit center across all legal entities in the same instance and holds the cash, debt and equity of the legal entity. Cash-in-bank, petty cash, short...",
+          "source_excerpt": "A100 is the SAP admin profit center that is intended for Operating Cash & Equity use only. A100 is a shared profit center across all legal entities in the same instance and holds the cash, debt and equity of the legal entity. Cash-in-bank, petty cash, short...",
+          "ordering_hint": 1,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              15
+            ],
+            "source_unit_ids": [
+              "page-15"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "15",
+          "source_excerpt": "15",
+          "ordering_hint": 2,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              15
+            ],
+            "source_unit_ids": [
+              "page-15"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Profit Center A100 Admin",
+          "source_excerpt": "Profit Center A100 Admin",
+          "ordering_hint": 3,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-15-block-5",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "unrelated",
+          "intended_l4_usage": "exclude_from_l4",
+          "requirement": "excluded",
+          "traceability": {
+            "source_pages": [
+              15
+            ],
+            "source_unit_ids": [
+              "page-15"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Source block is not relevant to this candidate plan.",
+          "source_excerpt": "� 2018 Cargill, Incorporated. All rights reserved.",
+          "ordering_hint": 4,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.84,
+            "label": "high",
+            "rationale": "Deterministic exclusion signal."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              16
+            ],
+            "source_unit_ids": [
+              "page-16"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Equity accounts used in A100",
+          "source_excerpt": "Equity accounts used in A100",
+          "ordering_hint": 5,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              16
+            ],
+            "source_unit_ids": [
+              "page-16"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Certain equity G/L accounts are booked in A100. In the next slides you can find which equity accounts are frequently used in the A100 profit center. Please note that in certain situations other equity accounts might apply. Capital invested for legal entity:...",
+          "source_excerpt": "Certain equity G/L accounts are booked in A100. In the next slides you can find which equity accounts are frequently used in the A100 profit center. Please note that in certain situations other equity accounts might apply. Capital invested for legal entity:...",
+          "ordering_hint": 6,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              17
+            ],
+            "source_unit_ids": [
+              "page-17"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Equity accounts used in A100",
+          "source_excerpt": "Equity accounts used in A100",
+          "ordering_hint": 7,
+          "related_process_or_reference": "A100, A533, A601",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              17
+            ],
+            "source_unit_ids": [
+              "page-17"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Retained Earnings: 35100010 Beginning R/E current year retained earnings (result year-end program; each PC) 35150015 Beginning R/E current year retained earnings equity close (used with data load) 36000010 Retained earnings others (case by case basis) 36020...",
+          "source_excerpt": "Retained Earnings: 35100010 Beginning R/E current year retained earnings (result year-end program; each PC) 35150015 Beginning R/E current year retained earnings equity close (used with data load) 36000010 Retained earnings others (case by case basis) 36020...",
+          "ordering_hint": 8,
+          "related_process_or_reference": "A100, A533, A601",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              18
+            ],
+            "source_unit_ids": [
+              "page-18"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Equity accounts used in A100",
+          "source_excerpt": "Equity accounts used in A100",
+          "ordering_hint": 9,
+          "related_process_or_reference": "A100, A601",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "warning",
+          "intended_l4_usage": "include_as_warning",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              18
+            ],
+            "source_unit_ids": [
+              "page-18"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "OCI: OCI accounts can be used in each profit center. It will depend on the activity the OCI is related to. For example OCI accounts related to pension will be in A601 as all the pension accounts are booked in A601. OCI accounts are rarely needed for A100. F...",
+          "source_excerpt": "OCI: OCI accounts can be used in each profit center. It will depend on the activity the OCI is related to. For example OCI accounts related to pension will be in A601 as all the pension accounts are booked in A601. OCI accounts are rarely needed for A100. F...",
+          "ordering_hint": 10,
+          "related_process_or_reference": "A100, A601",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              19
+            ],
+            "source_unit_ids": [
+              "page-19"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Cash accounts used in A100",
+          "source_excerpt": "Cash accounts used in A100",
+          "ordering_hint": 11,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              19
+            ],
+            "source_unit_ids": [
+              "page-19"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "All cash accounts should be booked in A100. In the next slides you can find which cash accounts are frequently used in the A100 profit center. Please note that in certain situations other cash accounts might apply. Bank accounts: 11091002 Cash lockbox clear...",
+          "source_excerpt": "All cash accounts should be booked in A100. In the next slides you can find which cash accounts are frequently used in the A100 profit center. Please note that in certain situations other cash accounts might apply. Bank accounts: 11091002 Cash lockbox clear...",
+          "ordering_hint": 12,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              20
+            ],
+            "source_unit_ids": [
+              "page-20"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Cash accounts used in A100",
+          "source_excerpt": "Cash accounts used in A100",
+          "ordering_hint": 13,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              20
+            ],
+            "source_unit_ids": [
+              "page-20"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Bank accounts: 1111xxxx Bank accounts with several banks 0: main bank account 1: applied non cheques in 2: applied cheques in 3: unapplied receipts 4: Trade deals in 5: trade deals out 6: cheques out 7: non cheques out 8: misc credits 9: misc debit Ultimate...",
+          "source_excerpt": "Bank accounts: 1111xxxx Bank accounts with several banks 0: main bank account 1: applied non cheques in 2: applied cheques in 3: unapplied receipts 4: Trade deals in 5: trade deals out 6: cheques out 7: non cheques out 8: misc credits 9: misc debit Ultimate...",
+          "ordering_hint": 14,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              21
+            ],
+            "source_unit_ids": [
+              "page-21"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Cash accounts used in A100",
+          "source_excerpt": "Cash accounts used in A100",
+          "ordering_hint": 15,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              21
+            ],
+            "source_unit_ids": [
+              "page-21"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "213xxxxx accounts: 21311xxx All in house cash accounts. 21390001 Wrong pocket cash between JDE and TCL. 21380004 Wrong pocket cash between TC2 and TCL. 21390004 Accounts for recording ZBA activity between SAP external bank account and main header bank accou...",
+          "source_excerpt": "213xxxxx accounts: 21311xxx All in house cash accounts. 21390001 Wrong pocket cash between JDE and TCL. 21380004 Wrong pocket cash between TC2 and TCL. 21390004 Accounts for recording ZBA activity between SAP external bank account and main header bank accou...",
+          "ordering_hint": 16,
+          "related_process_or_reference": "A100, TC2",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              22
+            ],
+            "source_unit_ids": [
+              "page-22"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Cash accounts used in A100",
+          "source_excerpt": "Cash accounts used in A100",
+          "ordering_hint": 17,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              22
+            ],
+            "source_unit_ids": [
+              "page-22"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "P/L accounts related to 213xxxxx accounts: 47280010 Interest income short term cash management 77320010 Short term interest expense cash management 691xxxxx Revaluation result A link to a more detailed overview of the 213xxxxx can be found in the �Related c...",
+          "source_excerpt": "P/L accounts related to 213xxxxx accounts: 47280010 Interest income short term cash management 77320010 Short term interest expense cash management 691xxxxx Revaluation result A link to a more detailed overview of the 213xxxxx can be found in the �Related c...",
+          "ordering_hint": 18,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              23
+            ],
+            "source_unit_ids": [
+              "page-23"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Debt accounts used in A100",
+          "source_excerpt": "Debt accounts used in A100",
+          "ordering_hint": 19,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-23-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              23
+            ],
+            "source_unit_ids": [
+              "page-23"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "All accounts should be booked in A100. Exception are treasury loans. In the next slides you can find which debt accounts are frequently used in the A100 profit center. Please note that in certain situations other accounts might apply. Accounts: 12225010 pri...",
+          "source_excerpt": "All accounts should be booked in A100. Exception are treasury loans. In the next slides you can find which debt accounts are frequently used in the A100 profit center. Please note that in certain situations other accounts might apply. Accounts: 12225010 pri...",
+          "ordering_hint": 20,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-24-block-1",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              24
+            ],
+            "source_unit_ids": [
+              "page-24"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Other accounts used in A100",
+          "source_excerpt": "Other accounts used in A100",
+          "ordering_hint": 21,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-account-usage-guidance-reference-page-24-block-2",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "context_type": "warning",
+          "intended_l4_usage": "include_as_warning",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              24
+            ],
+            "source_unit_ids": [
+              "page-24"
+            ],
+            "text_span_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "evidence_ids": [
+              "a100-cash-accounts",
+              "a100-purpose",
+              "a100-usage-guidance"
+            ],
+            "boundary_range_ids": [
+              "a100-account-usage-guidance-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Intercompany receivable & payable accounts not related to loans Should normally be zero in A100. Account 12210100 (A/R Trade NIB I/C) will be used when money is received from a certain intercompany counterparty, but it is unknown for which invoices the mone...",
+          "source_excerpt": "Intercompany receivable & payable accounts not related to loans Should normally be zero in A100. Account 12210100 (A/R Trade NIB I/C) will be used when money is received from a certain intercompany counterparty, but it is unknown for which invoices the mone...",
+          "ordering_hint": 22,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        }
+      ],
+      "generation_plan": {
+        "plan_id": "plan-a100-account-usage-guidance-reference",
+        "candidate_id": "a100-account-usage-guidance-reference",
+        "plan_status": "insufficient_source",
+        "proposed_title": "A100 Account Usage Guidance",
+        "primary_action": "A100 account usage and profit center guidance",
+        "primary_t_code_or_app": null,
+        "target_audience": null,
+        "business_domain": null,
+        "purpose_context_block_ids": [],
+        "prerequisite_context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+          "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+          "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+        ],
+        "dependency_context_block_ids": [],
+        "role_context_block_ids": [],
+        "section_sequence": [
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-title",
+            "section_type": "title",
+            "sequence": 1,
+            "title": "Title",
+            "required": true,
+            "context_block_ids": [],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-required_inputs",
+            "section_type": "required_inputs",
+            "sequence": 2,
+            "title": "Required Inputs",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+              "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-procedure",
+            "section_type": "procedure",
+            "sequence": 3,
+            "title": "Procedure",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+              "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-warnings_exceptions",
+            "section_type": "warnings_exceptions",
+            "sequence": 4,
+            "title": "Warnings / Exceptions",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-references",
+            "section_type": "references",
+            "sequence": 5,
+            "title": "Related Transactions / References",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+              "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+              "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+              "ctx-a100-account-usage-guidance-reference-page-24-block-1"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-account-usage-guidance-reference-review-notes",
+            "section_type": "review_notes",
+            "sequence": 6,
+            "title": "Review Notes",
+            "required": true,
+            "context_block_ids": [],
+            "missing_evidence": true,
+            "review_flags": [
+              {
+                "code": "requires_human_review",
+                "severity": "warning",
+                "message": "Candidate plan is not ready for generation without human review.",
+                "evidence_ids": []
+              },
+              {
+                "code": "missing_steps",
+                "severity": "warning",
+                "message": "Source lacks sufficient executable procedural evidence.",
+                "evidence_ids": []
+              },
+              {
+                "code": "mostly_training_material",
+                "severity": "warning",
+                "message": "Upstream review flag: mostly_training_material.",
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "procedure_outline": [],
+        "validation_context_block_ids": [],
+        "troubleshooting_context_block_ids": [],
+        "warning_context_block_ids": [
+          "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+          "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+        ],
+        "exception_context_block_ids": [],
+        "example_context_block_ids": [],
+        "appendix_context_block_ids": [],
+        "images_to_include": [],
+        "tables_to_include": [],
+        "shared_context_ids": [],
+        "excluded_content_ids": [
+          "exclude-ctx-a100-account-usage-guidance-reference-page-15-block-5"
+        ],
+        "missing_information": [
+          {
+            "missing_information_id": "missing-a100-account-usage-guidance-reference-primary-system-transaction-or-application",
+            "candidate_id": "a100-account-usage-guidance-reference",
+            "description": "Primary system, transaction, or application",
+            "severity": "error",
+            "blocks_ready_generation": true,
+            "source_pages": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ],
+            "rationale": "The upstream boundary does not identify a primary executable system reference."
+          }
+        ],
+        "source_traceability": {
+          "source_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "source_unit_ids": [
+            "page-15",
+            "page-16",
+            "page-17",
+            "page-18",
+            "page-19",
+            "page-20",
+            "page-21",
+            "page-22",
+            "page-23",
+            "page-24"
+          ],
+          "text_span_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "evidence_ids": [
+            "a100-cash-accounts",
+            "a100-purpose",
+            "a100-usage-guidance"
+          ],
+          "boundary_range_ids": [
+            "a100-account-usage-guidance-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "review_flags": [
+          {
+            "code": "requires_human_review",
+            "severity": "warning",
+            "message": "Candidate plan is not ready for generation without human review.",
+            "evidence_ids": []
+          },
+          {
+            "code": "missing_steps",
+            "severity": "warning",
+            "message": "Source lacks sufficient executable procedural evidence.",
+            "evidence_ids": []
+          },
+          {
+            "code": "mostly_training_material",
+            "severity": "warning",
+            "message": "Upstream review flag: mostly_training_material.",
+            "evidence_ids": []
+          }
+        ],
+        "confidence": {
+          "score": 0.45,
+          "label": "low",
+          "rationale": "Source needs review before generation."
+        }
+      },
+      "plan_status": "insufficient_source",
+      "missing_information": [],
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate plan is not ready for generation without human review.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Source lacks sufficient executable procedural evidence.",
+          "evidence_ids": []
+        },
+        {
+          "code": "mostly_training_material",
+          "severity": "warning",
+          "message": "Upstream review flag: mostly_training_material.",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "candidate_title": "A100 Reconciliation Responsibilities",
+      "candidate_planning_status": "review_required",
+      "context_blocks": [
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "a100-objectives"
+            ],
+            "evidence_ids": [
+              "a100-objectives"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-1"
+            ],
+            "image_ids": [
+              "image_012"
+            ],
+            "image_placeholders": [
+              "{{image_012}}"
+            ],
+            "table_ids": []
+          },
+          "content_summary": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+          "source_excerpt": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+          "ordering_hint": 0,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "a100-objectives"
+            ],
+            "evidence_ids": [
+              "a100-objectives"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Course Objectives",
+          "source_excerpt": "Course Objectives",
+          "ordering_hint": 1,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "a100-objectives"
+            ],
+            "evidence_ids": [
+              "a100-objectives"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "At the end of this course, you will be able to: Explain why the A100 profit center exists including the impacts. Understand the chart of account used within A100. Identify the scenarios that flow through A100 profit center. Understand the requirements for r...",
+          "source_excerpt": "At the end of this course, you will be able to: Explain why the A100 profit center exists including the impacts. Understand the chart of account used within A100. Identify the scenarios that flow through A100 profit center. Understand the requirements for r...",
+          "ordering_hint": 2,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              34
+            ],
+            "source_unit_ids": [
+              "page-34"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Module 3 � Reconciliation",
+          "source_excerpt": "Module 3 � Reconciliation",
+          "ordering_hint": 3,
+          "related_process_or_reference": "A100 profit center review and reconciliation responsibilities",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              35
+            ],
+            "source_unit_ids": [
+              "page-35"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Reconciliation requirements",
+          "source_excerpt": "Reconciliation requirements",
+          "ordering_hint": 4,
+          "related_process_or_reference": "A100, FC-10",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              35
+            ],
+            "source_unit_ids": [
+              "page-35"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "All balance sheet accounts that have balances in the A100 profit center must be reconciled according to the balance sheet reconciliation policy. Cash accounts are considered to be high risk and need to be reconciled monthly. Intercompany loans are considere...",
+          "source_excerpt": "All balance sheet accounts that have balances in the A100 profit center must be reconciled according to the balance sheet reconciliation policy. Cash accounts are considered to be high risk and need to be reconciled monthly. Intercompany loans are considere...",
+          "ordering_hint": 5,
+          "related_process_or_reference": "A100, FC-10",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              35
+            ],
+            "source_unit_ids": [
+              "page-35"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "35",
+          "source_excerpt": "35",
+          "ordering_hint": 6,
+          "related_process_or_reference": "A100, FC-10",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              35
+            ],
+            "source_unit_ids": [
+              "page-35"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Profit Center A100 Admin",
+          "source_excerpt": "Profit Center A100 Admin",
+          "ordering_hint": 7,
+          "related_process_or_reference": "A100, FC-10",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-5",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "unrelated",
+          "intended_l4_usage": "exclude_from_l4",
+          "requirement": "excluded",
+          "traceability": {
+            "source_pages": [
+              35
+            ],
+            "source_unit_ids": [
+              "page-35"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Source block is not relevant to this candidate plan.",
+          "source_excerpt": "� 2018 Cargill, Incorporated. All rights reserved.",
+          "ordering_hint": 8,
+          "related_process_or_reference": "A100, FC-10",
+          "confidence": {
+            "score": 0.84,
+            "label": "high",
+            "rationale": "Deterministic exclusion signal."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "reference",
+          "intended_l4_usage": "include_as_reference",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              36
+            ],
+            "source_unit_ids": [
+              "page-36"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Action points prior to the quarter-end close",
+          "source_excerpt": "Action points prior to the quarter-end close",
+          "ordering_hint": 9,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "context_type": "input_requirement",
+          "intended_l4_usage": "include_inside_step",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              36
+            ],
+            "source_unit_ids": [
+              "page-36"
+            ],
+            "text_span_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Ensure that all equity accounts are reported in the correct profit center prior to the August close. Ensure that all balance sheet & pl accounts related to cash and are reported in A100 prior to the August close. Ensure that all cash balances (213xxxxx acco...",
+          "source_excerpt": "Ensure that all equity accounts are reported in the correct profit center prior to the August close. Ensure that all balance sheet & pl accounts related to cash and are reported in A100 prior to the August close. Ensure that all cash balances (213xxxxx acco...",
+          "ordering_hint": 10,
+          "related_process_or_reference": "A100",
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        }
+      ],
+      "generation_plan": {
+        "plan_id": "plan-a100-reconciliation-responsibilities-reference",
+        "candidate_id": "a100-reconciliation-responsibilities-reference",
+        "plan_status": "insufficient_source",
+        "proposed_title": "A100 Reconciliation Responsibilities",
+        "primary_action": "A100 profit center review and reconciliation responsibilities",
+        "primary_t_code_or_app": null,
+        "target_audience": null,
+        "business_domain": null,
+        "purpose_context_block_ids": [],
+        "prerequisite_context_block_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ],
+        "dependency_context_block_ids": [],
+        "role_context_block_ids": [],
+        "section_sequence": [
+          {
+            "section_id": "section-a100-reconciliation-responsibilities-reference-title",
+            "section_type": "title",
+            "sequence": 1,
+            "title": "Title",
+            "required": true,
+            "context_block_ids": [],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-reconciliation-responsibilities-reference-required_inputs",
+            "section_type": "required_inputs",
+            "sequence": 2,
+            "title": "Required Inputs",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+              "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-reconciliation-responsibilities-reference-procedure",
+            "section_type": "procedure",
+            "sequence": 3,
+            "title": "Procedure",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+              "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-reconciliation-responsibilities-reference-references",
+            "section_type": "references",
+            "sequence": 4,
+            "title": "Related Transactions / References",
+            "required": false,
+            "context_block_ids": [
+              "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+              "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+              "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+              "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+              "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+            ],
+            "missing_evidence": false,
+            "review_flags": []
+          },
+          {
+            "section_id": "section-a100-reconciliation-responsibilities-reference-review-notes",
+            "section_type": "review_notes",
+            "sequence": 5,
+            "title": "Review Notes",
+            "required": true,
+            "context_block_ids": [],
+            "missing_evidence": true,
+            "review_flags": [
+              {
+                "code": "requires_human_review",
+                "severity": "warning",
+                "message": "Candidate plan is not ready for generation without human review.",
+                "evidence_ids": []
+              },
+              {
+                "code": "missing_steps",
+                "severity": "warning",
+                "message": "Source lacks sufficient executable procedural evidence.",
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "procedure_outline": [],
+        "validation_context_block_ids": [],
+        "troubleshooting_context_block_ids": [],
+        "warning_context_block_ids": [],
+        "exception_context_block_ids": [],
+        "example_context_block_ids": [],
+        "appendix_context_block_ids": [],
+        "images_to_include": [
+          {
+            "image_id": "image_012",
+            "image_placeholder": "{{image_012}}",
+            "candidate_id": "a100-reconciliation-responsibilities-reference",
+            "source_page": 9,
+            "placement_type": "reference_only",
+            "target_section_id": "section-a100-reconciliation-responsibilities-reference-references",
+            "target_step_group_id": null,
+            "instructional_purpose": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+            "include": true,
+            "exclusion_reason": null,
+            "confidence": {
+              "score": 0.58,
+              "label": "medium",
+              "rationale": "Review-required source context."
+            },
+            "review_flags": []
+          }
+        ],
+        "tables_to_include": [],
+        "shared_context_ids": [],
+        "excluded_content_ids": [
+          "exclude-ctx-a100-reconciliation-responsibilities-reference-page-35-block-5"
+        ],
+        "missing_information": [
+          {
+            "missing_information_id": "missing-a100-reconciliation-responsibilities-reference-primary-system-transaction-or-application",
+            "candidate_id": "a100-reconciliation-responsibilities-reference",
+            "description": "Primary system, transaction, or application",
+            "severity": "error",
+            "blocks_ready_generation": true,
+            "source_pages": [
+              9,
+              34,
+              35,
+              36
+            ],
+            "rationale": "The upstream boundary does not identify a primary executable system reference."
+          }
+        ],
+        "source_traceability": {
+          "source_pages": [
+            9,
+            34,
+            35,
+            36
+          ],
+          "source_unit_ids": [
+            "page-9",
+            "page-34",
+            "page-35",
+            "page-36"
+          ],
+          "text_span_ids": [
+            "a100-objectives",
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-objectives",
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-1",
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        },
+        "review_flags": [
+          {
+            "code": "requires_human_review",
+            "severity": "warning",
+            "message": "Candidate plan is not ready for generation without human review.",
+            "evidence_ids": []
+          },
+          {
+            "code": "missing_steps",
+            "severity": "warning",
+            "message": "Source lacks sufficient executable procedural evidence.",
+            "evidence_ids": []
+          }
+        ],
+        "confidence": {
+          "score": 0.45,
+          "label": "low",
+          "rationale": "Source needs review before generation."
+        }
+      },
+      "plan_status": "insufficient_source",
+      "missing_information": [],
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate plan is not ready for generation without human review.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Source lacks sufficient executable procedural evidence.",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "generation_plans": [
+    {
+      "plan_id": "plan-a100-account-usage-guidance-reference",
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "plan_status": "insufficient_source",
+      "proposed_title": "A100 Account Usage Guidance",
+      "primary_action": "A100 account usage and profit center guidance",
+      "primary_t_code_or_app": null,
+      "target_audience": null,
+      "business_domain": null,
+      "purpose_context_block_ids": [],
+      "prerequisite_context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+        "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+        "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+      ],
+      "dependency_context_block_ids": [],
+      "role_context_block_ids": [],
+      "section_sequence": [
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-title",
+          "section_type": "title",
+          "sequence": 1,
+          "title": "Title",
+          "required": true,
+          "context_block_ids": [],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-required_inputs",
+          "section_type": "required_inputs",
+          "sequence": 2,
+          "title": "Required Inputs",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+            "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-procedure",
+          "section_type": "procedure",
+          "sequence": 3,
+          "title": "Procedure",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-account-usage-guidance-reference-page-15-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-15-block-4",
+            "ctx-a100-account-usage-guidance-reference-page-16-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-19-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-20-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-21-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-23-block-2"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-warnings_exceptions",
+          "section_type": "warnings_exceptions",
+          "sequence": 4,
+          "title": "Warnings / Exceptions",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-references",
+          "section_type": "references",
+          "sequence": 5,
+          "title": "Related Transactions / References",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-account-usage-guidance-reference-page-15-block-3",
+            "ctx-a100-account-usage-guidance-reference-page-16-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-17-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-17-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-18-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-19-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-20-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-21-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-22-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-22-block-2",
+            "ctx-a100-account-usage-guidance-reference-page-23-block-1",
+            "ctx-a100-account-usage-guidance-reference-page-24-block-1"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-account-usage-guidance-reference-review-notes",
+          "section_type": "review_notes",
+          "sequence": 6,
+          "title": "Review Notes",
+          "required": true,
+          "context_block_ids": [],
+          "missing_evidence": true,
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_training_material",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_training_material.",
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "procedure_outline": [],
+      "validation_context_block_ids": [],
+      "troubleshooting_context_block_ids": [],
+      "warning_context_block_ids": [
+        "ctx-a100-account-usage-guidance-reference-page-15-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-18-block-2",
+        "ctx-a100-account-usage-guidance-reference-page-24-block-2"
+      ],
+      "exception_context_block_ids": [],
+      "example_context_block_ids": [],
+      "appendix_context_block_ids": [],
+      "images_to_include": [],
+      "tables_to_include": [],
+      "shared_context_ids": [],
+      "excluded_content_ids": [
+        "exclude-ctx-a100-account-usage-guidance-reference-page-15-block-5"
+      ],
+      "missing_information": [
+        {
+          "missing_information_id": "missing-a100-account-usage-guidance-reference-primary-system-transaction-or-application",
+          "candidate_id": "a100-account-usage-guidance-reference",
+          "description": "Primary system, transaction, or application",
+          "severity": "error",
+          "blocks_ready_generation": true,
+          "source_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "rationale": "The upstream boundary does not identify a primary executable system reference."
+        }
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-18",
+          "page-19",
+          "page-20",
+          "page-21",
+          "page-22",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "evidence_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "boundary_range_ids": [
+          "a100-account-usage-guidance-reference-support-1"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate plan is not ready for generation without human review.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Source lacks sufficient executable procedural evidence.",
+          "evidence_ids": []
+        },
+        {
+          "code": "mostly_training_material",
+          "severity": "warning",
+          "message": "Upstream review flag: mostly_training_material.",
+          "evidence_ids": []
+        }
+      ],
+      "confidence": {
+        "score": 0.45,
+        "label": "low",
+        "rationale": "Source needs review before generation."
+      }
+    },
+    {
+      "plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "plan_status": "insufficient_source",
+      "proposed_title": "A100 Reconciliation Responsibilities",
+      "primary_action": "A100 profit center review and reconciliation responsibilities",
+      "primary_t_code_or_app": null,
+      "target_audience": null,
+      "business_domain": null,
+      "purpose_context_block_ids": [],
+      "prerequisite_context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+      ],
+      "dependency_context_block_ids": [],
+      "role_context_block_ids": [],
+      "section_sequence": [
+        {
+          "section_id": "section-a100-reconciliation-responsibilities-reference-title",
+          "section_type": "title",
+          "sequence": 1,
+          "title": "Title",
+          "required": true,
+          "context_block_ids": [],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-reconciliation-responsibilities-reference-required_inputs",
+          "section_type": "required_inputs",
+          "sequence": 2,
+          "title": "Required Inputs",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+            "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-reconciliation-responsibilities-reference-procedure",
+          "section_type": "procedure",
+          "sequence": 3,
+          "title": "Procedure",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+            "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-reconciliation-responsibilities-reference-references",
+          "section_type": "references",
+          "sequence": 4,
+          "title": "Related Transactions / References",
+          "required": false,
+          "context_block_ids": [
+            "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+            "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+            "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+            "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+            "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+          ],
+          "missing_evidence": false,
+          "review_flags": []
+        },
+        {
+          "section_id": "section-a100-reconciliation-responsibilities-reference-review-notes",
+          "section_type": "review_notes",
+          "sequence": 5,
+          "title": "Review Notes",
+          "required": true,
+          "context_block_ids": [],
+          "missing_evidence": true,
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "procedure_outline": [],
+      "validation_context_block_ids": [],
+      "troubleshooting_context_block_ids": [],
+      "warning_context_block_ids": [],
+      "exception_context_block_ids": [],
+      "example_context_block_ids": [],
+      "appendix_context_block_ids": [],
+      "images_to_include": [
+        {
+          "image_id": "image_012",
+          "image_placeholder": "{{image_012}}",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "source_page": 9,
+          "placement_type": "reference_only",
+          "target_section_id": "section-a100-reconciliation-responsibilities-reference-references",
+          "target_step_group_id": null,
+          "instructional_purpose": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+          "include": true,
+          "exclusion_reason": null,
+          "confidence": {
+            "score": 0.58,
+            "label": "medium",
+            "rationale": "Review-required source context."
+          },
+          "review_flags": []
+        }
+      ],
+      "tables_to_include": [],
+      "shared_context_ids": [],
+      "excluded_content_ids": [
+        "exclude-ctx-a100-reconciliation-responsibilities-reference-page-35-block-5"
+      ],
+      "missing_information": [
+        {
+          "missing_information_id": "missing-a100-reconciliation-responsibilities-reference-primary-system-transaction-or-application",
+          "candidate_id": "a100-reconciliation-responsibilities-reference",
+          "description": "Primary system, transaction, or application",
+          "severity": "error",
+          "blocks_ready_generation": true,
+          "source_pages": [
+            9,
+            34,
+            35,
+            36
+          ],
+          "rationale": "The upstream boundary does not identify a primary executable system reference."
+        }
+      ],
+      "source_traceability": {
+        "source_pages": [
+          9,
+          34,
+          35,
+          36
+        ],
+        "source_unit_ids": [
+          "page-9",
+          "page-34",
+          "page-35",
+          "page-36"
+        ],
+        "text_span_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "evidence_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "boundary_range_ids": [
+          "a100-reconciliation-responsibilities-reference-support-1",
+          "a100-reconciliation-responsibilities-reference-support-2"
+        ],
+        "image_ids": [
+          "image_012"
+        ],
+        "image_placeholders": [
+          "{{image_012}}"
+        ],
+        "table_ids": []
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate plan is not ready for generation without human review.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Source lacks sufficient executable procedural evidence.",
+          "evidence_ids": []
+        }
+      ],
+      "confidence": {
+        "score": 0.45,
+        "label": "low",
+        "rationale": "Source needs review before generation."
+      }
+    }
+  ],
+  "excluded_content": [
+    {
+      "excluded_content_id": "exclude-ctx-a100-account-usage-guidance-reference-page-15-block-5",
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "source_traceability": {
+        "source_pages": [
+          15
+        ],
+        "source_unit_ids": [
+          "page-15"
+        ],
+        "text_span_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "evidence_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "boundary_range_ids": [
+          "a100-account-usage-guidance-reference-support-1"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "exclusion_reason": "Content is not relevant to this candidate's L4 scope.",
+      "confidence": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "Deterministic exclusion signal."
+      },
+      "review_flags": []
+    },
+    {
+      "excluded_content_id": "exclude-ctx-a100-reconciliation-responsibilities-reference-page-35-block-5",
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "source_traceability": {
+        "source_pages": [
+          35
+        ],
+        "source_unit_ids": [
+          "page-35"
+        ],
+        "text_span_ids": [
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "evidence_ids": [
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "boundary_range_ids": [
+          "a100-reconciliation-responsibilities-reference-support-2"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "exclusion_reason": "Content is not relevant to this candidate's L4 scope.",
+      "confidence": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "Deterministic exclusion signal."
+      },
+      "review_flags": []
+    }
+  ],
+  "shared_context_registry": [],
+  "global_review_flags": [
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Executable steps are missing.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_training_material",
+      "severity": "info",
+      "message": "Source is training material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.5,
+    "label": "low",
+    "rationale": "At least one candidate requires review."
+  },
+  "traceability_summary": {
+    "candidate_context_count": 2,
+    "generation_plan_count": 2,
+    "context_block_count": 34,
+    "included_context_block_count": 32,
+    "excluded_content_count": 2,
+    "shared_context_count": 0,
+    "planned_image_count": 1,
+    "included_image_count": 1,
+    "planned_table_count": 0,
+    "included_table_count": 0,
+    "missing_information_count": 2,
+    "pages_with_context_count": 14,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": []
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "used_ai": false,
+    "fallback_used": true,
+    "ai_model_name": null,
+    "retry_count": 0,
+    "notes": [
+      "Deterministic support-context classification and L4 planning used.",
+      "input_fingerprint=800cc9dd345b91e7ccc23b0e1acb86802cc6261d0b91405e11ffbe78bffd0994"
+    ]
+  },
+  "diagnostics": {
+    "ai_attempted": false,
+    "validation_error_count": 1,
+    "repair_attempt_count": 0,
+    "fallback_reason": "AI support-context planner unavailable.",
+    "analyzed_page_count": 43,
+    "input_validation_notes": [],
+    "ai_validation_failures": [],
+    "reconciliation_notes": [
+      "Created 2 candidate support-context records.",
+      "Created 0 shared-context registry records."
+    ]
+  }
+}

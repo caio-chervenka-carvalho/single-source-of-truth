@@ -1,0 +1,844 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "contract_example",
+  "document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_role": {
+    "primary_role": "multi_l4",
+    "roles": [
+      "multi_l4",
+      "single_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.88,
+      "label": "high",
+      "rationale": "Document contains multiple procedural job aids in one source."
+    },
+    "evidence_ids": [
+      "clearing-f13-overview",
+      "clearing-f03-condition",
+      "clearing-chargeoff-condition"
+    ],
+    "notes": [
+      "Document contains multiple procedural job aids in one source."
+    ]
+  },
+  "detected_candidates": [
+    {
+      "candidate_id": "clearing-automatic-f13",
+      "candidate_title": "Run Automatic Clearing with F.13",
+      "process_name": "Automatic clearing manually triggered by user",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "F.13",
+        "reference_type": "t_code",
+        "role": "primary",
+        "description": "SAP automatic clearing transaction."
+      },
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-f13-overview",
+          "evidence_type": "text_span",
+          "page_number": 1,
+          "source_unit_id": "page-1",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Job Aid for clearing",
+          "text_snippet": "Automatic clearing manually triggered by the user uses F.13.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f13-inputs",
+          "evidence_type": "bullet_list",
+          "page_number": 1,
+          "source_unit_id": "page-1",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Run automatic clearing outside batch jobs",
+          "text_snippet": "Go into t-code F.13 and enter company code, GL account, and clearing date.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f13-parameters-screenshot",
+          "evidence_type": "image_description",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Automatic Clearing parameters",
+          "text_snippet": null,
+          "image_id": "image_001",
+          "image_placeholder": "{{image_001}}",
+          "image_description": "SAP Automatic Clearing screen with company code, G/L account, clearing date, test run, and output controls.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f13-output-control",
+          "evidence_type": "bullet_list",
+          "page_number": 3,
+          "source_unit_id": "page-3",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Output control",
+          "text_snippet": "Include documents that can be cleared, documents that cannot be cleared, and error messages.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source gives direct F.13 execution inputs, test-run guidance, output controls, and screenshot evidence.",
+      "procedural_strength": {
+        "score": 0.88,
+        "label": "high",
+        "rationale": "Procedural setup and execution evidence is present."
+      },
+      "confidence": {
+        "score": 0.86,
+        "label": "high",
+        "rationale": "F.13 is a clear primary clearing candidate."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "high",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 1,
+          "end_page": 7,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "clearing-f13-overview",
+          "end_evidence_id": "clearing-f13-output-control",
+          "rationale": "Pages 1-7 introduce and execute automatic clearing.",
+          "confidence": {
+            "score": 0.78,
+            "label": "high",
+            "rationale": "Pages 1-7 introduce and execute automatic clearing."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    },
+    {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "candidate_title": "Correct Assignment Fields with FB02",
+      "process_name": "Assignment/document field correction before clearing",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "FB02",
+        "reference_type": "t_code",
+        "role": "primary",
+        "description": "SAP document-change transaction used to update allowed assignment fields."
+      },
+      "supporting_t_codes_or_apps": [
+        {
+          "name": "FAGLL03",
+          "reference_type": "t_code",
+          "role": "supporting",
+          "description": "Can be used to access the document from G/L line item display."
+        }
+      ],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-fb02-condition",
+          "evidence_type": "text_span",
+          "page_number": 7,
+          "source_unit_id": "page-7",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Assignment field correction",
+          "text_snippet": "If clearing cannot be completed due to different assignment fields, the assignment field can be changed using FB02.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-fb02-initial-screen",
+          "evidence_type": "image_description",
+          "page_number": 8,
+          "source_unit_id": "page-8",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Change Document initial screen",
+          "text_snippet": null,
+          "image_id": "image_008",
+          "image_placeholder": "{{image_008}}",
+          "image_description": "SAP Change Document initial screen for document number, company code, and fiscal year.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-fb02-line-item",
+          "evidence_type": "text_span",
+          "page_number": 10,
+          "source_unit_id": "page-10",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Change assignment field",
+          "text_snippet": "Fields that can be altered are highlighted, including the assignment field.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-fb02-save",
+          "evidence_type": "numbered_step",
+          "page_number": 13,
+          "source_unit_id": "page-13",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Save changed assignment",
+          "text_snippet": "Once assignment field has been changed, save and return to the line items.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source describes when assignment correction is needed and shows the FB02 document-change path.",
+      "procedural_strength": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Several executable steps and screenshots are present."
+      },
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "FB02 is a clear separate process within the source."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "medium",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 7,
+          "end_page": 13,
+          "included_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "clearing-fb02-condition",
+          "end_evidence_id": "clearing-fb02-save",
+          "rationale": "Pages 7-13 describe FB02 correction before returning to clearing.",
+          "confidence": {
+            "score": 0.78,
+            "label": "high",
+            "rationale": "Pages 7-13 describe FB02 correction before returning to clearing."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    },
+    {
+      "candidate_id": "clearing-manual-gl-f03",
+      "candidate_title": "Manually Clear G/L Open Items with F-03",
+      "process_name": "Manual G/L account clearing",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "F-03",
+        "reference_type": "t_code",
+        "role": "primary",
+        "description": "SAP manual G/L clearing transaction."
+      },
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        22,
+        23,
+        24,
+        25
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-f03-condition",
+          "evidence_type": "text_span",
+          "page_number": 13,
+          "source_unit_id": "page-13",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Manual clearing",
+          "text_snippet": "If assignment is the only difference, items can also be cleared using manual clearing t-code F-03.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f03-header",
+          "evidence_type": "image_description",
+          "page_number": 14,
+          "source_unit_id": "page-14",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Clear G/L Account header",
+          "text_snippet": null,
+          "image_id": "image_014",
+          "image_placeholder": "{{image_014}}",
+          "image_description": "SAP Clear G/L Account header data screen with account, company code, clearing date, and open item selections.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f03-select-items",
+          "evidence_type": "text_span",
+          "page_number": 15,
+          "source_unit_id": "page-15",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Select open items",
+          "text_snippet": "Use select all and deactivate to unselect everything, then highlight documents to clear against each other.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f03-tolerance",
+          "evidence_type": "text_span",
+          "page_number": 16,
+          "source_unit_id": "page-16",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Tolerance clearing",
+          "text_snippet": "If the balance is below tolerance, save to clear and a document will generate.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-f03-additional-selections",
+          "evidence_type": "text_span",
+          "page_number": 22,
+          "source_unit_id": "page-22",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Additional selections",
+          "text_snippet": "Restrict data in F-03 by using additional selections such as profit center.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source explains manual G/L clearing with F-03, including inputs, item selection, tolerance behavior, and filtering.",
+      "procedural_strength": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "Manual clearing steps and screenshots are present."
+      },
+      "confidence": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "F-03 manual clearing is a distinct L4 candidate."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "high",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 13,
+          "end_page": 25,
+          "included_pages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "clearing-f03-condition",
+          "end_evidence_id": "clearing-f03-additional-selections",
+          "rationale": "Manual clearing spans the F-03 sections outside the charge-off sub-flow.",
+          "confidence": {
+            "score": 0.78,
+            "label": "high",
+            "rationale": "Manual clearing spans the F-03 sections outside the charge-off sub-flow."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    },
+    {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "candidate_title": "Charge Off or Write Off Clearing Differences",
+      "process_name": "Charge-off/write-off handling during clearing",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "F-03",
+        "reference_type": "t_code",
+        "role": "primary",
+        "description": "Charge-off flow is performed from the F-03 clearing process."
+      },
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-chargeoff-condition",
+          "evidence_type": "text_span",
+          "page_number": 18,
+          "source_unit_id": "page-18",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Charge off condition",
+          "text_snippet": "If the balance is too large to clear and should be written off to P&L, charge off the balance.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-chargeoff-button",
+          "evidence_type": "text_span",
+          "page_number": 19,
+          "source_unit_id": "page-19",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Charge off difference",
+          "text_snippet": "Enter on the charge off difference button to raise the overview screen.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-chargeoff-account",
+          "evidence_type": "text_span",
+          "page_number": 20,
+          "source_unit_id": "page-20",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Write-off account",
+          "text_snippet": "Enter the account to write off the balance to and include reference and description.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-chargeoff-journal",
+          "evidence_type": "image_description",
+          "page_number": 21,
+          "source_unit_id": "page-21",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Journal-style input",
+          "text_snippet": null,
+          "image_id": "image_021",
+          "image_placeholder": "{{image_021}}",
+          "image_description": "SAP G/L account item screen used to add write-off details and account assignment.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "clearing-chargeoff-posted-doc",
+          "evidence_type": "image_description",
+          "page_number": 22,
+          "source_unit_id": "page-22",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Generated clearing document",
+          "text_snippet": null,
+          "image_id": "image_022",
+          "image_placeholder": "{{image_022}}",
+          "image_description": "SAP Display Document general ledger view for the generated clearing/write-off document.",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The approved contract treats charge-off/write-off handling as its own L4 candidate with dedicated condition, input, account, and posted-document evidence.",
+      "procedural_strength": {
+        "score": 0.81,
+        "label": "high",
+        "rationale": "The sub-flow has an actionable condition and several execution steps."
+      },
+      "confidence": {
+        "score": 0.8,
+        "label": "high",
+        "rationale": "The source has enough evidence for a separate L4 candidate."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "medium",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 18,
+          "end_page": 22,
+          "included_pages": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "clearing-chargeoff-condition",
+          "end_evidence_id": "clearing-chargeoff-posted-doc",
+          "rationale": "Pages 18-22 describe the charge-off/write-off sub-flow.",
+          "confidence": {
+            "score": 0.78,
+            "label": "high",
+            "rationale": "Pages 18-22 describe the charge-off/write-off sub-flow."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "candidate_id": "clearing-fagll03-investigation-support",
+      "candidate_title": "Investigate Clearing Errors with FAGLL03",
+      "process_name": "Investigation/review using FAGLL03",
+      "candidate_type": "rejected_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [
+        {
+          "name": "FAGLL03",
+          "reference_type": "t_code",
+          "role": "mentioned_only",
+          "description": "Mentioned as support for investigating clearing errors."
+        }
+      ],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        7
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-fagll03-support",
+          "evidence_type": "text_span",
+          "page_number": 7,
+          "source_unit_id": "page-7",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Investigation support",
+          "text_snippet": "This error can be identified by running FAGLL03 and summarizing by Assignment.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "FAGLL03 appears as an investigation aid, not as a complete standalone procedural candidate in this source.",
+      "procedural_strength": {
+        "score": 0.35,
+        "label": "low",
+        "rationale": "Only a support mention is present."
+      },
+      "confidence": {
+        "score": 0.64,
+        "label": "medium",
+        "rationale": "The support role is clear, but standalone scope is incomplete."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "none",
+      "downstream_boundary_hints": [],
+      "missing_information": [
+        "Standalone objective",
+        "Executable step sequence",
+        "Boundary evidence"
+      ],
+      "review_flags": [
+        {
+          "code": "supporting_tcode_only",
+          "severity": "warning",
+          "message": "FAGLL03 is used as support context, not a primary L4 candidate.",
+          "evidence_ids": [
+            "clearing-fagll03-support"
+          ]
+        }
+      ],
+      "rejection_reason": {
+        "code": "supporting_reference_only",
+        "explanation": "FAGLL03 is a supporting investigation reference in this document.",
+        "evidence_ids": [
+          "clearing-fagll03-support"
+        ]
+      }
+    },
+    {
+      "candidate_id": "clearing-fbb1-journal-support",
+      "candidate_title": "Post Supporting Journal with FBB1",
+      "process_name": "Supporting journal entry before clearing",
+      "candidate_type": "rejected_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [
+        {
+          "name": "FBB1",
+          "reference_type": "t_code",
+          "role": "mentioned_only",
+          "description": "Mentioned as a supporting journal entry transaction."
+        }
+      ],
+      "business_domain": "Record-to-Report / General Ledger Clearing",
+      "source_pages": [
+        7
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "clearing-fbb1-mention",
+          "evidence_type": "text_span",
+          "page_number": 7,
+          "source_unit_id": "page-7",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Journal support",
+          "text_snippet": "A journal entry will need to be made using FBB1 before manual clearing.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "FBB1 is mentioned as required support, but the document does not provide a full FBB1 procedure.",
+      "procedural_strength": {
+        "score": 0.2,
+        "label": "very_low",
+        "rationale": "Only a mention is present."
+      },
+      "confidence": {
+        "score": 0.58,
+        "label": "medium",
+        "rationale": "The rejection is based on missing procedural evidence."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "none",
+      "downstream_boundary_hints": [],
+      "missing_information": [
+        "FBB1 step sequence",
+        "Screenshots",
+        "Expected validation outcome"
+      ],
+      "review_flags": [
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "FBB1 lacks standalone executable steps.",
+          "evidence_ids": [
+            "clearing-fbb1-mention"
+          ]
+        }
+      ],
+      "rejection_reason": {
+        "code": "insufficient_evidence",
+        "explanation": "FBB1 is not sufficiently procedural in this source.",
+        "evidence_ids": [
+          "clearing-fbb1-mention"
+        ]
+      }
+    }
+  ],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [
+    {
+      "name": "FAGLL03",
+      "reference_type": "t_code",
+      "role": "supporting",
+      "description": "Supports investigation of clearing errors."
+    },
+    {
+      "name": "FBB1",
+      "reference_type": "t_code",
+      "role": "supporting",
+      "description": "Supports journal entry handling before clearing."
+    }
+  ],
+  "review_flags": [
+    {
+      "code": "multiple_processes_in_candidate",
+      "severity": "info",
+      "message": "The source contains several separable L4 processes.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.86,
+    "label": "high",
+    "rationale": "Multiple L4 candidates are supported while support-only T-codes remain rejected/supporting."
+  },
+  "traceability_summary": {
+    "candidate_count": 6,
+    "generatable_candidate_count": 4,
+    "rejected_candidate_count": 2,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 20,
+    "pages_with_evidence_count": 15,
+    "image_evidence_count": 5,
+    "table_evidence_count": 0,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Example output uses representative extracted pages and source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp/Clearing job aids/Processed/text.txt",
+    "processed_images_dir": "temp/Clearing job aids/Processed/images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "notes": []
+  }
+}

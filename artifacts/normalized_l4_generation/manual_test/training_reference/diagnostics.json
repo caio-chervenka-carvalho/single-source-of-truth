@@ -1,0 +1,72 @@
+{
+  "run_id": "cd9c87db-4aad-4263-860b-12da07f8bd82",
+  "generated_at": "2026-07-13T19:12:34.704212+00:00",
+  "module_version": "normalized_l4_generation.v1",
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "generation_status": "completed",
+  "generated_l4_count": 2,
+  "blocked_candidate_count": 0,
+  "skipped_candidate_count": 0,
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/manual_test/training_reference/manifest.json",
+  "diagnostics": {
+    "candidate_count": 2,
+    "eligible_candidate_count": 2,
+    "generated_l4_count": 2,
+    "blocked_candidate_count": 0,
+    "skipped_candidate_count": 0,
+    "ai_provider": "openai",
+    "ai_model_name": "gpt-5.5",
+    "candidate_diagnostics": [
+      {
+        "candidate_id": "a100-account-usage-guidance-reference",
+        "ai_attempted": true,
+        "retry_count": 0,
+        "repair_count": 0,
+        "document_status": "ready_with_warnings",
+        "failure_reason": null
+      },
+      {
+        "candidate_id": "a100-reconciliation-responsibilities-reference",
+        "ai_attempted": true,
+        "retry_count": 0,
+        "repair_count": 1,
+        "document_status": "ready_with_warnings",
+        "failure_reason": null
+      }
+    ],
+    "upstream_diagnostics": {
+      "run_id": "2cedb150-d199-4a64-95b7-588146359dd7",
+      "generated_at": "2026-07-12T19:27:54.361604+00:00",
+      "module_version": "support_context_and_l4_generation_plan.v1",
+      "schema_version": "support_context_and_l4_generation_plan.v1",
+      "document_id": "A100 slide deck",
+      "source_file_name": "A100 slide deck.pptx",
+      "document_role": "training_reference",
+      "planning_status": "requires_review",
+      "upstream_artifacts": {
+        "boundary_schema_version": "primary_support_boundary_detection.v1",
+        "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+        "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/training_reference/a100_slide_deck.boundaries.json",
+        "boundary_diagnostics_artifact_path": null,
+        "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136"
+      },
+      "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136",
+      "result_artifact_path": "artifacts/support_context_and_l4_generation_plan/training_reference/a100_slide_deck.plan.json",
+      "diagnostics": {
+        "candidate_context_count": 2,
+        "generation_plan_count": 2,
+        "context_block_count": 34,
+        "shared_context_count": 0,
+        "retry_count": 0,
+        "ai_attempted": false,
+        "used_ai": false,
+        "fallback_used": true,
+        "fallback_reason": "AI support-context planner unavailable.",
+        "scenario": "training_reference",
+        "use_ai_requested": false
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "docx_template_rendering_manifest.v1",
+  "run_id": "061534be-9a69-4bbf-b88e-e2c39003c002",
+  "source_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process",
+  "template_path": "src/modules/l4_taxonomy/template/level_4_taxonomy_template.docx",
+  "output_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/workshop_weak_source/bsr_control_2_crp_process",
+  "rendering_status": "completed",
+  "normalized_l4_input_count": 0,
+  "generated_docx_count": 1,
+  "failure_docx_generated": true,
+  "generated_documents": [
+    {
+      "input_json_path": null,
+      "l4_document_id": null,
+      "candidate_id": null,
+      "l4_title": "L4 Document Not Generated",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/workshop_weak_source/bsr_control_2_crp_process/failed_BSR – Control 2 & CRP Process.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": true,
+      "failure_reasons": [
+        "Candidate plan status is no_plan; no normalized L4 generated.",
+        "Candidate is not eligible for normalized L4 generation: no_plan.",
+        "Executable procedural step sequence",
+        "Supported L4 generation scope",
+        "Generation status: empty"
+      ],
+      "warnings": [
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    }
+  ],
+  "warnings": [
+    "{{introduction_purpose}} is split across runs at body.paragraph[3].",
+    "{{sub_process_general_concepts}} is split across runs at body.paragraph[6].",
+    "{{exceptions_and_troubleshooting}} is split across runs at body.paragraph[12].",
+    "{{Appendix}} is split across runs at body.paragraph[15].",
+    "LibreOffice soffice executable was not found."
+  ],
+  "errors": [],
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/workshop_weak_source/bsr_control_2_crp_process/diagnostics.json",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/workshop_weak_source/bsr_control_2_crp_process/manifest.json",
+  "upstream_manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/manifest.json",
+  "upstream_diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/workshop_weak_source/bsr_control_2_crp_process/diagnostics.json",
+  "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_061534be-9a69-4bbf-b88e-e2c39003c002_a7e5tt55"
+}

@@ -1,0 +1,117 @@
+--- PAGE 1 ---
+
+BSR – Control 2 	&
+CRP Process
+April 2024
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows the Thrive trademarked logo in black text on a plain white background, indicating branding for a system, platform, or corporate program named Thrive. This appears to be a logo or cover graphic rather than a process screenshot or operational screen, and it suggests the source document is likely associated with a branded business application, learning platform, employee enablement tool, or internal corporate initiative carrying the Thrive name.
+Image hints: Thrive, branding, platform, corporate program, learning system
+
+
+www.cargill.com
+
+--- PAGE 2 ---
+
+Control 2
+
+2
+
+--- PAGE 3 ---
+
+Control 2
+
+3
+
+--- PAGE 4 ---
+
+CRP Process
+
+4
+
+--- PAGE 5 ---
+
+CRP – Controller’s Review Package
+
+The required level of precision is specific for CRP control and for a BGC in a consolidated perspective, based on  the  following BGC assets levels:
+
+[IMAGE BLOCK]
+Image type: table
+Image description: The image shows a reference table used as a policy or governance job aid for determining precision thresholds based on an organization�s asset size. It lists bands for BGC�s assets, excluding intercompany balances, and maps each band to a CRP level of precision for external financial statement reporting and an LLFS level of precision for internal financial statements. The thresholds increase with larger asset ranges, and the table notes that LLFS precision is not required for entities with assets below $100 million. This appears to be related to finance, accounting, audit materiality, or financial reporting controls, likely used by controllership, reporting, or risk teams to apply standardized precision or materiality levels across entities.
+Image hints: finance, accounting policy, materiality thresholds, financial reporting, internal controls, external financial statements, internal financial statements
+
+
+5
+
+--- PAGE 6 ---
+
+CRP – Sections
+
+Provides information about important items or issues with potential impact on the financial statements, internal control or significant changes affecting the Business.
+Performed to ensure that material business impact items are captured in the financial stataments and / or are monitored for future impact.
+
+Watchlist
+
+Analytical review of all Financial Statements with the objective of detecting material misstatements in the financial statements. For each balance sheet item, comments are presented on the analyzes carried out and the comparison with expectations.
+
+CRP
+
+BS and IS analysis
+
+Provides additional information about items that have had an impact on the financial statements or may have an impact in the future (accounts with issues). Additionally, it includes questions about the LLFSR in compliance with policy and errors detected.
+
+Certification
+
+6
+
+6
+
+--- PAGE 7 ---
+
+CRP - Watchlist
+
+Communication process for out of period adjustments
++1M -  Regional Controller & FOL & GOL
++25M – Audit Commitee
+
+7
+
+--- PAGE 8 ---
+
+CRP – Certification Letter
+
+8
+
+--- PAGE 9 ---
+
+BSR Process Contribution Points
+
+Preparer and approver are responsible for classifying items as correct, incorrect or unknown
+
+Analyze balance variances according to account nature
+
+DIT – Be analytical and accurate in explanations
+
+Action plan description detailed and accurate
+
+Updated reconciliation support and evidence
+
+Financial statements
+100% reconciled
+
+[IMAGE BLOCK]
+Image type: photo
+Image description: The image shows a group of business professionals in formal office attire standing in a modern corporate hallway and engaging in multiple small-group conversations, with several people holding tablets or notebooks. This appears to represent workplace collaboration, networking, stakeholder discussions, or pre-meeting coordination in a corporate or professional services environment. The setting and attire suggest a white-collar business context, likely related to management, consulting, sales, client engagement, team communication, or executive collaboration rather than a technical system screen or process document.
+Image hints: corporate, business meeting, collaboration, professional services, networking, office environment
+
+
+9
+
+--- PAGE 10 ---
+
+Q&A
+
+10
+
+--- PAGE 11 ---

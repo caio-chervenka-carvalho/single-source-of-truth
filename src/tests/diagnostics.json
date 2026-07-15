@@ -1,0 +1,62 @@
+{
+  "run_id": "2af3dbf3-9bf5-4c81-b6c7-b3bcb66128dd",
+  "generated_at": "2026-07-13T17:28:39.602866+00:00",
+  "module_version": "normalized_l4_generation.v1",
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "generation_status": "completed",
+  "generated_l4_count": 1,
+  "blocked_candidate_count": 0,
+  "manifest_path": "tests/manifest.json",
+  "diagnostics": {
+    "candidate_count": 1,
+    "eligible_candidate_count": 1,
+    "generated_l4_count": 1,
+    "blocked_candidate_count": 0,
+    "ai_provider": "openai",
+    "ai_model_name": "gpt-5.5",
+    "candidate_diagnostics": [
+      {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "ai_attempted": true,
+        "retry_count": 0,
+        "repair_count": 0,
+        "document_status": "ready_for_docx",
+        "failure_reason": null
+      }
+    ],
+    "upstream_diagnostics": {
+      "run_id": "5c8b0b85-87c6-439f-9bae-cb4234a42d7a",
+      "generated_at": "2026-07-12T19:27:54.337704+00:00",
+      "module_version": "support_context_and_l4_generation_plan.v1",
+      "schema_version": "support_context_and_l4_generation_plan.v1",
+      "document_id": "CFIN ZFIN60 job Aid",
+      "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+      "document_role": "single_l4",
+      "planning_status": "completed",
+      "upstream_artifacts": {
+        "boundary_schema_version": "primary_support_boundary_detection.v1",
+        "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+        "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/single_l4/cfin_zfin60_job_aid.boundaries.json",
+        "boundary_diagnostics_artifact_path": null,
+        "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296"
+      },
+      "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296",
+      "result_artifact_path": "artifacts/support_context_and_l4_generation_plan/single_l4/cfin_zfin60_job_aid.plan.json",
+      "diagnostics": {
+        "candidate_context_count": 1,
+        "generation_plan_count": 1,
+        "context_block_count": 87,
+        "shared_context_count": 0,
+        "retry_count": 0,
+        "ai_attempted": false,
+        "used_ai": false,
+        "fallback_used": true,
+        "fallback_reason": "AI support-context planner unavailable.",
+        "scenario": "single_l4",
+        "use_ai_requested": false
+      }
+    }
+  }
+}

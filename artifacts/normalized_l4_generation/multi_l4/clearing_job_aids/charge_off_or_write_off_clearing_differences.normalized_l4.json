@@ -1,0 +1,1654 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-clearing-charge-off-write-off-difference",
+  "candidate_id": "clearing-charge-off-write-off-difference",
+  "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+  "source_document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_status": "ready_for_docx",
+  "l4_title": "Charge Off or Write Off Clearing Differences",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "Use this guide when an F-03 G/L account clearing difference must be charged off or written off rather than cleared only through tolerance. The process supports entering the account for the remaining balance, reviewing other currency balances, and saving the clearing so a clearing document is generated.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "Tolerance-based clearing writes off to misc.-OIM clearing in the balance sheet. When a balance is too large to clear through tolerance, the charge-off/write-off handling is used. The write-off account is the account selected to receive the balance; this is normally a P&L code, but it can be a balance sheet code in some circumstances. When the posting is made, differences on currencies 30 and 32 clear to the translation gain or losses P&L account.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "If the balance is above the tolerance, the system notifies you when you save that the items cannot be cleared in that way. In that situation, handle the remaining balance through the charge-off/write-off flow. For the write-off account, use the account appropriate for the balance being written off; normally this is a P&L code, but in some circumstances it can be a balance sheet code. If you want the clearing to use the current date and date values are already populated, remove those values so they repopulate with the current date.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Use posted-document display views to confirm the accounting result after the clearing is saved. The data entry view and general ledger view can be used as validation views for the posted accounting document. When the clearing is saved successfully, a clearing document is generated.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-22-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "Charge-off/write-off handling during clearing",
+    "primary_t_code_or_app": {
+      "name": "F-03",
+      "reference_type": "t_code",
+      "role": "primary",
+      "description": "Charge-off flow is performed from the F-03 clearing process."
+    },
+    "normalized_text": "# Charge Off or Write Off Clearing Differences\n\n## Procedure\n\n1. In the F-03 clearing process, review whether the remaining difference can be cleared by tolerance. Tolerance write-offs post to misc.-OIM clearing in the balance sheet. If the balance is above tolerance, the system notifies you on save that the items cannot be cleared in that way; continue with the charge-off/write-off handling.\n\n2. On the Clear G/L Account Process open items screen, identify the remaining difference to be charged off. Use the Charge off difference button to raise the next screen.\n\n{{image_025}}\n\n3. On the Clear G/L Account Display Overview screen, enter the account to which the balance should be written off. Normally this is a P&L code, but in some circumstances it can be a balance sheet code.\n\n{{image_026}}\n\n4. From the display overview, press Enter to go to the input screen for the new transaction. The input screen looks like a standard permanent journal screen.\n\n{{image_027}}\n\n5. On the G/L account item entry screen, enter the required line details for the write-off. If you want to clear or write the whole remaining balance off to one code, enter * in the value field. If you want to clear with the current date and date values are populated, remove those values so they repopulate with the current date.\n\n{{image_028}}\n\n6. Once the details are correct, press Enter. The system shows the balances for the other currencies. Review the balances and the clearing details before saving.\n\n{{image_029}}\n\n7. Save the clearing when you are satisfied with the details. The posting clears differences on currencies 30 and 32 to the translation gain or losses P&L account, and a clearing document is generated.",
+    "images": {
+      "image_025": {
+        "image_id": "image_025",
+        "placeholder": "{{image_025}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_025.png",
+        "source_page": 19,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-charge-off-write-off-difference-2",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" displaying open items for a general ledger account related to taxes and VAT payable...",
+        "visual_description": "This screenshot shows an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" displaying open items for a general ledger account related to taxes and VAT payable. The interface includes tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, and lists accounting line items with document numbers, posting dates, references, profit center, and GBP gross amounts, suggesting a process for reconciling and clearing outstanding G/L entries. The entries reference netting activity and VAT/tax payable balances, indicating use by finance or shared services teams for period-end reconciliation, tax accounting, or open-item clearing. The processing status section shows assigned versus not assigned amounts and a warning that the difference is too large for clearing, which suggests this screen is part of an exception-handling or balance-matching workflow in S...",
+        "metadata": {
+          "sha256": "9c27c9333abcadfbb2daee86c65a02cced965de180ecc4469f293e8d5eef598f",
+          "width": 624,
+          "height": 360,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_025"
+          ],
+          "image_placeholders": [
+            "{{image_025}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_026": {
+        "image_id": "image_026",
+        "placeholder": "{{image_026}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_026.png",
+        "source_page": 20,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-charge-off-write-off-difference-3",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Display Overview,\" showing a general ledger clearing or open-item processing page used by accounting or sha...",
+        "visual_description": "This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Display Overview,\" showing a general ledger clearing or open-item processing page used by accounting or shared services teams. The screen includes fields for document date, posting date, document type, company code, currency, fiscal year, period, translation date, and reference information, along with options such as processing open items, choosing open items, displaying currency, account model, and taxes. The lower section is structured to display line items in document currency with columns for posting key, business area, account, amount, and tax amount, suggesting the document is related to financial posting, reconciliation, journal processing, or G/L account clearing within SAP.",
+        "metadata": {
+          "sha256": "8b955fd4e24db53c400fc9e37e61ffd94c8a313ecee9a377ea0aefec09ee5b06",
+          "width": 624,
+          "height": 606,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_026"
+          ],
+          "image_placeholders": [
+            "{{image_026}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_027": {
+        "image_id": "image_027",
+        "placeholder": "{{image_027}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_027.png",
+        "source_page": 21,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-charge-off-write-off-difference-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screenshot titled \"Clear G/L Account Display Overview,\" showing a general ledger account clearing transaction used by accounting or shared services teams to proces...",
+        "visual_description": "This appears to be an SAP ERP finance screenshot titled \"Clear G/L Account Display Overview,\" showing a general ledger account clearing transaction used by accounting or shared services teams to process and reconcile open items. The screen includes fields such as document date, posting date, document number, company code 1036, currency GBP, fiscal year 2023, reference \"Clear May,\" and header text \"Clear may values,\" which suggests a month-end or periodic clearing activity for balance sheet or suspense accounts. The interface also shows options for processing open items, choosing open items, displaying currency, and taxes, indicating this is likely part of a financial close, account reconciliation, or journal posting workflow within SAP FI.",
+        "metadata": {
+          "sha256": "26fe8fa5898355619aa9f5c7b359111a564c4ce4ed88ef9271e8b6b11cade9ad",
+          "width": 624,
+          "height": 563,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_027"
+          ],
+          "image_placeholders": [
+            "{{image_027}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_028": {
+        "image_id": "image_028",
+        "placeholder": "{{image_028}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_028.png",
+        "source_page": 21,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-charge-off-write-off-difference-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting data-entry screen for adding a General Ledger account item, specifically a credit entry tied to a VAT or tax account for company code 1036, SUN VALLEY...",
+        "visual_description": "This appears to be an SAP ERP financial accounting data-entry screen for adding a General Ledger account item, specifically a credit entry tied to a VAT or tax account for company code 1036, SUN VALLEY FOODS LTD. The form shows fields for G/L account, amount in GBP, tax code, cost center, order, profit center, WBS element, network, purchasing document, assignment, and text, alongside a coding block popup used to assign controlling and profitability dimensions such as profit center, segment, partner segment, sales order, plant, material, and country attributes. The references to taxes, write-off text, open item processing, and account assignment suggest this is part of an accounting or finance operations process for journal entry posting, VAT clearing, or month-end/general ledger transaction handling within SAP FI/CO.",
+        "metadata": {
+          "sha256": "d8f3d23d1a603b8d163caf95daf07c3bbdecfd15417c2fe87da7c34c8b91cd9f",
+          "width": 624,
+          "height": 207,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_028"
+          ],
+          "image_placeholders": [
+            "{{image_028}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_029": {
+        "image_id": "image_029",
+        "placeholder": "{{image_029}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_029.png",
+        "source_page": 21,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-charge-off-write-off-difference-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting transaction screen used to clear a G/L account and correct a general ledger account item, likely within the accounts or tax accounting process. The sc...",
+        "visual_description": "This appears to be an SAP ERP financial accounting transaction screen used to clear a G/L account and correct a general ledger account item, likely within the accounts or tax accounting process. The screen shows company code 1036 for SUN VALLEY FOODS LTD and G/L account 64860010 labeled TAXES-VAT, with fields for amount, tax code, group currency amounts, settlement period, and reference keys, suggesting a posting or adjustment workflow for open items. The presence of actions such as choosing open items and processing open items indicates this is likely part of a manual reconciliation, correction, or clearing activity performed by finance or shared services teams managing VAT and ledger accuracy.",
+        "metadata": {
+          "sha256": "fcf1dae3f75407ff05421e74903f95b16dd3e801a93b94a4998fb8e41c439682",
+          "width": 624,
+          "height": 321,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_029"
+          ],
+          "image_placeholders": [
+            "{{image_029}}"
+          ],
+          "table_ids": []
+        }
+      }
+    },
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [
+        "step-clearing-charge-off-write-off-difference-1",
+        "step-clearing-charge-off-write-off-difference-2",
+        "step-clearing-charge-off-write-off-difference-3",
+        "step-clearing-charge-off-write-off-difference-4"
+      ],
+      "covered_context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-7",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-8",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-9",
+        "ctx-clearing-charge-off-write-off-difference-page-22-block-1"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+      "context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          18,
+          19,
+          21
+        ],
+        "source_unit_ids": [
+          "primary_t_code_or_app",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "evidence_ids": [
+          "primary_t_code_or_app",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+      "context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          18,
+          20,
+          21
+        ],
+        "source_unit_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+        ],
+        "evidence_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+      "context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-7"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          18,
+          20,
+          21
+        ],
+        "source_unit_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7"
+        ],
+        "evidence_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+      "context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-22-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          18,
+          21,
+          22
+        ],
+        "source_unit_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-22-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-22-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "evidence_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-22-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_024",
+          "image_030"
+        ],
+        "image_placeholders": [
+          "{{image_024}}",
+          "{{image_030}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+      "context_block_ids": [
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-7",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-8",
+        "ctx-clearing-charge-off-write-off-difference-page-21-block-9",
+        "ctx-clearing-charge-off-write-off-difference-page-18-block-3"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "source_unit_ids": [
+          "primary_t_code_or_app",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "evidence_ids": [
+          "primary_t_code_or_app",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-7",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-8",
+          "ctx-clearing-charge-off-write-off-difference-page-21-block-9"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_025",
+          "image_026",
+          "image_027",
+          "image_028",
+          "image_029"
+        ],
+        "image_placeholders": [
+          "{{image_025}}",
+          "{{image_026}}",
+          "{{image_027}}",
+          "{{image_028}}",
+          "{{image_029}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [
+        "image_025",
+        "image_026",
+        "image_027",
+        "image_028",
+        "image_029"
+      ],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {
+      "image_025": {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-19-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_025"
+          ],
+          "image_placeholders": [
+            "{{image_025}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_025"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_026": {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-20-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_026"
+          ],
+          "image_placeholders": [
+            "{{image_026}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_026"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_027": {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-2"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_027"
+          ],
+          "image_placeholders": [
+            "{{image_027}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_027"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_028": {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-4"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_028"
+          ],
+          "image_placeholders": [
+            "{{image_028}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_028"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_029": {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "evidence_ids": [
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+            "ctx-clearing-charge-off-write-off-difference-page-21-block-6"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_029"
+          ],
+          "image_placeholders": [
+            "{{image_029}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_029"
+        ],
+        "table_ids": [],
+        "notes": []
+      }
+    },
+    "validation_statements": [
+      {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [
+          "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+          "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+          "ctx-clearing-charge-off-write-off-difference-page-22-block-1"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            18,
+            20,
+            22
+          ],
+          "source_unit_ids": [
+            "page-18",
+            "page-20",
+            "page-22"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-posted-doc",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-posted-doc",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1",
+            "clearing-charge-off-write-off-difference-shared-1",
+            "clearing-manual-gl-f03-shared-1"
+          ],
+          "image_ids": [
+            "image_024",
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_024}}",
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "clearing-charge-off-write-off-difference",
+        "generation_plan_id": "plan-clearing-charge-off-write-off-difference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-18-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be a screenshot of an SAP ERP financial accounting screen titled \"Display Document: Data Entry View,\" showing a posted accounting document in a docu",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [
+            "page-18"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-18-block-2",
+        "explanation": "As you can see the tolerance writes off to misc.-OIM clearing in the balance sheet and differences on the other currencies to local will go to the translation gains and losses accounts",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [
+            "page-18"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-19-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" displaying open items for a general ledger acc",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "page-19"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_025"
+          ],
+          "image_placeholders": [
+            "{{image_025}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-19-block-2",
+        "explanation": "In this instance you can charge off difference by entering on the charge off difference button which raises the below screen.",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "page-19"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-20-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Display Overview,\" showing a general ledger clearing or open-item proc",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "page-20"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_026"
+          ],
+          "image_placeholders": [
+            "{{image_026}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-20-block-2",
+        "explanation": "Enter the account you want to write off the balance too, normally this would be a P & L code but can in some circumstances be a move to another balance sheet account if for instance clearing VAT balances to one account. ",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "page-20"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screenshot titled \"Clear G/L Account Display Overview,\" showing a general ledger account clearing transaction used by accounti",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_027"
+          ],
+          "image_placeholders": [
+            "{{image_027}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-2",
+        "explanation": "Enter to go to the input screen for this new transaction which will look like a standard permanent journal screen where you can add the normal fields � remember to enter the profit centre in the More field and profit seg",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-3",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting data-entry screen for adding a General Ledger account item, specifically a credit entry tied to a VAT or tax acco",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_028"
+          ],
+          "image_placeholders": [
+            "{{image_028}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-4",
+        "explanation": "As shown above if you want to clear/write the whole remaining balance off to one code you can enter a * in the value field instead of the value and it will auto populate the balance",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-5",
+        "explanation": "Once happy with the details enter and it will show the balances for the other currencies",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-charge-off-write-off-difference-page-21-block-6",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting transaction screen used to clear a G/L account and correct a general ledger account item, likely within the accou",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_029"
+          ],
+          "image_placeholders": [
+            "{{image_029}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-charge-off-write-off-difference-1",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-charge-off-write-off-difference-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-charge-off-write-off-difference-1",
+        "explanation": "Plan source instructions from page 18. As you can see the tolerance writes off to misc.-OIM clearing in the balance sheet and differences on the other currencies to local will go to the translation gains and losses accou",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [
+            "page-18"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-charge-off-write-off-difference-2",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-charge-off-write-off-difference-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-charge-off-write-off-difference-2",
+        "explanation": "Plan source instructions from page 19. [IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" display",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [
+            "page-19"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_025"
+          ],
+          "image_placeholders": [
+            "{{image_025}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-charge-off-write-off-difference-3",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-charge-off-write-off-difference-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-charge-off-write-off-difference-3",
+        "explanation": "Plan source instructions from page 20. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Display Overview,\" showing a ge",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [
+            "page-20"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_026"
+          ],
+          "image_placeholders": [
+            "{{image_026}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-charge-off-write-off-difference-4",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-charge-off-write-off-difference-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-charge-off-write-off-difference-4",
+        "explanation": "Plan source instructions from page 21. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screenshot titled \"Clear G/L Account Display Overview,\" showing a general ledger accoun",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [
+            "page-21"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-condition",
+            "clearing-chargeoff-enter",
+            "clearing-chargeoff-screen",
+            "clearing-chargeoff-writeoff"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-core-1"
+          ],
+          "image_ids": [
+            "image_027",
+            "image_028",
+            "image_029"
+          ],
+          "image_placeholders": [
+            "{{image_027}}",
+            "{{image_028}}",
+            "{{image_029}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_024",
+        "item_type": "image",
+        "source_reference_id": "image_024",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be a screenshot of an SAP ERP financial accounting screen titled \"Display Document: Data Entry View,\" showing a posted accounting document in a docu",
+        "traceability": {
+          "source_pages": [
+            18
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_025",
+        "item_type": "image",
+        "source_reference_id": "image_025",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_025",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" displaying open items for a general ledger acc",
+        "traceability": {
+          "source_pages": [
+            19
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_025"
+          ],
+          "image_placeholders": [
+            "{{image_025}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_026",
+        "item_type": "image",
+        "source_reference_id": "image_026",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_026",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Display Overview,\" showing a general ledger clearing or open-item proc",
+        "traceability": {
+          "source_pages": [
+            20
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_026"
+          ],
+          "image_placeholders": [
+            "{{image_026}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_027",
+        "item_type": "image",
+        "source_reference_id": "image_027",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_027",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screenshot titled \"Clear G/L Account Display Overview,\" showing a general ledger account clearing transaction used by accounti",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_027"
+          ],
+          "image_placeholders": [
+            "{{image_027}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_028",
+        "item_type": "image",
+        "source_reference_id": "image_028",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_028",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting data-entry screen for adding a General Ledger account item, specifically a credit entry tied to a VAT or tax acco",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_028"
+          ],
+          "image_placeholders": [
+            "{{image_028}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_029",
+        "item_type": "image",
+        "source_reference_id": "image_029",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_029",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting transaction screen used to clear a G/L account and correct a general ledger account item, likely within the accou",
+        "traceability": {
+          "source_pages": [
+            21
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_029"
+          ],
+          "image_placeholders": [
+            "{{image_029}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_030",
+        "item_type": "image",
+        "source_reference_id": "image_030",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screenshot showing the �Display Document: General Ledger View� screen for a posted accounting document. The page includes docu",
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 0,
+    "validation_passed": true,
+    "summary": "All normalized L4 quality checks passed."
+  },
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp\\Clearing job aids\\Processed\\text.txt",
+    "processed_images_dir": "temp\\Clearing job aids\\Processed\\images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 0,
+    "notes": [
+      "The exact destination account for differences in currencies other than 30 and 32 is not fully specified here; only the stated behavior for currencies 30 and 32 is used.",
+      "The write-off account must be selected based on the balance being written off. The guidance only specifies that it is normally a P&L code and can be a balance sheet code in some circumstances.",
+      "The specific field names beyond the value field and the exact save control are not specified here; follow the available SAP screen controls when completing and saving the clearing."
+    ]
+  }
+}

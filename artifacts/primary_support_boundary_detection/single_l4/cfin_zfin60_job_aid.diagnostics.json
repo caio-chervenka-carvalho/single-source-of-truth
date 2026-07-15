@@ -1,0 +1,32 @@
+{
+  "run_id": "09e253c0-3ff2-446b-92b8-7ea8d14d73ef",
+  "generated_at": "2026-07-12T18:34:15.632067+00:00",
+  "module_version": "primary_support_boundary_detection.v1",
+  "schema_version": "primary_support_boundary_detection.v1",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": "single_l4",
+  "resolution_status": "completed",
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/single_l4/cfin_zfin60_job_aid.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/single_l4/cfin_zfin60_job_aid.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296"
+  },
+  "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/single_l4/cfin_zfin60_job_aid.boundaries.json",
+  "diagnostics": {
+    "candidate_resolution_count": 1,
+    "confirmed_candidate_count": 1,
+    "relationship_count": 2,
+    "page_assignment_count": 6,
+    "unassigned_page_count": 0,
+    "retry_count": 0,
+    "used_ai": false,
+    "fallback_used": true,
+    "scenario": "single_l4"
+  }
+}

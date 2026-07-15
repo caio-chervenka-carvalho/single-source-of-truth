@@ -1,0 +1,32 @@
+{
+  "run_id": "2cedb150-d199-4a64-95b7-588146359dd7",
+  "generated_at": "2026-07-12T19:27:54.361604+00:00",
+  "module_version": "support_context_and_l4_generation_plan.v1",
+  "schema_version": "support_context_and_l4_generation_plan.v1",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": "training_reference",
+  "planning_status": "requires_review",
+  "upstream_artifacts": {
+    "boundary_schema_version": "primary_support_boundary_detection.v1",
+    "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+    "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/training_reference/a100_slide_deck.boundaries.json",
+    "boundary_diagnostics_artifact_path": null,
+    "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136"
+  },
+  "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136",
+  "result_artifact_path": "artifacts/support_context_and_l4_generation_plan/training_reference/a100_slide_deck.plan.json",
+  "diagnostics": {
+    "candidate_context_count": 2,
+    "generation_plan_count": 2,
+    "context_block_count": 34,
+    "shared_context_count": 0,
+    "retry_count": 0,
+    "ai_attempted": false,
+    "used_ai": false,
+    "fallback_used": true,
+    "fallback_reason": "AI support-context planner unavailable.",
+    "scenario": "training_reference",
+    "use_ai_requested": false
+  }
+}

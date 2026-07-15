@@ -1,0 +1,756 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-a100-reconciliation-responsibilities-reference",
+  "candidate_id": "a100-reconciliation-responsibilities-reference",
+  "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+  "source_document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_status": "ready_with_warnings",
+  "l4_title": "A100 Reconciliation Responsibilities",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "Use this guide to support A100 profit center review and reconciliation responsibilities. The guide focuses on why the A100 profit center matters, which A100 balance sheet accounts must be reconciled, how cash accounts are treated for reconciliation frequency, and what review points must be completed before the August close.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "A100 reconciliation sits within Module 3 – Reconciliation. The key reconciliation requirement is that all balance sheet accounts with balances in the A100 profit center are reconciled according to the balance sheet reconciliation policy. Cash accounts require special attention because they are considered high risk and must be reconciled monthly. Quarter-end preparation includes action points before close, including August close validations for equity accounts and cash-related balance sheet and P&L accounts.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "Do not omit a balance sheet account from reconciliation when it has a balance in the A100 profit center; reconcile it according to the balance sheet reconciliation policy. Treat cash accounts as high risk and reconcile them monthly. Before the August close, check that equity accounts are reported in the correct profit center and that balance sheet and P&L accounts related to cash are reported in A100. If a review item does not meet these criteria, address the reporting or reconciliation item before the August close.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Related topics for this reference guide include Course Objectives, Module 3 – Reconciliation, Reconciliation requirements, and Action points prior to the quarter-end close.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "A100 profit center review and reconciliation responsibilities",
+    "primary_t_code_or_app": null,
+    "normalized_text": "# A100 Reconciliation Responsibilities\n\n## Required Inputs\n- A list of balance sheet accounts that have balances in the A100 profit center.\n- Identification of cash accounts in A100.\n- Equity accounts requiring profit center validation before the August close.\n- Balance sheet and P&L accounts related to cash requiring A100 reporting validation before the August close.\n- The applicable balance sheet reconciliation policy.\n- Profit Center A100 Admin reference or context.\n\n## Review Rules\n1. Reconcile every balance sheet account that has a balance in the A100 profit center according to the balance sheet reconciliation policy.\n2. Treat cash accounts as high risk and reconcile them monthly.\n3. Keep the review focused on the A100 profit center and the accounts reported to it.\n\n## Quarter-End Close Review Points\n- Before the August close, ensure that all equity accounts are reported in the correct profit center.\n- Before the August close, ensure that all balance sheet and P&L accounts related to cash are reported in A100.\n\n## Decision Criteria\n- If an account is a balance sheet account and has a balance in A100, include it in balance sheet reconciliation according to policy.\n- If the account is a cash account, apply monthly reconciliation because cash accounts are high risk.\n- If the review is occurring before the August close and the account is an equity account, validate that it is reported in the correct profit center.\n- If the review is occurring before the August close and the balance sheet or P&L account is related to cash, validate that it is reported in A100.",
+    "images": {},
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [],
+      "covered_context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          9,
+          35,
+          36
+        ],
+        "source_unit_ids": [],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          34,
+          35,
+          36
+        ],
+        "source_unit_ids": [],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          35,
+          36
+        ],
+        "source_unit_ids": [],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          9,
+          34,
+          35,
+          36
+        ],
+        "source_unit_ids": [],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_012"
+        ],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+      "context_block_ids": [
+        "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+        "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          9,
+          35,
+          36
+        ],
+        "source_unit_ids": [],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+          "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+          "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {},
+    "validation_statements": [
+      {
+        "candidate_id": "a100-reconciliation-responsibilities-reference",
+        "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "a100-reconciliation-responsibilities-reference",
+        "generation_plan_id": "plan-a100-reconciliation-responsibilities-reference",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "warning",
+      "findings": [
+        {
+          "finding_id": "training-reference-guide-review",
+          "severity": "warning",
+          "code": "human_review_required",
+          "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+          "affected_section": "l4_information.normalized_text",
+          "source_evidence": {
+            "source_pages": [
+              9,
+              34,
+              35,
+              36
+            ],
+            "source_unit_ids": [
+              "page-9",
+              "page-34",
+              "page-35",
+              "page-36"
+            ],
+            "text_span_ids": [
+              "a100-objectives",
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "evidence_ids": [
+              "a100-objectives",
+              "a100-action-points",
+              "a100-reconciliation"
+            ],
+            "boundary_range_ids": [
+              "a100-reconciliation-responsibilities-reference-support-1",
+              "a100-reconciliation-responsibilities-reference-support-2"
+            ],
+            "image_ids": [
+              "image_012"
+            ],
+            "image_placeholders": [
+              "{{image_012}}"
+            ],
+            "table_ids": []
+          },
+          "generated_content_reference": "l4_information.normalized_text",
+          "repairable": false
+        }
+      ],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-1",
+        "explanation": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "a100-objectives"
+          ],
+          "evidence_ids": [
+            "a100-objectives"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-1"
+          ],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-2",
+        "explanation": "Course Objectives",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "a100-objectives"
+          ],
+          "evidence_ids": [
+            "a100-objectives"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-9-block-3",
+        "explanation": "At the end of this course, you will be able to: Explain why the A100 profit center exists including the impacts. Understand the chart of account used within A100. Identify the scenarios that flow through A100 profit cent",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "a100-objectives"
+          ],
+          "evidence_ids": [
+            "a100-objectives"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-34-block-1",
+        "explanation": "Module 3 � Reconciliation",
+        "traceability": {
+          "source_pages": [
+            34
+          ],
+          "source_unit_ids": [
+            "page-34"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-1",
+        "explanation": "Reconciliation requirements",
+        "traceability": {
+          "source_pages": [
+            35
+          ],
+          "source_unit_ids": [
+            "page-35"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-2",
+        "explanation": "All balance sheet accounts that have balances in the A100 profit center must be reconciled according to the balance sheet reconciliation policy. Cash accounts are considered to be high risk and need to be reconciled mont",
+        "traceability": {
+          "source_pages": [
+            35
+          ],
+          "source_unit_ids": [
+            "page-35"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-3",
+        "explanation": "35",
+        "traceability": {
+          "source_pages": [
+            35
+          ],
+          "source_unit_ids": [
+            "page-35"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-35-block-4",
+        "explanation": "Profit Center A100 Admin",
+        "traceability": {
+          "source_pages": [
+            35
+          ],
+          "source_unit_ids": [
+            "page-35"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+        "item_type": "context:reference",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-1",
+        "explanation": "Action points prior to the quarter-end close",
+        "traceability": {
+          "source_pages": [
+            36
+          ],
+          "source_unit_ids": [
+            "page-36"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-a100-reconciliation-responsibilities-reference-page-36-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2",
+        "required": false,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-a100-reconciliation-responsibilities-reference-page-36-block-2",
+        "explanation": "Ensure that all equity accounts are reported in the correct profit center prior to the August close. Ensure that all balance sheet & pl accounts related to cash and are reported in A100 prior to the August close. Ensure ",
+        "traceability": {
+          "source_pages": [
+            36
+          ],
+          "source_unit_ids": [
+            "page-36"
+          ],
+          "text_span_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "evidence_ids": [
+            "a100-action-points",
+            "a100-reconciliation"
+          ],
+          "boundary_range_ids": [
+            "a100-reconciliation-responsibilities-reference-support-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_012",
+        "item_type": "image",
+        "source_reference_id": "image_012",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image skipped. Reason:image type unsupported. Probably an illustration.",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 1,
+    "validation_passed": true,
+    "summary": "Quality checks found 0 error(s) and 1 warning(s)."
+  },
+  "review_flags": [
+    {
+      "code": "human_review_required",
+      "severity": "warning",
+      "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "affected_section": "l4_information.normalized_text",
+      "source_evidence": {
+        "source_pages": [
+          9,
+          34,
+          35,
+          36
+        ],
+        "source_unit_ids": [
+          "page-9",
+          "page-34",
+          "page-35",
+          "page-36"
+        ],
+        "text_span_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "evidence_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "boundary_range_ids": [
+          "a100-reconciliation-responsibilities-reference-support-1",
+          "a100-reconciliation-responsibilities-reference-support-2"
+        ],
+        "image_ids": [
+          "image_012"
+        ],
+        "image_placeholders": [
+          "{{image_012}}"
+        ],
+        "table_ids": []
+      },
+      "generated_content_reference": "l4_information.normalized_text",
+      "recommended_action": "Repair the generated L4 content using only the referenced source evidence."
+    }
+  ],
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 1,
+    "notes": [
+      "All candidate context blocks are marked review_required; human review is required before publication.",
+      "The planned Review Notes section has no supporting content, so no separate review notes were generated.",
+      "No transaction navigation, system screen, button, or field guidance is included because this candidate is structured as a reference guide for reconciliation responsibilities."
+    ]
+  }
+}

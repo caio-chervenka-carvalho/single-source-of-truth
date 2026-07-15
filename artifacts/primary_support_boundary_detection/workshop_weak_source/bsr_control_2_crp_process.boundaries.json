@@ -1,0 +1,595 @@
+{
+  "schema_version": "primary_support_boundary_detection.v1",
+  "status": "implementation_output",
+  "resolution_status": "requires_review",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "document_role": {
+    "primary_role": "workshop_weak_source",
+    "roles": [
+      "workshop_weak_source"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a PowerPoint with no numbered steps or screenshots, very low procedural verb count, high conceptual and workshop indicators, and contains mostly conceptual and workshop content rather than clear procedural steps. The presence of some job aid and training indicators is insufficient to classify as training_reference or single_l4. The evidence strongly supports workshop_weak_source."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-training-indicator",
+      "evidence-workshop-indicator"
+    ],
+    "notes": [
+      "PowerPoint format with 11 pages, no numbered steps or screenshots, only 2 procedural verbs, 3 images but no screenshots, high conceptual (23) and workshop (9) indicators, minimal procedural content, and presence of job aid and training indicators but no clear procedural scope. The content is mostly conceptual and workshop style rather than clear procedural instructions."
+    ]
+  },
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/workshop_weak_source/bsr_control_2_crp_process.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/workshop_weak_source/bsr_control_2_crp_process.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506"
+  },
+  "candidate_resolutions": [
+    {
+      "candidate_id": "bsr-crp-process-overview",
+      "candidate_title": "BSR Control 2 and CRP Process Overview",
+      "upstream_candidate_type": "rejected_candidate",
+      "candidate_status": "rejected",
+      "should_generate_l4": false,
+      "primary_process": null,
+      "primary_t_code_or_app": null,
+      "supporting_relationship_ids": [
+        "rel-bsr-crp-process-overview-rejected"
+      ],
+      "final_boundaries": [
+        {
+          "range_id": "bsr-crp-process-overview-unresolved-1",
+          "range_type": "unresolved",
+          "start_page": 1,
+          "end_page": 1,
+          "included_pages": [
+            1
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "bsr-title"
+          ],
+          "image_ids": [
+            "image_001"
+          ],
+          "image_placeholders": [
+            "{{image_001}}"
+          ],
+          "table_ids": [],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [],
+          "unresolved_pages": [
+            1
+          ],
+          "start_evidence_id": "bsr-title",
+          "end_evidence_id": "bsr-title",
+          "rationale": "Rejected upstream candidate preserved for review traceability.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Rejected upstream candidate preserved for review traceability."
+          },
+          "review_flags": []
+        },
+        {
+          "range_id": "bsr-crp-process-overview-unresolved-2",
+          "range_type": "unresolved",
+          "start_page": 5,
+          "end_page": 6,
+          "included_pages": [
+            5,
+            6
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-5",
+            "page-6"
+          ],
+          "text_span_ids": [
+            "bsr-precision-table",
+            "bsr-crp-sections"
+          ],
+          "image_ids": [
+            "image_002"
+          ],
+          "image_placeholders": [
+            "{{image_002}}"
+          ],
+          "table_ids": [
+            "crp-precision-threshold-table"
+          ],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [],
+          "unresolved_pages": [
+            5,
+            6
+          ],
+          "start_evidence_id": "bsr-precision-table",
+          "end_evidence_id": "bsr-crp-sections",
+          "rationale": "Rejected upstream candidate preserved for review traceability.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Rejected upstream candidate preserved for review traceability."
+          },
+          "review_flags": []
+        },
+        {
+          "range_id": "bsr-crp-process-overview-unresolved-3",
+          "range_type": "unresolved",
+          "start_page": 9,
+          "end_page": 9,
+          "included_pages": [
+            9
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "bsr-bsr-points"
+          ],
+          "image_ids": [
+            "image_003"
+          ],
+          "image_placeholders": [
+            "{{image_003}}"
+          ],
+          "table_ids": [],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [],
+          "unresolved_pages": [
+            9
+          ],
+          "start_evidence_id": "bsr-bsr-points",
+          "end_evidence_id": "bsr-bsr-points",
+          "rationale": "Rejected upstream candidate preserved for review traceability.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Rejected upstream candidate preserved for review traceability."
+          },
+          "review_flags": []
+        }
+      ],
+      "core_pages": [],
+      "support_pages": [],
+      "shared_pages": [],
+      "excluded_pages": [],
+      "transition_pages": [],
+      "unresolved_pages": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "evidence_ids": [
+        "bsr-title",
+        "bsr-precision-table",
+        "bsr-crp-sections",
+        "bsr-bsr-points"
+      ],
+      "confidence": {
+        "score": 0.78,
+        "label": "high",
+        "rationale": "Rejected decision is supported."
+      },
+      "review_flags": [
+        {
+          "code": "mostly_conceptual",
+          "severity": "info",
+          "message": "Source is mostly conceptual.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Executable steps are missing.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required.",
+          "evidence_ids": []
+        }
+      ],
+      "resolution_notes": [
+        "Candidate remains rejected; no L4 boundary finalized."
+      ]
+    }
+  ],
+  "process_relationships": [
+    {
+      "relationship_id": "rel-bsr-crp-process-overview-rejected",
+      "reference_name": "BSR Control 2 and CRP Process Overview",
+      "t_code_or_app": null,
+      "reference_type": "other",
+      "role": "rejected_reference",
+      "related_candidate_ids": [
+        "bsr-crp-process-overview"
+      ],
+      "evidence_ids": [
+        "bsr-title",
+        "bsr-precision-table",
+        "bsr-crp-sections",
+        "bsr-bsr-points"
+      ],
+      "source_pages": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "rationale": "Source contains conceptual workshop content without executable procedural evidence.",
+      "confidence": {
+        "score": 0.76,
+        "label": "high",
+        "rationale": "Rejected upstream."
+      },
+      "review_flags": [
+        {
+          "code": "mostly_conceptual",
+          "severity": "info",
+          "message": "Source is mostly conceptual.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Executable steps are missing.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required.",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "page_assignments": [
+    {
+      "page_number": 1,
+      "source_unit_id": "page-1",
+      "ownership_type": "unresolved",
+      "candidate_ids": [
+        "bsr-crp-process-overview"
+      ],
+      "evidence_ids": [
+        "bsr-title"
+      ],
+      "image_ids": [
+        "image_001"
+      ],
+      "image_placeholders": [
+        "{{image_001}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page is tied to rejected or weak candidate evidence for review.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page is tied to rejected or weak candidate evidence for review."
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Page ownership remains unresolved because candidate evidence is weak.",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "source_unit_id": "page-2",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 3,
+      "source_unit_id": "page-3",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 4,
+      "source_unit_id": "page-4",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 5,
+      "source_unit_id": "page-5",
+      "ownership_type": "unresolved",
+      "candidate_ids": [
+        "bsr-crp-process-overview"
+      ],
+      "evidence_ids": [
+        "bsr-precision-table"
+      ],
+      "image_ids": [
+        "image_002"
+      ],
+      "image_placeholders": [
+        "{{image_002}}"
+      ],
+      "table_ids": [
+        "crp-precision-threshold-table"
+      ],
+      "rationale": "Page is tied to rejected or weak candidate evidence for review.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page is tied to rejected or weak candidate evidence for review."
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Page ownership remains unresolved because candidate evidence is weak.",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "source_unit_id": "page-6",
+      "ownership_type": "unresolved",
+      "candidate_ids": [
+        "bsr-crp-process-overview"
+      ],
+      "evidence_ids": [
+        "bsr-crp-sections"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page is tied to rejected or weak candidate evidence for review.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page is tied to rejected or weak candidate evidence for review."
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Page ownership remains unresolved because candidate evidence is weak.",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "source_unit_id": "page-7",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 8,
+      "source_unit_id": "page-8",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 9,
+      "source_unit_id": "page-9",
+      "ownership_type": "unresolved",
+      "candidate_ids": [
+        "bsr-crp-process-overview"
+      ],
+      "evidence_ids": [
+        "bsr-bsr-points"
+      ],
+      "image_ids": [
+        "image_003"
+      ],
+      "image_placeholders": [
+        "{{image_003}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page is tied to rejected or weak candidate evidence for review.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page is tied to rejected or weak candidate evidence for review."
+      },
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Page ownership remains unresolved because candidate evidence is weak.",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "source_unit_id": "page-10",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 11,
+      "source_unit_id": "page-11",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    }
+  ],
+  "unassigned_pages": [],
+  "global_review_flags": [
+    {
+      "code": "weak_procedural_evidence",
+      "severity": "warning",
+      "message": "Executable procedural evidence is weak.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_conceptual",
+      "severity": "info",
+      "message": "Source is mostly conceptual.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_image_based",
+      "severity": "info",
+      "message": "Source relies on image/table material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.58,
+    "label": "medium",
+    "rationale": "Result remains review-required."
+  },
+  "traceability_summary": {
+    "candidate_resolution_count": 1,
+    "confirmed_candidate_count": 0,
+    "review_required_candidate_count": 0,
+    "rejected_candidate_count": 1,
+    "relationship_count": 1,
+    "page_assignment_count": 11,
+    "unassigned_page_count": 0,
+    "pages_with_candidate_ownership_count": 4,
+    "overlap_page_count": 0,
+    "transition_page_count": 0,
+    "image_reference_count": 3,
+    "table_reference_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Every source page is assigned or explicitly unassigned."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 11,
+    "processed_text_path": "temp\\BSR – Control 2 & CRP Process\\Processed\\text.txt",
+    "processed_images_dir": "temp\\BSR – Control 2 & CRP Process\\Processed\\images",
+    "source_document_id": "BSR – Control 2 & CRP Process",
+    "source_schema_version": null,
+    "used_ai": false,
+    "fallback_used": true,
+    "ai_model_name": null,
+    "retry_count": 0,
+    "notes": [
+      "Deterministic primary/support boundary reconciliation used.",
+      "input_fingerprint=32ef08a2db5ee1ba8770ed7f215c1d425279513294e6bd58e8a5de050c97aef4"
+    ]
+  },
+  "diagnostics": {
+    "ai_attempted": false,
+    "validation_error_count": 1,
+    "repair_attempt_count": 0,
+    "fallback_reason": "AI boundary resolver unavailable.",
+    "analyzed_page_count": 11,
+    "input_validation_notes": [],
+    "reconciliation_notes": []
+  }
+}

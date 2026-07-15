@@ -1,0 +1,480 @@
+{
+  "schema_version": "primary_support_boundary_detection.v1",
+  "status": "implementation_output",
+  "resolution_status": "completed",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": {
+    "primary_role": "single_l4",
+    "roles": [
+      "single_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a job aid focused on a single SAP app/report (Business Validation Report ZFIN60) with a clear procedural scope, numbered steps, screenshots, and repeated system references without evidence of multiple distinct procedures."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-numbered-step",
+      "evidence-system-reference"
+    ],
+    "notes": [
+      "The document is a 6-page job aid titled 'CFIN Business Validation Report – ZFIN60' with 7 numbered steps, 5 screenshots, and 16 system references all related to the same app/report. It includes procedural verbs and instructions for executing the report, with no indication of multiple distinct procedures or broad training content. The presence of a single dominant system and app, repeated procedural steps, and clear procedural focus supports classification as single_l4."
+    ]
+  },
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/single_l4/cfin_zfin60_job_aid.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/single_l4/cfin_zfin60_job_aid.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296"
+  },
+  "candidate_resolutions": [
+    {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "candidate_title": "Execute Business Validation Report ZFIN60",
+      "upstream_candidate_type": "primary_l4_candidate",
+      "candidate_status": "confirmed",
+      "should_generate_l4": true,
+      "primary_process": "Business Validation Report ZFIN60 execution and variance review",
+      "primary_t_code_or_app": {
+        "name": "ZFIN60",
+        "reference_type": "report",
+        "role": "primary",
+        "description": "Business Validation Report used to compare source TCX and CFIN data."
+      },
+      "supporting_relationship_ids": [
+        "rel-cfin-zfin60-business-validation-report-support-cfin"
+      ],
+      "final_boundaries": [
+        {
+          "range_id": "cfin-zfin60-business-validation-report-core-1",
+          "range_type": "core",
+          "start_page": 2,
+          "end_page": 6,
+          "included_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-2",
+            "page-3",
+            "page-4",
+            "page-5",
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-purpose",
+            "zfin60-app-name",
+            "zfin60-execution-steps",
+            "zfin60-report-screen",
+            "zfin60-review-guidance",
+            "zfin60-difference-review-table"
+          ],
+          "image_ids": [
+            "image_002",
+            "image_004",
+            "image_005",
+            "image_006",
+            "image_008",
+            "image_009",
+            "image_010",
+            "image_012",
+            "image_013",
+            "image_014",
+            "image_015",
+            "image_016",
+            "image_018",
+            "image_019",
+            "image_022",
+            "image_024",
+            "image_027",
+            "image_028",
+            "image_030",
+            "image_031",
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_002}}",
+            "{{image_004}}",
+            "{{image_005}}",
+            "{{image_006}}",
+            "{{image_008}}",
+            "{{image_009}}",
+            "{{image_010}}",
+            "{{image_012}}",
+            "{{image_013}}",
+            "{{image_014}}",
+            "{{image_015}}",
+            "{{image_016}}",
+            "{{image_018}}",
+            "{{image_019}}",
+            "{{image_022}}",
+            "{{image_024}}",
+            "{{image_027}}",
+            "{{image_028}}",
+            "{{image_030}}",
+            "{{image_031}}",
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [],
+          "unresolved_pages": [],
+          "start_evidence_id": "zfin60-purpose",
+          "end_evidence_id": "zfin60-difference-review-table",
+          "rationale": "Core procedural pages for Execute Business Validation Report ZFIN60.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Core procedural pages for Execute Business Validation Report ZFIN60."
+          },
+          "review_flags": []
+        }
+      ],
+      "core_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "support_pages": [],
+      "shared_pages": [],
+      "excluded_pages": [],
+      "transition_pages": [],
+      "unresolved_pages": [],
+      "evidence_ids": [
+        "zfin60-purpose",
+        "zfin60-app-name",
+        "zfin60-execution-steps",
+        "zfin60-report-screen",
+        "zfin60-review-guidance",
+        "zfin60-difference-review-table"
+      ],
+      "confidence": {
+        "score": 0.92,
+        "label": "high",
+        "rationale": "One coherent ZFIN60 candidate."
+      },
+      "review_flags": [],
+      "resolution_notes": [
+        "Candidate confirmed from upstream generatable L4 decision.",
+        "Overlaps are represented as transition or shared pages."
+      ]
+    }
+  ],
+  "process_relationships": [
+    {
+      "relationship_id": "rel-cfin-zfin60-business-validation-report-primary",
+      "reference_name": "ZFIN60",
+      "t_code_or_app": "ZFIN60",
+      "reference_type": "report",
+      "role": "primary_process",
+      "related_candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-purpose",
+        "zfin60-app-name",
+        "zfin60-execution-steps",
+        "zfin60-report-screen",
+        "zfin60-review-guidance",
+        "zfin60-difference-review-table"
+      ],
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rationale": "ZFIN60 is the primary reference for Execute Business Validation Report ZFIN60.",
+      "confidence": {
+        "score": 0.88,
+        "label": "high",
+        "rationale": "ZFIN60 is the primary reference for Execute Business Validation Report ZFIN60."
+      },
+      "review_flags": []
+    },
+    {
+      "relationship_id": "rel-cfin-zfin60-business-validation-report-support-cfin",
+      "reference_name": "CFIN",
+      "t_code_or_app": "CFIN",
+      "reference_type": "system",
+      "role": "supporting_process",
+      "related_candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-purpose",
+        "zfin60-app-name",
+        "zfin60-execution-steps",
+        "zfin60-report-screen",
+        "zfin60-review-guidance",
+        "zfin60-difference-review-table"
+      ],
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rationale": "CFIN supports but does not define this L4 scope.",
+      "confidence": {
+        "score": 0.78,
+        "label": "high",
+        "rationale": "CFIN supports but does not define this L4 scope."
+      },
+      "review_flags": []
+    }
+  ],
+  "page_assignments": [
+    {
+      "page_number": 1,
+      "source_unit_id": "page-1",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_001"
+      ],
+      "image_placeholders": [
+        "{{image_001}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 2,
+      "source_unit_id": "page-2",
+      "ownership_type": "candidate_core",
+      "candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-app-name",
+        "zfin60-execution-steps",
+        "zfin60-purpose"
+      ],
+      "image_ids": [
+        "image_002"
+      ],
+      "image_placeholders": [
+        "{{image_002}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page belongs to one confirmed L4 core boundary.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page belongs to one confirmed L4 core boundary."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 3,
+      "source_unit_id": "page-3",
+      "ownership_type": "candidate_core",
+      "candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-report-screen"
+      ],
+      "image_ids": [
+        "image_004",
+        "image_005",
+        "image_006",
+        "image_008",
+        "image_009",
+        "image_010",
+        "image_012",
+        "image_013",
+        "image_014",
+        "image_015",
+        "image_016",
+        "image_018",
+        "image_019"
+      ],
+      "image_placeholders": [
+        "{{image_004}}",
+        "{{image_005}}",
+        "{{image_006}}",
+        "{{image_008}}",
+        "{{image_009}}",
+        "{{image_010}}",
+        "{{image_012}}",
+        "{{image_013}}",
+        "{{image_014}}",
+        "{{image_015}}",
+        "{{image_016}}",
+        "{{image_018}}",
+        "{{image_019}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page belongs to one confirmed L4 core boundary.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page belongs to one confirmed L4 core boundary."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 4,
+      "source_unit_id": "page-4",
+      "ownership_type": "candidate_core",
+      "candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_022"
+      ],
+      "image_placeholders": [
+        "{{image_022}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page belongs to one confirmed L4 core boundary.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page belongs to one confirmed L4 core boundary."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 5,
+      "source_unit_id": "page-5",
+      "ownership_type": "candidate_core",
+      "candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-review-guidance"
+      ],
+      "image_ids": [
+        "image_024",
+        "image_027",
+        "image_028",
+        "image_030",
+        "image_031"
+      ],
+      "image_placeholders": [
+        "{{image_024}}",
+        "{{image_027}}",
+        "{{image_028}}",
+        "{{image_030}}",
+        "{{image_031}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page belongs to one confirmed L4 core boundary.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page belongs to one confirmed L4 core boundary."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 6,
+      "source_unit_id": "page-6",
+      "ownership_type": "candidate_core",
+      "candidate_ids": [
+        "cfin-zfin60-business-validation-report"
+      ],
+      "evidence_ids": [
+        "zfin60-difference-review-table"
+      ],
+      "image_ids": [
+        "image_034"
+      ],
+      "image_placeholders": [
+        "{{image_034}}"
+      ],
+      "table_ids": [
+        "zfin60-difference-review"
+      ],
+      "rationale": "Page belongs to one confirmed L4 core boundary.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page belongs to one confirmed L4 core boundary."
+      },
+      "review_flags": []
+    }
+  ],
+  "unassigned_pages": [],
+  "global_review_flags": [],
+  "confidence_summary": {
+    "score": 0.86,
+    "label": "high",
+    "rationale": "Boundaries reconciled successfully."
+  },
+  "traceability_summary": {
+    "candidate_resolution_count": 1,
+    "confirmed_candidate_count": 1,
+    "review_required_candidate_count": 0,
+    "rejected_candidate_count": 0,
+    "relationship_count": 2,
+    "page_assignment_count": 6,
+    "unassigned_page_count": 0,
+    "pages_with_candidate_ownership_count": 5,
+    "overlap_page_count": 0,
+    "transition_page_count": 0,
+    "image_reference_count": 22,
+    "table_reference_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Every source page is assigned or explicitly unassigned."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pdf",
+    "page_count": 6,
+    "processed_text_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\text.txt",
+    "processed_images_dir": "temp\\CFIN ZFIN60 job Aid\\Processed\\images",
+    "source_document_id": "CFIN ZFIN60 job Aid",
+    "source_schema_version": null,
+    "used_ai": false,
+    "fallback_used": true,
+    "ai_model_name": null,
+    "retry_count": 0,
+    "notes": [
+      "Deterministic primary/support boundary reconciliation used.",
+      "input_fingerprint=df91ac793e8834cf07f77b0f2b337a1695db8bcefc9ec53fb0b9ebd00f92319a"
+    ]
+  },
+  "diagnostics": {
+    "ai_attempted": false,
+    "validation_error_count": 1,
+    "repair_attempt_count": 0,
+    "fallback_reason": "AI boundary resolver unavailable.",
+    "analyzed_page_count": 6,
+    "input_validation_notes": [],
+    "reconciliation_notes": []
+  }
+}

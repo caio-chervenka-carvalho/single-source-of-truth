@@ -1,0 +1,439 @@
+--- PAGE 1 ---
+
+Job Aid for clearing in ECC and S4 SAP systems.
+
+Within ECC and S4 SAP systems open item manged GL accounts can be cleared in three ways
+
+Automatic clearing via batch jobs which is normally done twice a day and during the period end close
+
+Automatic clearing – manually triggered by the user – F.13 t-code
+
+Manual clearing by a user – F-03 t-code
+
+In order to run automatic clearing outside of the batch jobs
+
+Go into t-code F.13
+
+Enter minimum of
+
+Company code
+
+GL account
+
+Clearing date
+
+--- PAGE 2 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screen for the Automatic Clearing process, likely used by an accounting or shared services team to automatically match and clear open items in the general ledger, customer, or vendor accounts. The screen shows selection criteria such as company code 1036, fiscal year, document number, posting date, customer and vendor options, and a selected G/L account 22997010, along with posting parameters including a clearing date of 08/04/2022 and test run enabled. It also includes controls for tolerances, individual line items, supplementary account assignment, and output options for documents that can or cannot be cleared and error messages, suggesting this is a configuration or execution page for period-end reconciliation, open-item clearing, or GR/IR and subledger cleanup within SAP Finance.
+Image hints: SAP, ERP, finance, accounting, automatic clearing, G/L accounts, open item clearing, reconciliation
+
+
+When running you should either request a specific date to clear on i.e., the month end date or the previous date or you can ask it to clear on the date from most recent document when it will clear on the date of the last document for each group
+
+If you enter a clearing date, then “date from most recent document” should be left blank
+
+In order to get the most detail when running this you should include and tick the following
+
+Include tolerances
+
+Permit individual line items
+
+Include suppl. account assignment
+
+For the first time you should ideally run in test run mode to view what will clear before clearing however as this will automatically clear regardless then you can run without the tick if you want too.
+
+--- PAGE 3 ---
+
+For Output control – i.e., information the report will give include all the below, so you get the most information on why items are not clearing
+
+Documents that can be cleared
+
+Documents that cannot be cleared
+
+Error messages
+
+Output details will appear on the run as follows.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP-style ERP report screenshot for an Automatic Clearing test run, likely used by finance or accounting teams to review open and cleared general ledger items before actual posting. The screen references company code 1036 for SUN VALLEY FOODS LTD, account type S, G/L account 22997010, and shows a detailed list of document numbers, line items, currencies, amounts, profit centers, and assignments, suggesting an accounts reconciliation or clearing process across EUR and GBP transactions. The lower sections show an additional log and error log, indicating that no customer or vendor documents were selected and several items were not cleared because the difference was too large, while no system errors were logged during the test run. Overall, the image suggests a financial operations, SAP FI, or month-end reconciliation context focused on automated clearing validation and exception review.
+Image hints: SAP, ERP, automatic clearing, finance, accounting, general ledger, reconciliation, test run, error log, SAP FI
+
+
+In the above there are no balances by assignment that are zero so no clearing could take place
+
+Another example
+
+--- PAGE 4 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screenshot for the Automatic Clearing transaction, likely used by an accounting or finance operations team to clear open items in the general ledger, customer, or vendor accounts. The screen shows selection and posting parameters such as company code 1036, fiscal year, assignment, document number, posting date, customer and vendor filters, G/L account selection, clearing date, tolerances, test run, and output control for documents that can or cannot be cleared. The presence of options for special G/L transactions, GR/IR account processing, and line-item handling suggests a configuration or execution step in the period-end close, reconciliation, or accounts clearing process within SAP FI.
+Image hints: SAP, ERP, finance, accounting, automatic clearing, SAP FI, general ledger, reconciliation
+
+
+--- PAGE 5 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP financial accounting report screen titled "Detail list of open and cleared items" for SUN VALLEY FOODS LTD, showing company code 1036 and a G/L account in Weybridge. The screenshot lists line-item level accounting transactions with columns such as Document Number, item, clearing information, currency, amount, profit center, and assignment, with values in GBP and profit centers like A251 and A254. The layout and terminology suggest an ERP-generated accounts reconciliation or ledger review output used by finance or accounting teams to examine open versus cleared postings, match clearing dates, and analyze detailed journal or subledger activity for a specific account.
+Image hints: SAP, finance, general ledger, open and cleared items, account reconciliation, ERP, accounting report
+
+
+Items that will auto clear will show with the green dates during the test run under the clearing date, if run in live this will also show the clearing document
+
+--- PAGE 6 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP finance/accounting system report or spool screenshot for an Automatic Clearing test run at SUN VALLEY FOODS LTD, showing a detailed list of open and cleared G/L items for company code 1036 and account 13310210 in GBP. The screen includes document numbers, clearing dates, amounts, profit center A254, and assignment references, followed by an additional log indicating that no customer or vendor documents were selected and multiple entries were not cleared because the difference was too large. An error log at the bottom states that no errors were logged during the test run, suggesting this document is likely related to ERP-based financial reconciliation, general ledger clearing, or accounting operations review by the finance/shared services team.
+Image hints: SAP, automatic clearing, finance, general ledger, account reconciliation, ERP, test run, accounting
+
+
+When happy with the test run you, simple page back removes the test run tick and click to execute again
+
+In the live system you will get two warning messages when doing this in most SAP systems
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows a software application banner or status message stating 'This program run is a production run' alongside a yellow warning icon, which suggests the screen is part of an enterprise system, batch job, or operational processing tool running in a live production environment rather than a test environment. This appears to be a screenshot from a business application or ERP-related process screen used by operations, IT, or back-office teams to execute or monitor jobs where environment status and production safeguards are important.
+Image hints: production run, enterprise application, ERP, batch processing, operations, live environment
+
+
+First remains you that this is the production or live system
+
+Normally you will also get a prompt to tell you that this runs through an automated batch job as well.
+
+If you enter through the warning messages, you can still proceed to clear
+
+Other errors that may occur include the below
+
+--- PAGE 7 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP screenshot showing an Automatic Clearing update run error log for Sun Valley Foods Ltd, likely from the finance or accounts receivable/accounts payable function. The screen lists company code, account type, account number, reconciliation account, currency, and message text, with repeated SAP message entries indicating selected items and errors such as consolidated companies being different. The content suggests a back-office accounting process involving automatic clearing of open items in GBP and review of posting or configuration exceptions during batch processing, likely relevant to financial operations support, SAP troubleshooting, or month-end transaction reconciliation.
+Image hints: SAP, automatic clearing, error log, finance, accounting, reconciliation, ERP, batch processing
+
+
+This error can be identified by running FAGLL03 and summarizing by Assignment
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows an SAP ERP screenshot titled “G/L Account Line Item Display G/L View,” displaying detailed postings for general ledger account 13310210, labeled “INVENTORY-SHIPPED NOT BILLED/NOT RECOGNZD-OIM,” for company code 1036 and ledger 0L. The table lists accounting line items with fields such as posting date, value date, quantity, currency, document amount, local currency amounts, reference, profit center, trading partner, and WBS element, suggesting this is part of a finance/accounting reconciliation or period-close review process. The presence of inventory shipped-not-billed terminology indicates the screen is likely related to revenue recognition, inventory accounting, intercompany or logistics-finance integration, and investigation of open items or postings tied to shipment and billing status within SAP FI/GL.
+Image hints: SAP, ERP, finance, general ledger, inventory shipped not billed, accounting reconciliation, FI/GL, revenue recognition
+
+
+In the example above and the error message you can see that document 900428949 RV invoices should be offset by the outbound 4906454117 WL however the invoices have logged with trading partner and partner profit centres but the delivery is missing this detail so these items can’t be matched in this format
+
+To clear in these circumstances a journal enter will need to be made using an FBB1 to enter debit lines to offset the documents with trading partner and partner profit centre and then post back into the account removing these as credits. Once this is in place then the user can manually clear the items.
+
+Example of these journals.
+
+F.13 can be used to auto clear all OIM accounts including GRIR, AP & AR accounts.
+
+You can restrict clearing by entering specific documents or assignments against the GL within the general selections to refine the clearing.
+
+If clearing can’t be completed due to different assignment fields but the rest of the details in terms of profit centres, trading partner and partner profit centres then the assignment field within the document can be changes by using FB02
+
+Enter the document you want to change the assignment field on
+
+--- PAGE 8 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows an ERP application screenshot titled "Change Document: Initial Screen," likely from an SAP financial accounting or document management transaction used to access and edit an existing business document. The screen contains entry fields for Document Number 900428949, Company Code 1036, and Fiscal Year 2023, indicating a structured process for locating a posted accounting or operational document within a specific legal entity and reporting period. The presence of options such as Document List, First Item, and Editing Options suggests a transactional workflow used by finance, accounting, or back-office operations teams to review or modify document records in an enterprise system.
+Image hints: SAP, ERP, finance, accounting document, company code, fiscal year, transaction screen
+
+
+Enter to pull the document up
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance/accounting screenshot showing a "Change Document: Data Entry View" screen for a posted accounting document. The header includes a document number, company code 1036, fiscal year 2023, document and posting date of 02.08.2022, reference number, and currency EUR, while the line-item table lists profit center, assignment, material, plant, G/L accounts, descriptions, trading partner, partner code, tax code, and amounts in multiple currencies. The entries suggest an intercompany or cross-entity inventory and cost-of-sales posting related to billing and shipment activity, with descriptions such as cost of inventory sold, invoice shipment not billed, and clearing entries. This likely relates to SAP FI/CO transactional processing, journal entry review or correction, and month-end or operational accounting controls for supply chain and inventory-related financial postings.
+Image hints: SAP, ERP, finance, accounting, journal entry, FI/CO, inventory accounting, intercompany
+
+
+Go into the document header and you will see the reference field and doc Header text fields are highlighted both these can therefore be changed by overtyping the existing values.
+
+--- PAGE 9 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer record. The screen includes fields such as document type RV for billing document transfer, reference and billing document numbers, document date and posting date, posting period, currencies EUR/GBP, exchange rate, reference transaction VBRK, logical system, batch user entry details, and entry timestamps. The layout suggests a finance or order-to-cash process context in which billing documents are transferred into financial accounting, likely for accounts receivable posting, intercompany processing, or invoice-related ledger updates within SAP.
+Image hints: SAP, ERP, finance, billing document transfer, accounting, order-to-cash, accounts receivable
+
+
+Once changed enter green tick and then save document
+
+To change the assignment field double click the document line you want to change, and the line-item detail will display
+
+Again, all fields that can be altered will show as highlighted including the assignment field
+
+--- PAGE 10 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screenshot showing a Change Document screen for invoice line item maintenance, likely used by accounts receivable or shared services teams to review or update customer invoice posting details. The screen includes customer and company code information, G/L account, document number, invoice amount in both transaction and local currency, tax code, payment terms, baseline date, payment reference, assignment, and other additional accounting fields. The presence of options such as withholding tax data and dispute case creation suggests this is part of an invoice processing, customer accounting, collections, or dispute management workflow within finance operations, likely related to managing open items and payment conditions for a posted receivable document.
+Image hints: SAP, ERP, accounts receivable, invoice line item, financial accounting, payment terms, customer accounting, dispute management
+
+
+To change overtype and then save, this will return you to the data entry view which you then save, and the document should update.
+
+You can go into the document from the FAGLL03 -G/L account line-item display sees below example
+
+--- PAGE 11 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows an SAP ERP accounting screen titled "G/L Account Line Item Display G/L View," which appears to be a finance operations screenshot used to review detailed postings for general ledger account 22997010 labeled "ACCRUED EXPENSE-OTHER-OS-OIM" under company code 1036 and ledger 0L. The table lists numerous line items with posting dates, value dates, assignment descriptions, document numbers, currencies, and amounts in document and local currency, with many entries in GBP and references such as contracts, agency costs, audit fees, utilities, and accrual or refund items. This strongly suggests a period-end accounting, accruals review, or general ledger reconciliation process performed by a finance, accounting, or controllership team within SAP FI, likely as part of month-end close, expense validation, or audit support activities.
+Image hints: SAP, finance, general ledger, accruals, accounting, month-end close, ERP, GL line items
+
+
+Enter a tick on the document you want to change and display document (glasses icon). You will get the display document see below
+
+--- PAGE 12 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screenshot showing a posted journal document line item in display mode, likely used by the finance or accounting team to review general ledger accrual entries. The screen is titled "Display Document: Line Item 003" and shows G/L account 22997010 for "ACCRUED EXPENSE-OTHER-OS-OIM" under company code 1036, SUN VALLEY FOODS LTD, with document number 1200530559. The line item is a credit entry for 871,633.15 GBP and includes account assignment details such as profit center A251, value date 01.08.2022, and descriptive text/assignment "Duty accrual P02," suggesting this document relates to duty or customs expense accrual processing, period-end close, or accrual accounting review within SAP FI.
+Image hints: SAP, ERP, finance, accounting, general ledger, accrual, journal entry, SAP FI, duty accrual
+
+
+Once displayed go to the document icon at the top of the page and switch from display to change mode, this can also be done by using Shift F1 or using the icon
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image appears to be a very small cropped screenshot of a software interface toolbar, showing a key or tool-style icon next to a small orange square indicator. This suggests the source document may include application UI elements, possibly from an enterprise system, configuration screen, or process/job aid that references system navigation, permissions, security, setup, or maintenance functions. Because only toolbar icons are visible and no labels or data fields are present, the business context is limited, but it likely relates to a system screenshot used in technical documentation or user instructions.
+Image hints: software UI, toolbar, system configuration, technical documentation, user guide
+
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screenshot showing a document line item in display mode for a general ledger posting. The screen is titled "Display Document: Line Item 003" and references company code 1036 for SUN VALLEY FOODS LTD, with G/L account 22997010 labeled as an accrued expense account and document number 1200530559. The entry is a credit line item for GBP 871,633.15, with assignment and text fields both indicating "Duty accrual P02," suggesting an accounting process for period-end duty or customs accruals. Additional account assignment fields such as cost center, WBS element, profit center, order, and sales order indicate this is likely part of finance, controllership, or shared services documentation related to journal entry review, accrual accounting, or SAP FI posting validation.
+Image hints: SAP, ERP, finance, accounting, general ledger, accrual, journal entry, SAP FI
+
+
+As with the other documents those items that can be changed will be highlighted – on journals only the value date, assignment and text fields can be changed
+
+--- PAGE 13 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled "Change Document: Line Item 003." The screen references G/L account 22997010 labeled "ACCRUED EXPENSE-OTHER-OS-OIM" for company code 1036, SUN VALLEY FOODS LTD, and document number 1200530559. It shows a credit line item amount of 871,633.15 GBP with additional account assignment fields such as profit center A251, value date 01.08.2022, and descriptive assignment/text entries of "Duty accrual P02." The layout and fields suggest this is part of an accounts/finance process for posting or adjusting accruals, likely within general ledger, month-end close, expense accrual management, or duty-related accounting entries handled by a finance or shared services team.
+Image hints: SAP, ERP, finance, general ledger, accrual, accounting, month-end close, duty accrual
+
+
+Once assignment field has been changed to save simply enter the save button and this will return the document back to the line items.
+
+Once assignments match then you can run F.13 again to clear items.
+
+If you don’t want to change the assignments and the assignment is the only difference, then you could also clear using the manual clearing t-code F-03
+
+However, the manual clearing t-code F-03 can only use on OIM GL accounts and can’t be used on GRIR, AR & AP accounts these are cleared using different t-codes
+
+Documents that will automatically reverse like accrual journals will not display in F.03 as these will only clear with their automated reversal document so you are not able to manually match these.
+
+Enter F-03 Clear G/L account
+
+In the front screen for accounts with a small number of transactions you can simply enter
+
+the account
+
+company code
+
+Clearing date
+
+On clearing date enter the date you want the clearing to occur this can either be the current date or during the period end close you can also back date to month end date
+
+Currency if left blank will assume local currency and auto populate
+
+Period will auto populate dependant on the date entered
+
+--- PAGE 14 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general ledger account. The page shows fields for account number, company code, clearing date, period, and currency, along with open item selection and additional selection criteria such as profit center, reference, assignment, posting key, amount, document number, posting date, currency, contract number, and sales document. The screen suggests an accounting or shared services process for clearing outstanding G/L items during period-end or routine financial reconciliation, likely used by finance operations, general accounting, or record-to-report teams.
+Image hints: SAP, ERP, finance, general ledger, open item clearing, accounting, reconciliation, record-to-report
+
+
+This will display all relevant documents which are highlighted in blue automatically when you enter
+
+--- PAGE 15 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance/accounting transaction screen titled "Clear G/L Account Process open items," showing open-item clearing activity for a general ledger account related to accrued expense and GR/IR processing. The screenshot lists accounting line items with fields such as assignment, document number, posting date, document date, reference, text, profit center, and GBP gross amount, with several entries labeled "CLEAR GRIR" and "Konspol GRIR clearing," suggesting a month-end or operational reconciliation process for goods receipt/invoice receipt differences and accrued expenses. Tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, along with actions like Distribute Difference and Charge Off Difference, indicate this is likely used by finance, shared services, or accounting operations teams to review, assign, and clear unmatched balances in SAP.
+Image hints: SAP, finance, general ledger, open item clearing, GRIR, accruals, accounting operations
+
+
+Use the select all button
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows a small application-style icon featuring a document or spreadsheet page with a green left margin and a yellow right-pointing arrow overlaid on it, which suggests a function related to exporting, opening, launching, or transferring spreadsheet data. This appears to be a user interface element from a business software application, likely associated with document handling, reporting, data export, or integration workflows in an office productivity, ERP, or reporting system context.
+Image hints: application icon, spreadsheet, export, document handling, reporting
+
+
+and then deactivate button
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows a small user interface tab or button labeled "Items," likely from a business application or ERP-style system where users navigate to an item master, product list, line items, or inventory-related section. The icon next to the label suggests a functional menu or module entry, indicating the surrounding document may relate to system navigation, transaction processing, procurement, inventory management, sales order entry, or application training material that references how to access item-level records within an operational system.
+Image hints: ERP, items, inventory, system navigation, transaction processing, master data
+
+
+to unselect everything – this is useful on accounts with lots of items
+
+Highlight the documents you want to clear against each other- here is an example from another account
+
+--- PAGE 16 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This screenshot shows an SAP ERP finance/accounting transaction titled "Clear G/L Account Process open items," displaying open-item clearing activity for a general ledger account related to accrued expenses. The screen lists accounting line items with fields such as assignment, document number, posting date, document date, reference, text description, profit center, and GBP gross amount, with entries referencing admin recharge, services, export transactions, and RSU actuals/reversals. Tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, along with actions like Distribute Difference and Charge Off Difference, suggest this is part of a month-end or reconciliation process performed by finance or shared services teams to clear unmatched balances, allocate differences, and reconcile intercompany or expense accrual postings within SAP Financial Accounting.
+Image hints: SAP, finance, general ledger, open item clearing, accruals, reconciliation, accounting
+
+
+If the balance is below the tolerance, you can just save to clear, and a document will generate
+
+--- PAGE 17 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows an ERP finance system screenshot titled "Clear G/L Account: Header Data" for a process labeled "Process Open Items," which appears to be part of SAP-style general ledger clearing or account reconciliation activity. Visible fields include company code 1036, clearing date 08/04/2022, period 3, and currency GBP, along with options for selecting open items and additional selection criteria such as profit center, reference, assignment, posting key, amount, document number, posting date, currency, contract number, and sales document. A status message at the bottom indicates that document 101094245 was posted in company code 1036, suggesting this screen is used by accounting or finance operations teams to clear open G/L items, reconcile balances, and post financial transactions within a shared ERP environment.
+Image hints: SAP, ERP, finance, general ledger, open item clearing, accounting, reconciliation
+
+
+--- PAGE 18 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be a screenshot of an SAP ERP financial accounting screen titled "Display Document: Data Entry View," showing a posted accounting document in a document display transaction. The page includes header fields such as document number, company code 1036, fiscal year 2023, posting and document dates, currency GBP, and period 3, along with line-item details for general ledger postings. The item table shows profit center, account numbers, descriptions such as accruals, clearing, and transaction loss/realized entries, trading partner information, and parallel currency amounts in GBP and USD, suggesting a finance or accounting process related to journal entry review, accrual accounting, intercompany or cross-entity posting analysis, and general ledger reconciliation. This is likely used by accounting, controllership, or shared services teams to inspect posted financial documents and validate ledger impacts.
+Image hints: SAP, ERP, finance, accounting, general ledger, journal entry, accruals, document display
+
+
+As you can see the tolerance writes off to misc.-OIM clearing in the balance sheet and differences on the other currencies to local will go to the translation gains and losses accounts
+
+If the balance is too large to clear in this way i.e., above the tolerance then when you save the system will notify and a clearing document will not be created. If you know that these items should clear and that the differences should genuinely be written off to the P & L, then you can still clear these items by charging off the balance – see below example
+
+--- PAGE 19 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This screenshot shows an SAP ERP finance/accounting transaction screen titled "Clear G/L Account Process open items," displaying open items for a general ledger account related to taxes and VAT payable. The interface includes tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, and lists accounting line items with document numbers, posting dates, references, profit center, and GBP gross amounts, suggesting a process for reconciling and clearing outstanding G/L entries. The entries reference netting activity and VAT/tax payable balances, indicating use by finance or shared services teams for period-end reconciliation, tax accounting, or open-item clearing. The processing status section shows assigned versus not assigned amounts and a warning that the difference is too large for clearing, which suggests this screen is part of an exception-handling or balance-matching workflow in SAP Financial Accounting.
+Image hints: SAP, ERP, finance, general ledger, open item clearing, VAT, tax payable, accounting reconciliation
+
+
+In this instance you can charge off difference by entering on the charge off difference button which raises the below screen.
+
+--- PAGE 20 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance/accounting transaction screen titled "Clear G/L Account Display Overview," showing a general ledger clearing or open-item processing page used by accounting or shared services teams. The screen includes fields for document date, posting date, document type, company code, currency, fiscal year, period, translation date, and reference information, along with options such as processing open items, choosing open items, displaying currency, account model, and taxes. The lower section is structured to display line items in document currency with columns for posting key, business area, account, amount, and tax amount, suggesting the document is related to financial posting, reconciliation, journal processing, or G/L account clearing within SAP.
+Image hints: SAP, ERP, finance, accounting, general ledger, G/L clearing, open items, journal posting
+
+
+Enter the account you want to write off the balance too, normally this would be a P & L code but can in some circumstances be a move to another balance sheet account if for instance clearing VAT balances to one account. You should also enter a reference and description so anyone reviewing the P& L understands what the transaction if for
+
+--- PAGE 21 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance screenshot titled "Clear G/L Account Display Overview," showing a general ledger account clearing transaction used by accounting or shared services teams to process and reconcile open items. The screen includes fields such as document date, posting date, document number, company code 1036, currency GBP, fiscal year 2023, reference "Clear May," and header text "Clear may values," which suggests a month-end or periodic clearing activity for balance sheet or suspense accounts. The interface also shows options for processing open items, choosing open items, displaying currency, and taxes, indicating this is likely part of a financial close, account reconciliation, or journal posting workflow within SAP FI.
+Image hints: SAP, ERP, finance, general ledger, account clearing, SAP FI, account reconciliation, month-end close
+
+
+Enter to go to the input screen for this new transaction which will look like a standard permanent journal screen where you can add the normal fields – remember to enter the profit centre in the More field and profit segment detail if required.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting data-entry screen for adding a General Ledger account item, specifically a credit entry tied to a VAT or tax account for company code 1036, SUN VALLEY FOODS LTD. The form shows fields for G/L account, amount in GBP, tax code, cost center, order, profit center, WBS element, network, purchasing document, assignment, and text, alongside a coding block popup used to assign controlling and profitability dimensions such as profit center, segment, partner segment, sales order, plant, material, and country attributes. The references to taxes, write-off text, open item processing, and account assignment suggest this is part of an accounting or finance operations process for journal entry posting, VAT clearing, or month-end/general ledger transaction handling within SAP FI/CO.
+Image hints: SAP, ERP, finance, general ledger, VAT, journal entry, accounting, FI/CO
+
+
+As shown above if you want to clear/write the whole remaining balance off to one code you can enter a * in the value field instead of the value and it will auto populate the balance
+
+Once happy with the details enter and it will show the balances for the other currencies
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting transaction screen used to clear a G/L account and correct a general ledger account item, likely within the accounts or tax accounting process. The screen shows company code 1036 for SUN VALLEY FOODS LTD and G/L account 64860010 labeled TAXES-VAT, with fields for amount, tax code, group currency amounts, settlement period, and reference keys, suggesting a posting or adjustment workflow for open items. The presence of actions such as choosing open items and processing open items indicates this is likely part of a manual reconciliation, correction, or clearing activity performed by finance or shared services teams managing VAT and ledger accuracy.
+Image hints: SAP, ERP, finance, general ledger, VAT, open item clearing, accounting
+
+
+If you want to clear with the current date, then you need to remove these values, and this will then re-populate with the correct USD values for the standard exchange rate for the date you are clearing on. If you want to clear with the original exchange rate you would need to change the valuation dates on the front screen, but it is advised that you should clear with the current exchange rates in most circumstances.
+
+When this posts it will clear and differences on 30 and 32 currencies to the translation gain or losses P & L accounts as it does with items that match.
+
+Once happy same the clearing and a clearing document will generate – the below is the document from the above example
+
+--- PAGE 22 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP finance screenshot showing the “Display Document: General Ledger View” screen for a posted accounting document. The page includes document number, company code, fiscal year, posting date, period, currency, and line-item details, with entries referencing VAT and balancing accounts such as “TAXES-VAT,” “TAX PAY-FIN VAT-OIM,” and “PC BALANCING ACCO...,” along with amounts in GBP and parallel values in USD. The reference text “CLEAR MAY” and assignment “May write off” suggest the document is related to month-end clearing, write-off processing, or tax/account reconciliation within the general ledger. Overall, the screen strongly suggests an accounting operations or finance controllership process in SAP, likely used by GL, tax, or shared services teams to review posted journal documents and supporting line items.
+Image hints: SAP, general ledger, finance, accounting, VAT, journal entry, month-end, ERP
+
+
+Other ways to use F-03 to clear
+
+It can be useful when using F-03 to restrict the amount of data within a general ledger that is pulled by using the additional selections
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image appears to be a screenshot of an ERP or financial system configuration screen titled "Additional Selections," showing radio-button options such as Profit Center, Reference, Assignment, Posting Key, Amount, Document Number, Posting Date, Currency, Contract Number, and Sales Document, with "None" currently selected. This suggests a parameter or filtering setup used in finance or accounting processes to control how accounting documents, postings, or reports are selected, sorted, or matched. The fields shown are typical of SAP-style financial transaction processing and indicate likely use by accounting, controlling, or shared services teams working with general ledger entries, document lookup, reconciliation, or posting-related reporting.
+Image hints: ERP, SAP, finance, accounting, posting, document selection, profit center, general ledger
+
+
+Given that you can’t clear two different profit centres against each other it is particularly useful in businesses with multiple profit centres to clear individual profit centres one at a time.
+
+To do this select the additional selection you want and enter you will get the below screen
+
+--- PAGE 23 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a “Clear G/L Account Enter selection criteria” page used in financial accounting operations. The screen shows parameters such as Company Code 1036, Account 22920015, Account Type S, and a checkbox for Standard OIs, along with a large selection area for Profit Center ranges using From/To fields and related string or initial value options. The layout suggests a finance or accounting process guide or system screenshot related to open item clearing, account reconciliation, and profit center-based filtering within SAP Financial Accounting, likely used by shared services, controllership, or accounting teams.
+Image hints: SAP, finance, general ledger, open item clearing, account reconciliation, profit center, ERP, accounting
+
+
+You can either enter the values in the from and to or just enter individual values in the from and enter,
+
+--- PAGE 24 ---
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: The image shows an SAP ERP-style transaction screen titled "Clear G/L Account Enter selection criteria," which appears to be part of a finance or accounting process for clearing general ledger accounts and processing open items. The screen includes fields for Company Code, Account, Account Type, Special G/L indicator, and a Profit Center range, suggesting configuration or data entry used by accounting operations, shared services, or controllership teams to filter and reconcile ledger postings. The presence of tabs such as "Other selection," "Other account," and "Process Open Items" indicates a workflow for selecting and clearing financial transactions, likely within SAP Financial Accounting (FI) for account reconciliation, open-item management, or period-end processing.
+Image hints: SAP, ERP, finance, general ledger, account clearing, open items, profit center, accounting
+
+
+Once you enter the screen details disappear, but the selection has saved, and you can now either do a further restriction by making a second and/or third selection or simply press process open items to go the processing screen.
+
+Once you are in the process screen you can also select and sort within this screen as well by using select search criteria which gives several options.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This screenshot appears to show an SAP ERP finance/accounting transaction screen for clearing G/L account open items, specifically for a VAT payable account labeled "TAXES PAY-FINAL VAT PAYABLE-OIM." The interface includes tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, along with actions like Distribute Difference and Charge Off Difference, which suggests an accounts reconciliation or period-end clearing process handled by the finance or tax team. A pop-up search criteria window lists selectable fields such as Profit Center, Document Date, Amount, Document Number, Sales Document, Posting Date, and Account Type, indicating the user is filtering accounting line items to match and clear postings. The visible columns and values, including assignment numbers, document numbers, profit center, and GBP gross amounts, suggest this is part of SAP open-item management, likely related to VAT settlement, tax accounting, or general ledger reconciliation.
+Image hints: SAP, ERP, finance, accounting, general ledger, open item clearing, VAT payable, tax reconciliation
+
+
+When clearing you can keep adding items that match off and create a bigger clearing document or can clear individual items together and keep going back into the t-code to create a new document. The only restriction to this is that all items in the clearing document need to have the same profit centre, trading partner and partner profit centre or the transaction will error.
+
+--- PAGE 25 ---
+
+When identifying items to clear if you know there should be an offset you can highlight a transaction or several transactions and then press the find amount button and the system will find the exact amount or the amount that is the closet match and highlight this.
+
+Example below.
+
+[IMAGE BLOCK]
+Image type: screenshot
+Image description: This appears to be an SAP ERP financial accounting screenshot for the “Clear G/L Account Process open items” transaction, showing open-item clearing activity for a general ledger account labeled “TAXES PAY-FINAL VAT PAYABLE-OIM.” The screen lists accounting documents with posting dates, references, profit center, and GBP gross amounts, and includes controls for distributing differences, charging off differences, and editing clearing options. A pop-up titled “Proposal for clearing” indicates that the amount searched for was not found exactly, showing a small variance between the searched amount and the found amount, which suggests a reconciliation or manual clearing process for tax-related payable balances. Overall, the screen is likely related to accounts payable, VAT liability reconciliation, and month-end or transaction-level finance operations performed by accounting or shared services teams within SAP FI.
+Image hints: SAP, ERP, finance, general ledger, open item clearing, VAT payable, accounts payable, reconciliation
+
+
+For further assistance please reach out the PDS RTR team member for support.

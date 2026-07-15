@@ -1,0 +1,310 @@
+{
+  "schema_version": "source_document_role_classification.v1",
+  "status": "implementation_output",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a 43-page PowerPoint slide deck with heavy training and workshop indicators, no numbered procedural steps or screenshots, and many conceptual and training signals. It is clearly training material rather than a procedural source. The presence of multiple system references is minimal and not tied to distinct procedures. The document is not image-heavy in a procedural sense but contains many logos and icons supporting training content. Thus, it fits best as training_reference with unknown L4 cardinality."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-system-reference",
+      "evidence-training-indicator"
+    ],
+    "notes": [
+      "The document is a 43-page PowerPoint slide deck titled 'Cascade Training' with many training and workshop indicators, no numbered steps or screenshots, and mostly conceptual and training content. It contains multiple logos and icons but no clear procedural boundaries or detailed step-by-step instructions. System references are minimal and not linked to distinct procedures. The content is focused on training participants, ground rules, and conceptual understanding rather than executable procedures."
+    ]
+  },
+  "confidence": {
+    "score": 0.95,
+    "label": "very_high",
+    "rationale": "The document is a 43-page PowerPoint slide deck with heavy training and workshop indicators, no numbered procedural steps or screenshots, and many conceptual and training signals. It is clearly training material rather than a procedural source. The presence of multiple system references is minimal and not tied to distinct procedures. The document is not image-heavy in a procedural sense but contains many logos and icons supporting training content. Thus, it fits best as training_reference with unknown L4 cardinality."
+  },
+  "classification_evidence": [
+    {
+      "evidence_id": "evidence-document-start",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "Cascade Training",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "First non-empty source text."
+      }
+    },
+    {
+      "evidence_id": "evidence-job-aid-indicator",
+      "evidence_type": "heading",
+      "page_number": 1,
+      "source_unit_id": "line-5",
+      "line_start": 5,
+      "line_end": 5,
+      "heading": null,
+      "text_snippet": "This conference will be recorded for the purpose of Cascade Training. The recording will be used for this stated purpose and shall not be used for any other purpose. The recording may be transferred to our service providers and others outside of the country of origin.\ufffd Cargill po",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Job aid or procedural-document indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-procedural-action",
+      "evidence_type": "text_span",
+      "page_number": 3,
+      "source_unit_id": "line-19",
+      "line_start": 19,
+      "line_end": 19,
+      "heading": null,
+      "text_snippet": "Only log into VPN for exercise activities",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Executable action or procedural instruction."
+      }
+    },
+    {
+      "evidence_id": "evidence-system-reference",
+      "evidence_type": "text_span",
+      "page_number": 14,
+      "source_unit_id": "line-241",
+      "line_start": 241,
+      "line_end": 241,
+      "heading": null,
+      "text_snippet": "AB22",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "System, app, report, or transaction reference."
+      }
+    },
+    {
+      "evidence_id": "evidence-training-indicator",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "Cascade Training",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Training or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-workshop-indicator",
+      "evidence_type": "text_span",
+      "page_number": 4,
+      "source_unit_id": "line-32",
+      "line_start": 32,
+      "line_end": 32,
+      "heading": null,
+      "text_snippet": "Image description: The image shows a simple stylized chat or messaging icon: a teal speech bubble containing short white horizontal lines that represent text. This suggests the document may relate to communication, collaboration, messaging features, customer support, conversation",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Workshop or discussion indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-conceptual-indicator",
+      "evidence_type": "text_span",
+      "page_number": 6,
+      "source_unit_id": "line-102",
+      "line_start": 102,
+      "line_end": 102,
+      "heading": null,
+      "text_snippet": "Look for the key concepts",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Conceptual or reference-material indicator."
+      }
+    }
+  ],
+  "role_signals": [
+    {
+      "category": "procedural_density",
+      "name": "procedural_verb_density",
+      "present": true,
+      "count": 36,
+      "score": 1.0,
+      "rationale": "Counts executable verbs such as enter, select, run, execute, and save.",
+      "evidence_ids": [
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "category": "operational_actions",
+      "name": "distinct_operational_action_indicators",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Looks for repeated action phrases and procedure headings.",
+      "evidence_ids": [
+        "evidence-procedural-action",
+        "evidence-job-aid-indicator"
+      ]
+    },
+    {
+      "category": "system_references",
+      "name": "system_reference_mentions",
+      "present": true,
+      "count": 2,
+      "score": 0.3333333333333333,
+      "rationale": "Counts unique systems, reports, and transaction-like references.",
+      "evidence_ids": [
+        "evidence-system-reference"
+      ]
+    },
+    {
+      "category": "numbered_instructions",
+      "name": "numbered_steps",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts explicit numbered procedural steps.",
+      "evidence_ids": []
+    },
+    {
+      "category": "screenshots",
+      "name": "instructional_screenshots",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts screenshots connected to extracted source content.",
+      "evidence_ids": []
+    },
+    {
+      "category": "training_indicators",
+      "name": "training_language",
+      "present": true,
+      "count": 48,
+      "score": 1.0,
+      "rationale": "Counts training, participant, agenda, course, and practice language.",
+      "evidence_ids": [
+        "evidence-training-indicator"
+      ]
+    },
+    {
+      "category": "workshop_indicators",
+      "name": "workshop_language",
+      "present": true,
+      "count": 7,
+      "score": 1.0,
+      "rationale": "Counts workshop, Q&A, discussion, and contribution-point language.",
+      "evidence_ids": [
+        "evidence-workshop-indicator"
+      ]
+    },
+    {
+      "category": "conceptual_density",
+      "name": "conceptual_language",
+      "present": true,
+      "count": 13,
+      "score": 1.0,
+      "rationale": "Counts policy, control, overview, responsibility, and conceptual terms.",
+      "evidence_ids": [
+        "evidence-conceptual-indicator"
+      ]
+    },
+    {
+      "category": "source_quality",
+      "name": "source_quality_issues",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Tracks missing payload, missing page markers, or unknown file type.",
+      "evidence_ids": []
+    }
+  ],
+  "estimated_l4_cardinality": "unknown",
+  "review_flags": [
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Executable step sequence is missing or incomplete.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "code": "mostly_training_material",
+      "severity": "info",
+      "message": "Source is primarily training material.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required before downstream use.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    }
+  ],
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "used_ai": true,
+    "fallback_used": false,
+    "ai_model_name": "gpt-4.1-mini",
+    "retry_count": 1,
+    "notes": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "0bcda816-3486-4853-bf7c-dc919a63cdb7",
+  "generated_at": "2026-07-11T21:25:08.017269+00:00",
+  "module_version": "l4_candidate_detection.v1",
+  "schema_version": "l4_candidate_detection.v1",
+  "document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_role": "multi_l4",
+  "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/multi_l4/clearing_job_aids.classification.json",
+  "input_fingerprint": "bf2ebf368aaaa7d16c21dea6e630e655d66c3018883e85c2bd252ceba8a9da84",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/multi_l4/clearing_job_aids.candidates.json",
+  "diagnostics": {
+    "detected_count": 4,
+    "rejected_count": 2,
+    "non_l4_count": 0
+  }
+}

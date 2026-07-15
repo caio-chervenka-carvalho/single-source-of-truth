@@ -1,0 +1,346 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "implementation_output",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a 43-page PowerPoint slide deck with heavy training and workshop indicators, no numbered procedural steps or screenshots, and many conceptual and training signals. It is clearly training material rather than a procedural source. The presence of multiple system references is minimal and not tied to distinct procedures. The document is not image-heavy in a procedural sense but contains many logos and icons supporting training content. Thus, it fits best as training_reference with unknown L4 cardinality."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-system-reference",
+      "evidence-training-indicator"
+    ],
+    "notes": [
+      "The document is a 43-page PowerPoint slide deck titled 'Cascade Training' with many training and workshop indicators, no numbered steps or screenshots, and mostly conceptual and training content. It contains multiple logos and icons but no clear procedural boundaries or detailed step-by-step instructions. System references are minimal and not linked to distinct procedures. The content is focused on training participants, ground rules, and conceptual understanding rather than executable procedures."
+    ]
+  },
+  "detected_candidates": [
+    {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "candidate_title": "A100 Account Usage Guidance",
+      "process_name": "A100 account usage and profit center guidance",
+      "candidate_type": "reference_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / Reconciliation",
+      "source_pages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "a100-purpose",
+          "evidence_type": "text_span",
+          "page_number": 15,
+          "source_unit_id": "page-15",
+          "line_start": 247,
+          "line_end": 247,
+          "heading": null,
+          "text_snippet": "Why does A100 profit center exists?",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "a100-usage-guidance",
+          "evidence_type": "bullet_list",
+          "page_number": 18,
+          "source_unit_id": "page-18",
+          "line_start": 301,
+          "line_end": 301,
+          "heading": null,
+          "text_snippet": "Equity accounts used in A100",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "a100-cash-accounts",
+          "evidence_type": "bullet_list",
+          "page_number": 24,
+          "source_unit_id": "page-24",
+          "line_start": null,
+          "line_end": null,
+          "heading": null,
+          "text_snippet": "Other accounts used in A100",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        }
+      ],
+      "evidence_summary": "A100 Account Usage Guidance is useful reference material but lacks executable procedure.",
+      "procedural_strength": {
+        "score": 0.45,
+        "label": "low",
+        "rationale": "Procedural evidence is weak."
+      },
+      "confidence": {
+        "score": 0.72,
+        "label": "high",
+        "rationale": "Reference scope is identifiable."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "low",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 15,
+          "end_page": 24,
+          "included_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "a100-purpose",
+          "end_evidence_id": "a100-cash-accounts",
+          "rationale": "Pages 15-24 are A100 account reference content.",
+          "confidence": {
+            "score": 0.62,
+            "label": "high",
+            "rationale": "Pages 15-24 are A100 account reference content."
+          }
+        }
+      ],
+      "missing_information": [
+        "Executable steps",
+        "Primary system/application",
+        "Validation outcome"
+      ],
+      "review_flags": [
+        {
+          "code": "mostly_training_material",
+          "severity": "info",
+          "message": "Source is mostly training material.",
+          "evidence_ids": []
+        }
+      ],
+      "rejection_reason": null
+    },
+    {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "candidate_title": "A100 Reconciliation Responsibilities",
+      "process_name": "A100 profit center review and reconciliation responsibilities",
+      "candidate_type": "reference_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / Reconciliation",
+      "source_pages": [
+        9,
+        35,
+        36
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "a100-objectives",
+          "evidence_type": "bullet_list",
+          "page_number": 9,
+          "source_unit_id": "page-9",
+          "line_start": 166,
+          "line_end": 166,
+          "heading": null,
+          "text_snippet": "Course Objectives",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "a100-reconciliation",
+          "evidence_type": "text_span",
+          "page_number": 35,
+          "source_unit_id": "page-35",
+          "line_start": 475,
+          "line_end": 475,
+          "heading": null,
+          "text_snippet": "Reconciliation requirements",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "a100-action-points",
+          "evidence_type": "bullet_list",
+          "page_number": 36,
+          "source_unit_id": "page-36",
+          "line_start": 492,
+          "line_end": 492,
+          "heading": null,
+          "text_snippet": "Action points prior to the quarter-end close",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        }
+      ],
+      "evidence_summary": "A100 Reconciliation Responsibilities is useful reference material but lacks executable procedure.",
+      "procedural_strength": {
+        "score": 0.45,
+        "label": "low",
+        "rationale": "Procedural evidence is weak."
+      },
+      "confidence": {
+        "score": 0.72,
+        "label": "high",
+        "rationale": "Reference scope is identifiable."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "low",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 34,
+          "end_page": 36,
+          "included_pages": [
+            34,
+            35,
+            36
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "a100-objectives",
+          "end_evidence_id": "a100-action-points",
+          "rationale": "Pages 34-36 contain reconciliation reference content.",
+          "confidence": {
+            "score": 0.62,
+            "label": "high",
+            "rationale": "Pages 34-36 contain reconciliation reference content."
+          }
+        }
+      ],
+      "missing_information": [
+        "Step sequence",
+        "System of record",
+        "Screenshots",
+        "Completion criteria"
+      ],
+      "review_flags": [
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Executable steps are missing.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required.",
+          "evidence_ids": []
+        }
+      ],
+      "rejection_reason": null
+    }
+  ],
+  "rejected_candidates": [],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [
+    {
+      "code": "mostly_training_material",
+      "severity": "info",
+      "message": "Source is training material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Executable steps are missing.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.72,
+    "label": "high",
+    "rationale": "The output captures reference candidates without allowing generation."
+  },
+  "traceability_summary": {
+    "candidate_count": 2,
+    "generatable_candidate_count": 0,
+    "rejected_candidate_count": 0,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 6,
+    "pages_with_evidence_count": 6,
+    "image_evidence_count": 0,
+    "table_evidence_count": 0,
+    "has_page_traceability": true,
+    "has_visual_traceability": false,
+    "coverage_notes": [
+      "Candidate detection output uses traceable source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "notes": [
+      "Deterministic candidate detection fallback used.",
+      "input_fingerprint=f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136"
+    ]
+  }
+}

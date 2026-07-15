@@ -1,0 +1,235 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "draft_requires_manual_review",
+  "document_id": "BSR \u2013 Control 2 & CRP Process",
+  "source_file_name": "BSR \u2013 Control 2 & CRP Process.pptx",
+  "document_role": {
+    "primary_role": "workshop_weak_source",
+    "roles": [
+      "workshop_weak_source"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.84,
+      "label": "high",
+      "rationale": "Workshop-style source with weak procedural evidence."
+    },
+    "evidence_ids": [
+      "bsr-title",
+      "bsr-crp-sections"
+    ],
+    "notes": [
+      "Workshop-style source with weak procedural evidence."
+    ]
+  },
+  "detected_candidates": [],
+  "rejected_candidates": [
+    {
+      "candidate_id": "bsr-crp-process-overview",
+      "candidate_title": "BSR Control 2 and CRP Process Overview",
+      "process_name": "BSR Control 2 and CRP overview",
+      "candidate_type": "rejected_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Finance Controls / Reporting",
+      "source_pages": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "bsr-title",
+          "evidence_type": "heading",
+          "page_number": 1,
+          "source_unit_id": "page-1",
+          "line_start": null,
+          "line_end": null,
+          "heading": "BSR - Control 2 & CRP Process",
+          "text_snippet": "BSR - Control 2 & CRP Process.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "bsr-crp-table",
+          "evidence_type": "table",
+          "page_number": 5,
+          "source_unit_id": "page-5",
+          "line_start": null,
+          "line_end": null,
+          "heading": "CRP - Controller's Review Package",
+          "text_snippet": "Precision threshold table for CRP and LLFS levels.",
+          "image_id": "image_002",
+          "image_placeholder": "{{image_002}}",
+          "image_description": null,
+          "table_reference": "CRP precision threshold table",
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "bsr-crp-sections",
+          "evidence_type": "text_span",
+          "page_number": 6,
+          "source_unit_id": "page-6",
+          "line_start": null,
+          "line_end": null,
+          "heading": "CRP - Sections",
+          "text_snippet": "Sections include Watchlist, BS and IS analysis, and Certification.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "bsr-bsr-points",
+          "evidence_type": "bullet_list",
+          "page_number": 9,
+          "source_unit_id": "page-9",
+          "line_start": null,
+          "line_end": null,
+          "heading": "BSR Process Contribution Points",
+          "text_snippet": "Preparer and approver classify items and analyze variances.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source contains conceptual workshop material and a policy table, but no executable procedural flow.",
+      "procedural_strength": {
+        "score": 0.18,
+        "label": "very_low",
+        "rationale": "Executable steps are missing."
+      },
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "The weak-source rejection is well supported."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "none",
+      "downstream_boundary_hints": [],
+      "missing_information": [
+        "Primary operational action",
+        "Executable steps",
+        "System screens",
+        "Validation criteria"
+      ],
+      "review_flags": [
+        {
+          "code": "mostly_conceptual",
+          "severity": "warning",
+          "message": "Content is conceptual rather than procedural.",
+          "evidence_ids": [
+            "bsr-crp-sections"
+          ]
+        },
+        {
+          "code": "missing_steps",
+          "severity": "error",
+          "message": "No executable steps are available.",
+          "evidence_ids": [
+            "bsr-bsr-points"
+          ]
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required before any L4 planning.",
+          "evidence_ids": [
+            "bsr-title"
+          ]
+        }
+      ],
+      "rejection_reason": {
+        "code": "mostly_conceptual",
+        "explanation": "Source contains conceptual workshop content without executable procedural evidence.",
+        "evidence_ids": [
+          "bsr-title",
+          "bsr-crp-sections",
+          "bsr-bsr-points"
+        ]
+      }
+    }
+  ],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [
+    {
+      "code": "weak_procedural_evidence",
+      "severity": "error",
+      "message": "No strong L4 candidates should be generated from this source.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_conceptual",
+      "severity": "warning",
+      "message": "The document is mostly conceptual/workshop content.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_image_based",
+      "severity": "info",
+      "message": "Some evidence depends on images/tables rather than executable text.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Manual review is needed before any downstream work.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.81,
+    "label": "high",
+    "rationale": "The example intentionally rejects weak conceptual content instead of forcing an L4."
+  },
+  "traceability_summary": {
+    "candidate_count": 1,
+    "generatable_candidate_count": 0,
+    "rejected_candidate_count": 1,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 4,
+    "pages_with_evidence_count": 4,
+    "image_evidence_count": 1,
+    "table_evidence_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Example output uses representative extracted pages and source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 11,
+    "processed_text_path": "temp/BSR \u2013 Control 2 & CRP Process/Processed/text.txt",
+    "processed_images_dir": "temp/BSR \u2013 Control 2 & CRP Process/Processed/images",
+    "source_document_id": "BSR \u2013 Control 2 & CRP Process",
+    "source_schema_version": null,
+    "notes": [
+      "Draft placeholder copied from contract example; requires manual business review."
+    ]
+  }
+}

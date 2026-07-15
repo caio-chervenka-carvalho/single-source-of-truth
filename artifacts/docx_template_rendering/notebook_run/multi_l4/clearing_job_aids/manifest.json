@@ -1,0 +1,90 @@
+{
+  "schema_version": "docx_template_rendering_manifest.v1",
+  "run_id": "73f1c0d2-830a-4b89-9e41-df949bea66ec",
+  "source_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids",
+  "template_path": "src/modules/l4_taxonomy/template/level_4_taxonomy_template.docx",
+  "output_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids",
+  "rendering_status": "completed",
+  "normalized_l4_input_count": 4,
+  "generated_docx_count": 4,
+  "failure_docx_generated": false,
+  "generated_documents": [
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/charge_off_or_write_off_clearing_differences.normalized_l4.json",
+      "l4_document_id": "l4-clearing-charge-off-write-off-difference",
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "l4_title": "Charge Off or Write Off Clearing Differences",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/Charge Off or Write Off Clearing Differences.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/correct_assignment_fields_with_fb02.normalized_l4.json",
+      "l4_document_id": "l4-clearing-assignment-correction-fb02",
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "l4_title": "Correct Assignment Fields with FB02",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/Correct Assignment Fields with FB02.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manually_clear_g_l_open_items_with_f_03.normalized_l4.json",
+      "l4_document_id": "l4-clearing-manual-gl-f03",
+      "candidate_id": "clearing-manual-gl-f03",
+      "l4_title": "Manually Clear G/L Open Items with F-03",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/Manually Clear G-L Open Items with F-03.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/run_automatic_clearing_with_f_13.normalized_l4.json",
+      "l4_document_id": "l4-clearing-automatic-f13",
+      "candidate_id": "clearing-automatic-f13",
+      "l4_title": "Run Automatic Clearing with F.13",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/Run Automatic Clearing with F.13.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    }
+  ],
+  "warnings": [
+    "{{introduction_purpose}} is split across runs at body.paragraph[3].",
+    "{{sub_process_general_concepts}} is split across runs at body.paragraph[6].",
+    "{{exceptions_and_troubleshooting}} is split across runs at body.paragraph[12].",
+    "{{Appendix}} is split across runs at body.paragraph[15].",
+    "LibreOffice soffice executable was not found."
+  ],
+  "errors": [],
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/diagnostics.json",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run/multi_l4/clearing_job_aids/manifest.json",
+  "upstream_manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manifest.json",
+  "upstream_diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/diagnostics.json",
+  "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_73f1c0d2-830a-4b89-9e41-df949bea66ec_h6pi03rf"
+}

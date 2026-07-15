@@ -1,0 +1,17 @@
+{
+  "run_id": "927e0028-81e0-4777-aedf-39cd0574c514",
+  "generated_at": "2026-07-11T21:25:08.011854+00:00",
+  "module_version": "l4_candidate_detection.v1",
+  "schema_version": "l4_candidate_detection.v1",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": "single_l4",
+  "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/single_l4/cfin_zfin60_job_aid.classification.json",
+  "input_fingerprint": "ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/single_l4/cfin_zfin60_job_aid.candidates.json",
+  "diagnostics": {
+    "detected_count": 1,
+    "rejected_count": 0,
+    "non_l4_count": 0
+  }
+}

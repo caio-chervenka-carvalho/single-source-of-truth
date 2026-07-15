@@ -1,0 +1,1714 @@
+{
+  "schema_version": "support_context_and_l4_generation_plan.v1",
+  "status": "implementation_output",
+  "planning_status": "requires_review",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "document_role": {
+    "primary_role": "workshop_weak_source",
+    "roles": [
+      "workshop_weak_source"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a PowerPoint with no numbered steps or screenshots, very low procedural verb count, high conceptual and workshop indicators, and contains mostly conceptual and workshop content rather than clear procedural steps. The presence of some job aid and training indicators is insufficient to classify as training_reference or single_l4. The evidence strongly supports workshop_weak_source."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-training-indicator",
+      "evidence-workshop-indicator"
+    ],
+    "notes": [
+      "PowerPoint format with 11 pages, no numbered steps or screenshots, only 2 procedural verbs, 3 images but no screenshots, high conceptual (23) and workshop (9) indicators, minimal procedural content, and presence of job aid and training indicators but no clear procedural scope. The content is mostly conceptual and workshop style rather than clear procedural instructions."
+    ]
+  },
+  "upstream_artifacts": {
+    "boundary_schema_version": "primary_support_boundary_detection.v1",
+    "boundary_diagnostics_module_version": "primary_support_boundary_detection.v1",
+    "boundary_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/workshop_weak_source/bsr_control_2_crp_process.boundaries.json",
+    "boundary_diagnostics_artifact_path": null,
+    "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506"
+  },
+  "candidate_contexts": [
+    {
+      "candidate_id": "bsr-crp-process-overview",
+      "candidate_title": "BSR Control 2 and CRP Process Overview",
+      "candidate_planning_status": "rejected_upstream",
+      "context_blocks": [
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-1-block-1",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              1
+            ],
+            "source_unit_ids": [
+              "page-1"
+            ],
+            "text_span_ids": [
+              "bsr-title"
+            ],
+            "evidence_ids": [
+              "bsr-title"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "BSR – Control 2 & CRP Process April 2024",
+          "source_excerpt": "BSR – Control 2 & CRP Process April 2024",
+          "ordering_hint": 0,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-1-block-2",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "unrelated",
+          "intended_l4_usage": "exclude_from_l4",
+          "requirement": "excluded",
+          "traceability": {
+            "source_pages": [
+              1
+            ],
+            "source_unit_ids": [
+              "page-1"
+            ],
+            "text_span_ids": [
+              "bsr-title"
+            ],
+            "evidence_ids": [
+              "bsr-title"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-1"
+            ],
+            "image_ids": [
+              "image_001"
+            ],
+            "image_placeholders": [
+              "{{image_001}}"
+            ],
+            "table_ids": []
+          },
+          "content_summary": "Source block is not relevant to this candidate plan.",
+          "source_excerpt": "[IMAGE BLOCK] Image type: logo Image description: The image shows the Thrive trademarked logo in black text on a plain white background, indicating branding for a system, platform, or corporate program named Thrive. This appears to be a logo or cover graphi...",
+          "ordering_hint": 1,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.84,
+            "label": "high",
+            "rationale": "Deterministic exclusion signal."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-1-block-3",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "unrelated",
+          "intended_l4_usage": "exclude_from_l4",
+          "requirement": "excluded",
+          "traceability": {
+            "source_pages": [
+              1
+            ],
+            "source_unit_ids": [
+              "page-1"
+            ],
+            "text_span_ids": [
+              "bsr-title"
+            ],
+            "evidence_ids": [
+              "bsr-title"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-1"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Source block is not relevant to this candidate plan.",
+          "source_excerpt": "www.cargill.com",
+          "ordering_hint": 2,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.84,
+            "label": "high",
+            "rationale": "Deterministic exclusion signal."
+          },
+          "review_flags": []
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-5-block-1",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              5
+            ],
+            "source_unit_ids": [
+              "page-5"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": [
+              "crp-precision-threshold-table"
+            ]
+          },
+          "content_summary": "CRP – Controller’s Review Package",
+          "source_excerpt": "CRP – Controller’s Review Package",
+          "ordering_hint": 3,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-5-block-2",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              5
+            ],
+            "source_unit_ids": [
+              "page-5"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "The required level of precision is specific for CRP control and for a BGC in a consolidated perspective, based on the following BGC assets levels:",
+          "source_excerpt": "The required level of precision is specific for CRP control and for a BGC in a consolidated perspective, based on the following BGC assets levels:",
+          "ordering_hint": 4,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-5-block-3",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              5
+            ],
+            "source_unit_ids": [
+              "page-5"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [
+              "image_002"
+            ],
+            "image_placeholders": [
+              "{{image_002}}"
+            ],
+            "table_ids": [
+              "crp-precision-threshold-table"
+            ]
+          },
+          "content_summary": "[IMAGE BLOCK] Image type: table Image description: The image shows a reference table used as a policy or governance job aid for determining precision thresholds based on an organization�s asset size. It lists bands for BGC�s assets, excluding intercompany b...",
+          "source_excerpt": "[IMAGE BLOCK] Image type: table Image description: The image shows a reference table used as a policy or governance job aid for determining precision thresholds based on an organization�s asset size. It lists bands for BGC�s assets, excluding intercompany b...",
+          "ordering_hint": 5,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-5-block-4",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              5
+            ],
+            "source_unit_ids": [
+              "page-5"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "5",
+          "source_excerpt": "5",
+          "ordering_hint": 6,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-1",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": [
+              "crp-precision-threshold-table"
+            ]
+          },
+          "content_summary": "CRP – Sections",
+          "source_excerpt": "CRP – Sections",
+          "ordering_hint": 7,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-2",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Provides information about important items or issues with potential impact on the financial statements, internal control or significant changes affecting the Business. Performed to ensure that material business impact items are captured in the financial sta...",
+          "source_excerpt": "Provides information about important items or issues with potential impact on the financial statements, internal control or significant changes affecting the Business. Performed to ensure that material business impact items are captured in the financial sta...",
+          "ordering_hint": 8,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-3",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Watchlist",
+          "source_excerpt": "Watchlist",
+          "ordering_hint": 9,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-4",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Analytical review of all Financial Statements with the objective of detecting material misstatements in the financial statements. For each balance sheet item, comments are presented on the analyzes carried out and the comparison with expectations.",
+          "source_excerpt": "Analytical review of all Financial Statements with the objective of detecting material misstatements in the financial statements. For each balance sheet item, comments are presented on the analyzes carried out and the comparison with expectations.",
+          "ordering_hint": 10,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-5",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "CRP",
+          "source_excerpt": "CRP",
+          "ordering_hint": 11,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-6",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "BS and IS analysis",
+          "source_excerpt": "BS and IS analysis",
+          "ordering_hint": 12,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-7",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Provides additional information about items that have had an impact on the financial statements or may have an impact in the future (accounts with issues). Additionally, it includes questions about the LLFSR in compliance with policy and errors detected.",
+          "source_excerpt": "Provides additional information about items that have had an impact on the financial statements or may have an impact in the future (accounts with issues). Additionally, it includes questions about the LLFSR in compliance with policy and errors detected.",
+          "ordering_hint": 13,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-8",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Certification",
+          "source_excerpt": "Certification",
+          "ordering_hint": 14,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-9",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "6",
+          "source_excerpt": "6",
+          "ordering_hint": 15,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-6-block-10",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              6
+            ],
+            "source_unit_ids": [
+              "page-6"
+            ],
+            "text_span_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "evidence_ids": [
+              "bsr-crp-sections",
+              "bsr-precision-table"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-2"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "6",
+          "source_excerpt": "6",
+          "ordering_hint": 16,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-1",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "BSR Process Contribution Points",
+          "source_excerpt": "BSR Process Contribution Points",
+          "ordering_hint": 17,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-2",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Preparer and approver are responsible for classifying items as correct, incorrect or unknown",
+          "source_excerpt": "Preparer and approver are responsible for classifying items as correct, incorrect or unknown",
+          "ordering_hint": 18,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-3",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Analyze balance variances according to account nature",
+          "source_excerpt": "Analyze balance variances according to account nature",
+          "ordering_hint": 19,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-4",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "DIT – Be analytical and accurate in explanations",
+          "source_excerpt": "DIT – Be analytical and accurate in explanations",
+          "ordering_hint": 20,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-5",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Action plan description detailed and accurate",
+          "source_excerpt": "Action plan description detailed and accurate",
+          "ordering_hint": 21,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-6",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Updated reconciliation support and evidence",
+          "source_excerpt": "Updated reconciliation support and evidence",
+          "ordering_hint": 22,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-7",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "Financial statements 100% reconciled",
+          "source_excerpt": "Financial statements 100% reconciled",
+          "ordering_hint": 23,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-8",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [
+              "image_003"
+            ],
+            "image_placeholders": [
+              "{{image_003}}"
+            ],
+            "table_ids": []
+          },
+          "content_summary": "[IMAGE BLOCK] Image type: photo Image description: The image shows a group of business professionals in formal office attire standing in a modern corporate hallway and engaging in multiple small-group conversations, with several people holding tablets or no...",
+          "source_excerpt": "[IMAGE BLOCK] Image type: photo Image description: The image shows a group of business professionals in formal office attire standing in a modern corporate hallway and engaging in multiple small-group conversations, with several people holding tablets or no...",
+          "ordering_hint": 24,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "context_block_id": "ctx-bsr-crp-process-overview-page-9-block-9",
+          "candidate_id": "bsr-crp-process-overview",
+          "context_type": "insufficient_evidence",
+          "intended_l4_usage": "requires_review",
+          "requirement": "review_required",
+          "traceability": {
+            "source_pages": [
+              9
+            ],
+            "source_unit_ids": [
+              "page-9"
+            ],
+            "text_span_ids": [
+              "bsr-bsr-points"
+            ],
+            "evidence_ids": [
+              "bsr-bsr-points"
+            ],
+            "boundary_range_ids": [
+              "bsr-crp-process-overview-unresolved-3"
+            ],
+            "image_ids": [],
+            "image_placeholders": [],
+            "table_ids": []
+          },
+          "content_summary": "9",
+          "source_excerpt": "9",
+          "ordering_hint": 25,
+          "related_process_or_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Traceable upstream evidence."
+          },
+          "review_flags": [
+            {
+              "code": "requires_human_review",
+              "severity": "warning",
+              "message": "Candidate plan is not ready for generation without human review.",
+              "evidence_ids": []
+            },
+            {
+              "code": "missing_steps",
+              "severity": "warning",
+              "message": "Source lacks sufficient executable procedural evidence.",
+              "evidence_ids": []
+            },
+            {
+              "code": "mostly_conceptual",
+              "severity": "warning",
+              "message": "Upstream review flag: mostly_conceptual.",
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "generation_plan": null,
+      "plan_status": "no_plan",
+      "missing_information": [
+        {
+          "missing_information_id": "missing-bsr-crp-process-overview-executable-procedural-step-sequence",
+          "candidate_id": "bsr-crp-process-overview",
+          "description": "Executable procedural step sequence",
+          "severity": "error",
+          "blocks_ready_generation": true,
+          "source_pages": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "rationale": "The source does not provide enough ordered operational actions."
+        },
+        {
+          "missing_information_id": "missing-bsr-crp-process-overview-supported-l4-generation-scope",
+          "candidate_id": "bsr-crp-process-overview",
+          "description": "Supported L4 generation scope",
+          "severity": "error",
+          "blocks_ready_generation": true,
+          "source_pages": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "rationale": "Upstream rejected this candidate as non-generatable or insufficiently procedural."
+        }
+      ],
+      "review_flags": [
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate plan is not ready for generation without human review.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Source lacks sufficient executable procedural evidence.",
+          "evidence_ids": []
+        },
+        {
+          "code": "mostly_conceptual",
+          "severity": "warning",
+          "message": "Upstream review flag: mostly_conceptual.",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "generation_plans": [],
+  "excluded_content": [
+    {
+      "excluded_content_id": "exclude-ctx-bsr-crp-process-overview-page-1-block-2",
+      "candidate_id": "bsr-crp-process-overview",
+      "source_traceability": {
+        "source_pages": [
+          1
+        ],
+        "source_unit_ids": [
+          "page-1"
+        ],
+        "text_span_ids": [
+          "bsr-title"
+        ],
+        "evidence_ids": [
+          "bsr-title"
+        ],
+        "boundary_range_ids": [
+          "bsr-crp-process-overview-unresolved-1"
+        ],
+        "image_ids": [
+          "image_001"
+        ],
+        "image_placeholders": [
+          "{{image_001}}"
+        ],
+        "table_ids": []
+      },
+      "exclusion_reason": "Content is not relevant to this candidate's L4 scope.",
+      "confidence": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "Deterministic exclusion signal."
+      },
+      "review_flags": []
+    },
+    {
+      "excluded_content_id": "exclude-ctx-bsr-crp-process-overview-page-1-block-3",
+      "candidate_id": "bsr-crp-process-overview",
+      "source_traceability": {
+        "source_pages": [
+          1
+        ],
+        "source_unit_ids": [
+          "page-1"
+        ],
+        "text_span_ids": [
+          "bsr-title"
+        ],
+        "evidence_ids": [
+          "bsr-title"
+        ],
+        "boundary_range_ids": [
+          "bsr-crp-process-overview-unresolved-1"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "exclusion_reason": "Content is not relevant to this candidate's L4 scope.",
+      "confidence": {
+        "score": 0.84,
+        "label": "high",
+        "rationale": "Deterministic exclusion signal."
+      },
+      "review_flags": []
+    }
+  ],
+  "shared_context_registry": [],
+  "global_review_flags": [
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Source lacks sufficient executable procedural evidence.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_conceptual",
+      "severity": "info",
+      "message": "Source is mostly conceptual.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_image_based",
+      "severity": "info",
+      "message": "Source relies on image/table material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    },
+    {
+      "code": "weak_procedural_evidence",
+      "severity": "warning",
+      "message": "Executable procedural evidence is weak.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.5,
+    "label": "low",
+    "rationale": "At least one candidate requires review."
+  },
+  "traceability_summary": {
+    "candidate_context_count": 1,
+    "generation_plan_count": 0,
+    "context_block_count": 26,
+    "included_context_block_count": 24,
+    "excluded_content_count": 2,
+    "shared_context_count": 0,
+    "planned_image_count": 0,
+    "included_image_count": 0,
+    "planned_table_count": 0,
+    "included_table_count": 0,
+    "missing_information_count": 2,
+    "pages_with_context_count": 4,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": []
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 11,
+    "processed_text_path": "temp\\BSR – Control 2 & CRP Process\\Processed\\text.txt",
+    "processed_images_dir": "temp\\BSR – Control 2 & CRP Process\\Processed\\images",
+    "source_document_id": "BSR – Control 2 & CRP Process",
+    "source_schema_version": null,
+    "used_ai": false,
+    "fallback_used": true,
+    "ai_model_name": null,
+    "retry_count": 0,
+    "notes": [
+      "Deterministic support-context classification and L4 planning used.",
+      "input_fingerprint=d21ba51478d3e6d7c7b3145cbd528c5810a69053fabd58542ca582170e283906"
+    ]
+  },
+  "diagnostics": {
+    "ai_attempted": false,
+    "validation_error_count": 1,
+    "repair_attempt_count": 0,
+    "fallback_reason": "AI support-context planner unavailable.",
+    "analyzed_page_count": 11,
+    "input_validation_notes": [],
+    "ai_validation_failures": [],
+    "reconciliation_notes": [
+      "Created 1 candidate support-context records.",
+      "Created 0 shared-context registry records."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "94b5e5e5-683e-475f-b29c-9ea662f12bf8",
+  "generated_at": "2026-07-12T18:34:15.651802+00:00",
+  "module_version": "primary_support_boundary_detection.v1",
+  "schema_version": "primary_support_boundary_detection.v1",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "document_role": "workshop_weak_source",
+  "resolution_status": "requires_review",
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/workshop_weak_source/bsr_control_2_crp_process.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/workshop_weak_source/bsr_control_2_crp_process.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506"
+  },
+  "input_fingerprint": "015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/workshop_weak_source/bsr_control_2_crp_process.boundaries.json",
+  "diagnostics": {
+    "candidate_resolution_count": 1,
+    "confirmed_candidate_count": 0,
+    "relationship_count": 1,
+    "page_assignment_count": 11,
+    "unassigned_page_count": 0,
+    "retry_count": 0,
+    "used_ai": false,
+    "fallback_used": true,
+    "scenario": "workshop_weak_source"
+  }
+}

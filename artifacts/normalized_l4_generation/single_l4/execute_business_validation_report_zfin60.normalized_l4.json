@@ -1,0 +1,2862 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-cfin-zfin60-business-validation-report",
+  "candidate_id": "cfin-zfin60-business-validation-report",
+  "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+  "source_document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_status": "ready_for_docx",
+  "l4_title": "Execute Business Validation Report ZFIN60",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "Use this guide to execute the Business Validation Report ZFIN60 and review the report output for validation between the source TCX data and CFIN data.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-4"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "CFIN is the target system for data replicated from SAP TCX source instances. The ZFIN60 review compares source TCX data with CFIN data. The CFIN roles associated with this report are Reporting Analyst and Global Reporting Analyst. Access to Business Validation Report ZFIN60 is enabled through the Reporting Analyst role, and the report is available from the Home page under that role.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-6",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-9",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-10",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-14",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-16",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-4",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-23"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "If differences appear after the report is run, review the difference columns for source system TCX versus CFIN. Use Actual_HSL_DIFF to identify company code currency differences and Actual_KSL_DIFF to identify group currency differences. If L2 data review is required, use the ledger selection option available for that review rather than assuming only ledger 0L applies.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-8"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Key ZFIN60 output columns used for review include source values, CFIN target values, difference values, cumulative source and target values, cumulative difference values, manual journal entry values, and final actual difference values in company code/local currency and group currency.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "Business Validation Report ZFIN60 execution and variance review",
+    "primary_t_code_or_app": {
+      "name": "ZFIN60",
+      "reference_type": "report",
+      "role": "primary",
+      "description": "Business Validation Report used to compare source TCX and CFIN data."
+    },
+    "normalized_text": "# Execute Business Validation Report ZFIN60\n\n## Procedure\n\n1. Open Business Validation Report ZFIN60 in CFIN.\n   - Follow the available access path for the report in CFIN.\n   - When accessing the report for the first time, use the first-time access option that applies to your CFIN access.\n   - Visual checkpoint for first-time access: {{image_009}}\n   - Additional visual checkpoint for first-time access: {{image_013}}\n\n2. Complete the selection fields for the comparison.\n   - Use the selection fields to compare GL data between the source system and CFIN for the selected RU(s).\n   - Select the current Fiscal Year.\n   - Use Ledger 0L unless L2 data review is required.\n   - Complete the Company Code and other selection criteria for the selected RU(s) and review scope.\n   - Use the selection screen as a visual reference: {{image_022}}\n\n3. Execute the report.\n   - After all selections are completed, hit the Execute button.\n\n4. Review the ZFIN60 output for differences between source TCX and CFIN.\n   - After the report runs, review the last two columns for differences between the source system (TCX) and CFIN.\n   - Actual_HSL shows the difference in company code currency.\n   - Actual_KSL shows the difference in group currency.\n   - Use the report output as a visual reference: {{image_024}}\n   - Continue the output review using the displayed report columns: {{image_030}}\n\n5. Interpret the key report columns while reviewing differences.\n   - HSL#_SRC: Value in company code currency of source TCX.\n   - KSL#_SRC: Value in group currency of source TCX.\n   - HSL#_TRG: Value in company code currency in CFIN.\n   - KSL#_TRG: Value in group currency in CFIN.\n   - HSL#_DIFF: Difference in local currency.\n   - KSL#_DIFF: Difference in group currency.\n   - SRC_CUM_HSL: Cumulative value in company code currency of source TCX.\n   - SRC_CUM_KSL: Cumulative value in group currency of source TCX.\n   - TRG_CUM_HSL: Cumulative value in company code currency in CFIN.\n   - TRG_CUM_KSL: Cumulative value in group currency in CFIN.\n   - CUM_DIFF_HSL: Cumulative difference in local currency.\n   - CUM_DIFF_KSL: Cumulative difference in group currency.\n   - SR_HSL: Manual journal entry in CIFIN in LOC.\n   - SR_KSL: Manual journal entry in CIFIN in group currency.\n\n6. Identify differences in company code currency and group currency in spreadsheet format.\n   - Download the report in spreadsheet format.\n   - Filter the Actual_HSL_DIFF column to identify differences in company code currency.\n   - Filter the Actual_KSL_DIFF column to identify differences in group currency.\n   - Use the spreadsheet view as a visual reference: {{image_034}}",
+    "images": {
+      "image_009": {
+        "image_id": "image_009",
+        "placeholder": "{{image_009}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_009.png",
+        "source_page": 3,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-2",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: unknown Image description: The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, interface elements, chart structure, or document layout visible. It does not cl...",
+        "visual_description": "The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, interface elements, chart structure, or document layout visible. It does not clearly suggest a specific process, team, system, or domain, and may be an empty, corrupted, or heavily cropped image extract rather than a meaningful screenshot or document figure. As a result, it provides little contextual value for identifying whether the source document relates to operations, finance, HR, IT, reporting, or another business function.",
+        "metadata": {
+          "sha256": "14009f91191923680e7d737a5fe859ec47d764f7b3a16359b3caafed265833ce",
+          "width": 10,
+          "height": 41,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-3-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_013": {
+        "image_id": "image_013",
+        "placeholder": "{{image_013}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_013.png",
+        "source_page": 3,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-2",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a solid black rectangular area with no visible text, interface elements, graphics, or identifiable business content. It does not show a readable screenshot, document page, workflow...",
+        "visual_description": "The image appears to be a solid black rectangular area with no visible text, interface elements, graphics, or identifiable business content. It does not show a readable screenshot, document page, workflow, dashboard, or system screen, so it provides no clear indication of a specific business function, process, team, application, or domain. This suggests the source extraction may be blank, obscured, or missing visual content, and it offers little contextual value for determining the document�s subject matter.",
+        "metadata": {
+          "sha256": "f6bdb54b0a6ecf923793b94167f07b6997c0da352fa57800f9cd772e1acc96f8",
+          "width": 60,
+          "height": 41,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-3-block-10"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_022": {
+        "image_id": "image_022",
+        "placeholder": "{{image_022}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_022.png",
+        "source_page": 4,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-3",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting portal showing a parameter entry screen labeled \"Fields for Selection\" for running a general ledger or chart-of-accounts report. Vi...",
+        "visual_description": "The image appears to be a screenshot of an ERP or financial reporting portal showing a parameter entry screen labeled \"Fields for Selection\" for running a general ledger or chart-of-accounts report. Visible fields include Chart of Accounts, Source Logical System, Fiscal Year, Ledger, Company Code, Period Range, G/L Account Number, Profit Center, Partner Profit Center, Trading Partner, Functional Area, and Cost Center, along with checkboxes such as Detailed Report, A/F Logic, Send Account, and Cost Center. Red callout annotations indicate this is likely a job aid or process guide instructing users to check the detailed report option and then press the execute button after prompts are filled in. The content strongly suggests a finance or accounting reporting procedure, likely used by controllership, accounting operations, or SAP/ERP users to generate ledger-based financial reports.",
+        "metadata": {
+          "sha256": "43086220a3fdd7c4a9b7cc5204dea9100b29b0aaccf4b01e4a176d9ec6c6f2eb",
+          "width": 948,
+          "height": 396,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-4-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_024": {
+        "image_id": "image_024",
+        "placeholder": "{{image_024}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_024.jpeg",
+        "source_page": 5,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 from source logic system PSACLNT300. Th...",
+        "visual_description": "The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 from source logic system PSACLNT300. The top section lists report filters such as GL account, profit center, partner profit center, trading partner, functional area, and cost center, many marked as having no filter applied, which suggests a broad finance reconciliation or accounting analysis view. The lower section is a transactional-style table with columns for company code, GL account, profit center, partner/trading partner fields, transaction indicators, and multiple HSL/KSL source, target, difference, and actual amount fields, indicating comparison or validation of financial balances, likely related to general ledger reporting, intercompany accounting, or SAP S/4HANA finance controls and reconciliation processes used by a...",
+        "metadata": {
+          "sha256": "679aeba363538329d82d639261b9ef77e545af6403c3f885a5896465d596cae2",
+          "width": 1875,
+          "height": 720,
+          "extension": "jpeg",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-5-block-4"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      },
+      "image_030": {
+        "image_id": "image_030",
+        "placeholder": "{{image_030}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_030.png",
+        "source_page": 5,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a very dark or blank graphic with no legible business content, interface elements, text, or identifiable objects visible. It does not clearly show a screenshot, process diagram, da...",
+        "visual_description": "The image appears to be a very dark or blank graphic with no legible business content, interface elements, text, or identifiable objects visible. It does not clearly show a screenshot, process diagram, dashboard, document page, or operational workflow, so it provides little evidence about the underlying business function, system, team, or domain and may represent a missing, corrupted, or intentionally blank visual placeholder within the document.",
+        "metadata": {
+          "sha256": "8db79123ac86eaa11a19d85c6fdd015ad6e1d3f87621aeb171d670817811f882",
+          "width": 194,
+          "height": 41,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-5-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_034": {
+        "image_id": "image_034",
+        "placeholder": "{{image_034}}",
+        "path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_034.jpeg",
+        "source_page": 6,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-cfin-zfin60-business-validation-report-5",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: table Image description: The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit Center, Part Profit Center, Function...",
+        "visual_description": "The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit Center, Part Profit Center, Functional, Trading Partner, Transaction Type, and mapping and variance fields including SR_HSL, SR_KSL, ACTUAL_HSL_DIFF, and ACTUAL_KSL_DIFF. The visible rows show company code 1141, multiple general ledger accounts, profit centers like C0359 and C0360, and transaction type Z02, along with positive and negative difference amounts, suggesting this is likely a finance reporting or accounting control file used to analyze posting differences, mapping gaps, intercompany activity, or profit center allocation issues in an SAP or similar ERP environment.",
+        "metadata": {
+          "sha256": "7417c63278c6612a0dc524898a172adc577edb33acff9533546faa2814fb1f85",
+          "width": 1633,
+          "height": 275,
+          "extension": "jpeg",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      }
+    },
+    "tables": {
+      "zfin60-difference-review": {
+        "table_id": "zfin60-difference-review",
+        "source_page": 5,
+        "placement_type": "reference_only",
+        "target_section_id": "section-cfin-zfin60-business-validation-report-references",
+        "target_step_group_id": null,
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 from source logic system PSACLNT300. Th... [IMAGE BLOCK] Image type: table Image description: The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit Center, Part Profit Center, Function...",
+        "normalized_summary": null,
+        "traceability": {
+          "source_pages": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "page-5",
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_024",
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_024}}",
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      }
+    },
+    "metadata": {
+      "covered_step_group_ids": [
+        "step-cfin-zfin60-business-validation-report-1",
+        "step-cfin-zfin60-business-validation-report-2",
+        "step-cfin-zfin60-business-validation-report-3",
+        "step-cfin-zfin60-business-validation-report-4",
+        "step-cfin-zfin60-business-validation-report-5"
+      ],
+      "covered_context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-4",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-9",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-6",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-9",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-10",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-14",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-16",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-4",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-23",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-9",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-21",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-1"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+      "context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-4"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          2
+        ],
+        "source_unit_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-4"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+      "context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-6",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-9",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-10",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-14",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-16",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-4",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-23"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          2,
+          3
+        ],
+        "source_unit_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-6",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-9",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-10",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-14",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-16",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-4",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-23"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_004",
+          "image_005",
+          "image_019"
+        ],
+        "image_placeholders": [
+          "{{image_004}}",
+          "{{image_005}}",
+          "{{image_019}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+      "context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-8"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          4,
+          5,
+          6
+        ],
+        "source_unit_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-8"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+      "context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          5,
+          6
+        ],
+        "source_unit_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_024",
+          "image_034"
+        ],
+        "image_placeholders": [
+          "{{image_024}}",
+          "{{image_034}}"
+        ],
+        "table_ids": [
+          "zfin60-difference-review"
+        ]
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+      "context_block_ids": [
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+        "ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+        "ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "source_unit_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+          "ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+          "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_009",
+          "image_013",
+          "image_022",
+          "image_024",
+          "image_030",
+          "image_034"
+        ],
+        "image_placeholders": [
+          "{{image_009}}",
+          "{{image_013}}",
+          "{{image_022}}",
+          "{{image_024}}",
+          "{{image_030}}",
+          "{{image_034}}"
+        ],
+        "table_ids": [
+          "zfin60-difference-review"
+        ]
+      },
+      "image_ids": [
+        "image_009",
+        "image_013",
+        "image_022",
+        "image_024",
+        "image_030",
+        "image_034"
+      ],
+      "table_ids": [
+        "zfin60-difference-review"
+      ],
+      "notes": []
+    },
+    "image_placements": {
+      "image_009": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-3-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_009"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_013": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-3-block-10"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_013"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_022": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-4-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_022"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_024": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-5-block-4"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        },
+        "image_ids": [
+          "image_024"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_030": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-5-block-7"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_030"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_034": {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "ctx-cfin-zfin60-business-validation-report-page-6-block-9"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        },
+        "image_ids": [
+          "image_034"
+        ],
+        "table_ids": [],
+        "notes": []
+      }
+    },
+    "validation_statements": [
+      {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-5-block-2"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "cfin-zfin60-business-validation-report",
+        "generation_plan_id": "plan-cfin-zfin60-business-validation-report",
+        "context_block_ids": [
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-9",
+          "ctx-cfin-zfin60-business-validation-report-page-3-block-21",
+          "ctx-cfin-zfin60-business-validation-report-page-4-block-5"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            3,
+            4
+          ],
+          "source_unit_ids": [
+            "page-3",
+            "page-4"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_012",
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_012}}",
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+        "item_type": "context:purpose",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-2-block-3",
+        "explanation": "Purpose",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-2-block-4",
+        "item_type": "context:purpose",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-2-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-2-block-4",
+        "explanation": "The purpose of this job aid is to understand how to use the Business Validation Report ZFIN60 app to review and validate data replicated in Central Finance (CFIN) from source SAP instances in preparation for using CFIN d",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-2-block-13",
+        "explanation": "The following steps guide you to execute the report:",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-2-block-15",
+        "explanation": "2. When accessing for the first time, there are a couple of options:",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-3-block-7",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, interface elements, chart structure, or do",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-3-block-10",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a solid black rectangular area with no visible text, interface elements, graphics, or identifiable business content. It does not show a readabl",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-4-block-2",
+        "explanation": "3. Fields for selection to compare GL data between source system and CFIN for selected RU(s)",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "page-4"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-4-block-6",
+        "explanation": "Once selections are completed hit the Execute button.",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "page-4"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-4-block-7",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting portal showing a parameter entry screen labeled \"Fields for Selection\" for running a general l",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "page-4"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-2",
+        "explanation": "4. Once report is run, review the last two columns for any differences between source system (TCX) and CFIN.",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-3",
+        "explanation": "• Actual_HSL shows difference in company code currency. • Actual KSL shows difference in group currency.",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-4",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 fr",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-7",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a very dark or blank graphic with no legible business content, interface elements, text, or identifiable objects visible. It does not clearly s",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-14",
+        "explanation": "HSL#_SRC Value in Company code currency of source TCX",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-15",
+        "explanation": "KSL#_SRC Value in Group currency of source TCX",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-16",
+        "explanation": "HSL#_TRG Value in Company code currency in CFIN KSL#_TRG Value in Group currency in CFIN",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-17",
+        "explanation": "HSL#_DIFF Difference of above in Local currency KSL#_DIFF Difference of above in Group currency",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-18",
+        "explanation": "SRC_CUM_HSL Cum Value in Company code currency of source TCX",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-19",
+        "explanation": "SRC_CUM_KSL Cum Value in Group currency of source TCX",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-20",
+        "explanation": "TRG_CUM_HSL Cum Value in Company code currency in CFIN.",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-21",
+        "explanation": "TRG_CUM_KSL Cum Value in Group currency in CFIN.",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-5-block-22",
+        "explanation": "CUM_DIFF_HSL Difference of above in Local currency CUM_DIFF_KSL Difference of above in Group currency",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-6-block-2",
+        "explanation": "SR_HSL Manual Journal entry in CIFIN in LOC SR_KSL Manual Journal entry in CIFIN in Group Currency",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-6-block-5",
+        "explanation": "Group currency",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-6-block-7",
+        "explanation": "5. Identify differences in company code and group currency:",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-6-block-8",
+        "explanation": "• Download the report in spreadsheet format. • Filter in Actual_HSL_DiFF column to identify differences in company code currency (all values different from 0) • Filter in Actual_KSL_DiFF column to identify differences in",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-cfin-zfin60-business-validation-report-page-6-block-9",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-cfin-zfin60-business-validation-report-page-6-block-9",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-cfin-zfin60-business-validation-report-page-6-block-9",
+        "explanation": "[IMAGE BLOCK] Image type: table Image description: The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-cfin-zfin60-business-validation-report-1",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-cfin-zfin60-business-validation-report-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-cfin-zfin60-business-validation-report-1",
+        "explanation": "Plan source instructions from page 2. The following steps guide you to execute the report:; 2. When accessing for the first time, there are a couple of options:",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-cfin-zfin60-business-validation-report-2",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-cfin-zfin60-business-validation-report-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-cfin-zfin60-business-validation-report-2",
+        "explanation": "Plan source instructions from page 3. [IMAGE BLOCK] Image type: unknown Image description: The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, inte",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_009",
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_009}}",
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-cfin-zfin60-business-validation-report-3",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-cfin-zfin60-business-validation-report-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-cfin-zfin60-business-validation-report-3",
+        "explanation": "Plan source instructions from page 4. 3. Fields for selection to compare GL data between source system and CFIN for selected RU(s); Once selections are completed hit the Execute button.; [IMAGE BLOCK] Image type: screens",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [
+            "page-4"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-cfin-zfin60-business-validation-report-4",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-cfin-zfin60-business-validation-report-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-cfin-zfin60-business-validation-report-4",
+        "explanation": "Plan source instructions from page 5. • Actual_HSL shows difference in company code currency. • Actual KSL shows difference in group currency.; [IMAGE BLOCK] Image type: screenshot Image description: The image appears to",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_024",
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_024}}",
+            "{{image_030}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-cfin-zfin60-business-validation-report-5",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-cfin-zfin60-business-validation-report-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-cfin-zfin60-business-validation-report-5",
+        "explanation": "Plan source instructions from page 6. SR_HSL Manual Journal entry in CIFIN in LOC SR_KSL Manual Journal entry in CIFIN in Group Currency; Group currency; 5. Identify differences in company code and group currency:; • Dow",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_002",
+        "item_type": "image",
+        "source_reference_id": "image_002",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: logo Image description: The image displays the Cargill corporate logo, indicating the document is likely associated with Cargill branding, corporate communications, supplier or customer material",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_002"
+          ],
+          "image_placeholders": [
+            "{{image_002}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_004",
+        "item_type": "image",
+        "source_reference_id": "image_004",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be a screenshot of an SAP Fiori-style home screen for a user role labeled \"Reporting Analyst,\" showing a tile-based menu of finance and controlling ",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_004"
+          ],
+          "image_placeholders": [
+            "{{image_004}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_005",
+        "item_type": "image",
+        "source_reference_id": "image_005",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to show an SAP Fiori-style enterprise reporting portal used by a Reporting Analyst, with tile-based navigation to finance and controlling reports ",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_005"
+          ],
+          "image_placeholders": [
+            "{{image_005}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_006",
+        "item_type": "image",
+        "source_reference_id": "image_006",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a nearly solid black or blank frame with no readable interface elements, text, diagrams, or identifiable business content visible. It does not ",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_008",
+        "item_type": "image",
+        "source_reference_id": "image_008",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The extracted image appears to contain no discernible visual content and looks like a nearly solid black or blank area, providing no identifiable business interface, c",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_008"
+          ],
+          "image_placeholders": [
+            "{{image_008}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_009",
+        "item_type": "image",
+        "source_reference_id": "image_009",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_009",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The visual contains almost no discernible business content and appears to be a very small, dark image with no readable text, interface elements, chart structure, or do",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_010",
+        "item_type": "image",
+        "source_reference_id": "image_010",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The provided image appears to be essentially blank or fully black with no discernible text, interface elements, figures, or business content visible. It does not provi",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_010"
+          ],
+          "image_placeholders": [
+            "{{image_010}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_012",
+        "item_type": "image",
+        "source_reference_id": "image_012",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image contains only a small solid black shape on an otherwise blank background, with no visible interface elements, text, business content, or identifiable documen",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_013",
+        "item_type": "image",
+        "source_reference_id": "image_013",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_013",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a solid black rectangular area with no visible text, interface elements, graphics, or identifiable business content. It does not show a readabl",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_014",
+        "item_type": "image",
+        "source_reference_id": "image_014",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The visible content appears to be a nearly solid black image with no discernible business interface, text, chart, workflow, document structure, or recognizable object,",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_014"
+          ],
+          "image_placeholders": [
+            "{{image_014}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_015",
+        "item_type": "image",
+        "source_reference_id": "image_015",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be almost entirely black or blank, with no discernible interface elements, text, figures, workflow steps, branding, or business content visible. I",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_015"
+          ],
+          "image_placeholders": [
+            "{{image_015}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_016",
+        "item_type": "image",
+        "source_reference_id": "image_016",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The extracted image contains no discernible business content and appears to be entirely black or blank, with no visible interface elements, text, diagrams, tables, or ",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_016"
+          ],
+          "image_placeholders": [
+            "{{image_016}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_018",
+        "item_type": "image",
+        "source_reference_id": "image_018",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The visual contains only a very small, solid black shape on an otherwise blank background and does not present readable text, interface elements, charts, tables, or re",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_019",
+        "item_type": "image",
+        "source_reference_id": "image_019",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP Fiori home or favorites screen configured for Record-to-Report activities, showing tiles and navigation for a G/L Consolidations Processor",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_019"
+          ],
+          "image_placeholders": [
+            "{{image_019}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_022",
+        "item_type": "image",
+        "source_reference_id": "image_022",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_022",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting portal showing a parameter entry screen labeled \"Fields for Selection\" for running a general l",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_024",
+        "item_type": "image",
+        "source_reference_id": "image_024",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_024",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 fr",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_024"
+          ],
+          "image_placeholders": [
+            "{{image_024}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_027",
+        "item_type": "image",
+        "source_reference_id": "image_027",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The extracted image area appears to be entirely black or blank, with no visible text, interface elements, graphics, or business content that would indicate a specific ",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_027"
+          ],
+          "image_placeholders": [
+            "{{image_027}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_028",
+        "item_type": "image",
+        "source_reference_id": "image_028",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be essentially blank or fully black, with no readable text, interface elements, diagrams, tables, or identifiable business content visible. It doe",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_028"
+          ],
+          "image_placeholders": [
+            "{{image_028}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_030",
+        "item_type": "image",
+        "source_reference_id": "image_030",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_030",
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The image appears to be a very dark or blank graphic with no legible business content, interface elements, text, or identifiable objects visible. It does not clearly s",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_030"
+          ],
+          "image_placeholders": [
+            "{{image_030}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_031",
+        "item_type": "image",
+        "source_reference_id": "image_031",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: unknown Image description: The visible content appears to be a very dark or blank image with no discernible interface elements, text, diagram structure, or business objects. It does not provide ",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_031"
+          ],
+          "image_placeholders": [
+            "{{image_031}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_034",
+        "item_type": "image",
+        "source_reference_id": "image_034",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_034",
+        "explanation": "[IMAGE BLOCK] Image type: table Image description: The image appears to be an Excel-style spreadsheet used for financial controlling or ERP reconciliation, with filterable columns such as Company Code, GL Account, Profit",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-zfin60-difference-review",
+        "item_type": "table",
+        "source_reference_id": "zfin60-difference-review",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "zfin60-difference-review",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial reporting extract showing detailed ledger data for fiscal year 2024, ledger 0L, and company code 1141 fr",
+        "traceability": {
+          "source_pages": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "page-5",
+            "page-6"
+          ],
+          "text_span_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "evidence_ids": [
+            "zfin60-app-name",
+            "zfin60-difference-review-table",
+            "zfin60-execution-steps",
+            "zfin60-purpose",
+            "zfin60-report-screen",
+            "zfin60-review-guidance"
+          ],
+          "boundary_range_ids": [
+            "cfin-zfin60-business-validation-report-core-1"
+          ],
+          "image_ids": [
+            "image_024",
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_024}}",
+            "{{image_034}}"
+          ],
+          "table_ids": [
+            "zfin60-difference-review"
+          ]
+        }
+      }
+    ],
+    "repair_attempt_count": 0,
+    "validation_passed": true,
+    "summary": "All normalized L4 quality checks passed."
+  },
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "pdf",
+    "page_count": 6,
+    "processed_text_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\text.txt",
+    "processed_images_dir": "temp\\CFIN ZFIN60 job Aid\\Processed\\images",
+    "source_document_id": "CFIN ZFIN60 job Aid",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 0,
+    "notes": [
+      "First-time access options are known to exist, but the option names and detailed actions are not specified; use the applicable option presented in CFIN.",
+      "Several planned operational images contain little or no legible business content. Their placeholders are included only as required visual checkpoints, not as sources for additional action details.",
+      "The detailed Company Code selection rule is incomplete; complete Company Code according to the selected RU(s) and review scope.",
+      "The SR_HSL and SR_KSL field labels use the term CIFIN; follow the report column labels as displayed in the system."
+    ]
+  }
+}

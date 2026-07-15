@@ -1,0 +1,32 @@
+{
+  "run_id": "afda6ee5-b66e-4a76-b4b4-4d1ff26b2a31",
+  "generated_at": "2026-07-12T18:34:15.640326+00:00",
+  "module_version": "primary_support_boundary_detection.v1",
+  "schema_version": "primary_support_boundary_detection.v1",
+  "document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_role": "multi_l4",
+  "resolution_status": "completed",
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/multi_l4/clearing_job_aids.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/multi_l4/clearing_job_aids.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "bf2ebf368aaaa7d16c21dea6e630e655d66c3018883e85c2bd252ceba8a9da84"
+  },
+  "input_fingerprint": "bf2ebf368aaaa7d16c21dea6e630e655d66c3018883e85c2bd252ceba8a9da84",
+  "result_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/primary_support_boundary_detection/multi_l4/clearing_job_aids.boundaries.json",
+  "diagnostics": {
+    "candidate_resolution_count": 6,
+    "confirmed_candidate_count": 4,
+    "relationship_count": 9,
+    "page_assignment_count": 25,
+    "unassigned_page_count": 0,
+    "retry_count": 0,
+    "used_ai": false,
+    "fallback_used": true,
+    "scenario": "multi_l4"
+  }
+}

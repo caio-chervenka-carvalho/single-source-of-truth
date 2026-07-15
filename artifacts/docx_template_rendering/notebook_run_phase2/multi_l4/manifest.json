@@ -1,0 +1,123 @@
+{
+  "schema_version": "docx_template_rendering_manifest.v1",
+  "run_id": "b8c69611-9541-4664-9dc8-e51c679a4896",
+  "source_artifact_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids",
+  "template_path": "src/modules/l4_taxonomy/template/level_4_taxonomy_template.docx",
+  "output_dir": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4",
+  "rendering_status": "completed",
+  "normalized_l4_input_count": 4,
+  "generated_docx_count": 4,
+  "failure_docx_generated": false,
+  "generated_documents": [
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/charge_off_or_write_off_clearing_differences.normalized_l4.json",
+      "l4_document_id": "l4-clearing-charge-off-write-off-difference",
+      "candidate_id": "clearing-charge-off-write-off-difference",
+      "l4_title": "Charge Off or Write Off Clearing Differences",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/Charge Off or Write Off Clearing Differences.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "Image source not found for {{image_025}}: temp\\Clearing job aids\\Processed\\images\\image_025.png",
+        "Image source not found for {{image_026}}: temp\\Clearing job aids\\Processed\\images\\image_026.png",
+        "Image source not found for {{image_027}}: temp\\Clearing job aids\\Processed\\images\\image_027.png",
+        "Image source not found for {{image_028}}: temp\\Clearing job aids\\Processed\\images\\image_028.png",
+        "Image source not found for {{image_029}}: temp\\Clearing job aids\\Processed\\images\\image_029.png",
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/correct_assignment_fields_with_fb02.normalized_l4.json",
+      "l4_document_id": "l4-clearing-assignment-correction-fb02",
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "l4_title": "Correct Assignment Fields with FB02",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/Correct Assignment Fields with FB02.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "Image source not found for {{image_011}}: temp\\Clearing job aids\\Processed\\images\\image_011.png",
+        "Image source not found for {{image_017}}: temp\\Clearing job aids\\Processed\\images\\image_017.png",
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manually_clear_g_l_open_items_with_f_03.normalized_l4.json",
+      "l4_document_id": "l4-clearing-manual-gl-f03",
+      "candidate_id": "clearing-manual-gl-f03",
+      "l4_title": "Manually Clear G/L Open Items with F-03",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/Manually Clear G-L Open Items with F-03.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "Image source not found for {{image_017}}: temp\\Clearing job aids\\Processed\\images\\image_017.png",
+        "Image source not found for {{image_018}}: temp\\Clearing job aids\\Processed\\images\\image_018.png",
+        "Image source not found for {{image_021}}: temp\\Clearing job aids\\Processed\\images\\image_021.png",
+        "Image source not found for {{image_022}}: temp\\Clearing job aids\\Processed\\images\\image_022.png",
+        "Image source not found for {{image_031}}: temp\\Clearing job aids\\Processed\\images\\image_031.png",
+        "Image source not found for {{image_032}}: temp\\Clearing job aids\\Processed\\images\\image_032.png",
+        "Image source not found for {{image_033}}: temp\\Clearing job aids\\Processed\\images\\image_033.png",
+        "Image source not found for {{image_034}}: temp\\Clearing job aids\\Processed\\images\\image_034.png",
+        "Image source not found for {{image_035}}: temp\\Clearing job aids\\Processed\\images\\image_035.png",
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    },
+    {
+      "input_json_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/run_automatic_clearing_with_f_13.normalized_l4.json",
+      "l4_document_id": "l4-clearing-automatic-f13",
+      "candidate_id": "clearing-automatic-f13",
+      "l4_title": "Run Automatic Clearing with F.13",
+      "output_docx_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/Run Automatic Clearing with F.13.docx",
+      "rendered_page_count": null,
+      "validation_status": "passed",
+      "render_smoke_status": "skipped",
+      "failure_document": false,
+      "failure_reasons": [],
+      "warnings": [
+        "Image source not found for {{image_006}}: temp\\Clearing job aids\\Processed\\images\\image_006.png",
+        "LibreOffice soffice executable was not found."
+      ],
+      "errors": []
+    }
+  ],
+  "warnings": [
+    "{{introduction_purpose}} is split across runs at body.paragraph[3].",
+    "{{sub_process_general_concepts}} is split across runs at body.paragraph[6].",
+    "{{exceptions_and_troubleshooting}} is split across runs at body.paragraph[12].",
+    "{{Appendix}} is split across runs at body.paragraph[15].",
+    "Image source not found for {{image_025}}: temp\\Clearing job aids\\Processed\\images\\image_025.png",
+    "Image source not found for {{image_026}}: temp\\Clearing job aids\\Processed\\images\\image_026.png",
+    "Image source not found for {{image_027}}: temp\\Clearing job aids\\Processed\\images\\image_027.png",
+    "Image source not found for {{image_028}}: temp\\Clearing job aids\\Processed\\images\\image_028.png",
+    "Image source not found for {{image_029}}: temp\\Clearing job aids\\Processed\\images\\image_029.png",
+    "LibreOffice soffice executable was not found.",
+    "Image source not found for {{image_011}}: temp\\Clearing job aids\\Processed\\images\\image_011.png",
+    "Image source not found for {{image_017}}: temp\\Clearing job aids\\Processed\\images\\image_017.png",
+    "Image source not found for {{image_018}}: temp\\Clearing job aids\\Processed\\images\\image_018.png",
+    "Image source not found for {{image_021}}: temp\\Clearing job aids\\Processed\\images\\image_021.png",
+    "Image source not found for {{image_022}}: temp\\Clearing job aids\\Processed\\images\\image_022.png",
+    "Image source not found for {{image_031}}: temp\\Clearing job aids\\Processed\\images\\image_031.png",
+    "Image source not found for {{image_032}}: temp\\Clearing job aids\\Processed\\images\\image_032.png",
+    "Image source not found for {{image_033}}: temp\\Clearing job aids\\Processed\\images\\image_033.png",
+    "Image source not found for {{image_034}}: temp\\Clearing job aids\\Processed\\images\\image_034.png",
+    "Image source not found for {{image_035}}: temp\\Clearing job aids\\Processed\\images\\image_035.png",
+    "Image source not found for {{image_006}}: temp\\Clearing job aids\\Processed\\images\\image_006.png"
+  ],
+  "errors": [],
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/diagnostics.json",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/docx_template_rendering/notebook_run_phase2/multi_l4/manifest.json",
+  "upstream_manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/manifest.json",
+  "upstream_diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/multi_l4/clearing_job_aids/diagnostics.json",
+  "temporary_render_root": "/var/folders/52/941hrphn64v3nzkzzd95bb4r0000gn/T/sst_docx_template_rendering_b8c69611-9541-4664-9dc8-e51c679a4896_diumpzrs"
+}

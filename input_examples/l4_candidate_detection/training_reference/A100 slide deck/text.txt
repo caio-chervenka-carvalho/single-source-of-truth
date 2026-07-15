@@ -1,0 +1,695 @@
+--- PAGE 1 ---
+
+Cascade Training
+
+This conference will be recorded for the purpose of Cascade Training. The recording will be used for this stated purpose and shall not be used for any other purpose. The recording may be transferred to our service providers and others outside of the country of origin.  Cargill policies regarding confidential information, including personal information, apply to this recording. Do not share information that you do not wish to be recorded.  If you are uncomfortable being recorded, please refrain from speaking and submit questions through the chat feature. Or you can defer and ask your questions through email.
+This recording will be retained until:  October 2022 at which time it will be deleted by Jeanette Pronk
+
+--- PAGE 2 ---
+
+A100 training TCL EMEA
+
+Jeanette Pronk/Jamal Hosein
+
+--- PAGE 3 ---
+
+Safety & Ground Rules for Participants
+
+Participants are encouraged to use video
+Only log into VPN for exercise activities
+Need help during the session?
+Use Teams Chat
+Contact scribe (Jamal Hosein) via Teams
+
+3
+
+--- PAGE 4 ---
+
+Ground Rules for Participants
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows a simple stylized chat or messaging icon: a teal speech bubble containing short white horizontal lines that represent text. This suggests the document may relate to communication, collaboration, messaging features, customer support, conversational interfaces, or internal discussion tools rather than a detailed business process screen or operational report. Because it is a generic visual symbol without system-specific labels, it likely functions as a section marker, UI icon, or branding element for chat, comments, or help-related content.
+Image hints: chat, messaging, communication, support, collaboration
+
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows a simple stylized microphone icon in teal, likely used as a logo, UI symbol, or visual marker for audio recording, voice input, speech transcription, podcasting, or telecommunications-related content. It does not depict a business process, system screen, workflow, or operational data, so it provides limited domain context beyond suggesting the surrounding document may relate to audio features, voice-enabled applications, media tools, customer call handling, or communications technology.
+Image hints: microphone, audio, voice, recording, communications
+
+
+Use chat to ask questions during presentation
+
+Mute your microphone
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows a simple bell icon rendered in a solid teal color, which commonly represents notifications, alerts, reminders, or system messages within a software application or digital business process. This suggests the surrounding document may reference user interface elements, alert settings, event monitoring, workflow notifications, or communication features in an enterprise system, portal, or productivity tool, but the icon alone provides limited domain-specific context.
+Image hints: notification, alert, user interface, system message, workflow
+
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image shows a simple teal hand icon or logo with five fingers, rendered as a flat graphic without accompanying text or interface elements. It appears to function as a visual symbol rather than a content-bearing business artifact, and it does not suggest a specific process, system, team, or operational domain beyond possible use in branding, safety, user interface design, or instructional materials. Because it is an isolated icon with minimal contextual detail, it provides limited evidence about the surrounding document’s business purpose.
+Image hints: icon, hand symbol, branding, UI graphic, generic visual
+
+
+Raise your hand to ask a question during question periods
+
+Remove outside distractions
+
+Attendance taken via participant list
+
+Listen actively and participate
+
+Mute cell phones and mobile devices
+
+Check e-mails only duringbreaks
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The visual is a simple stopwatch icon, which suggests the surrounding document is likely related to time measurement, duration tracking, turnaround time, performance monitoring, scheduling, or service-level timing. In a business context, this symbol often appears in process guides, operational dashboards, workflow documentation, productivity tools, or training materials to represent elapsed time, deadlines, cycle time, response metrics, or efficiency-focused activities rather than a specific application screen or data report.
+Image hints: time tracking, turnaround time, performance monitoring, scheduling, operations
+
+
+Use your laptops only when instructed by the trainer.
+
+Be Punctual
+
+4
+
+--- PAGE 5 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Let’s introduce ourselves
+
+Please tell us something about yourself
+Name
+Role within Cargill
+How long have you been working for Cargill?
+What do you expect from this training?
+
+--- PAGE 6 ---
+
+Session Activities
+
+Listen
+
+Look for the key concepts
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image is a simple ear-with-sound-waves icon, commonly used to indicate hearing, audio accessibility, listening support, or sound-related functionality. In a business document, this symbol would most likely serve as a visual marker for accessibility services, audio assistance, hearing-related instructions, or user interface features connected to sound input/output rather than representing a business process, system workflow, or operational screen. It suggests the surrounding content is likely related to accessibility, communications, training materials, or product/interface guidance where hearing or audio support is relevant.
+Image hints: accessibility, audio, hearing, communications, user interface
+
+
+Watch
+
+See the demos for the new screens
+
+[IMAGE BLOCK]
+Image type: logo
+Image description: The image is a simple eye symbol on a dark background, functioning as a generic visibility or view icon rather than conveying business-specific content. It does not show a process, system screen, workflow, report, or operational data, and appears more consistent with a user interface element, branding asset, or placeholder graphic used in software, documents, or presentations. The limited visual detail suggests it is unlikely to provide meaningful domain context beyond indicating visibility, monitoring, viewing, or access-related functionality in a digital interface.
+Image hints: icon, visibility, view, user interface, generic graphic
+
+
+Practice
+
+Log on to the application and perform the steps on your own
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The extracted image appears to be essentially blank, showing only a plain light-colored rectangular area with no visible text, interface elements, graphics, or business-specific content. It does not provide identifiable evidence of a screenshot, workflow, report, system page, or process guide, so it offers little to no domain context and is unlikely to help determine the document’s function, team, system, or business process.
+Image hints: blank image, no visible content, low informational value
+
+
+Engage
+
+Ask questions to make clear the concepts and gain deep insight
+
+[IMAGE BLOCK]
+Image type: unknown
+Image description: The extracted image appears to be essentially blank, showing a plain light-colored rectangular area without readable text, interface elements, graphics, or identifiable business content. It does not provide visible evidence of a specific process, system, team, workflow, reporting portal, or document type, so it likely represents a missing, empty, or non-informative image region rather than substantive document content.
+Image hints: blank image, no visible content, non-informative
+
+
+--- PAGE 7 ---
+
+Session Agenda
+
+Module | Presenter | Duration (minutes)
+Course Introduction | Jeanette | 15
+Module 1: Profit Center A100 Overview including COA | Jeanette | 45
+Module 2: Most common scenarios flowing through Profit Center A100 | Jeanette | 45
+Module 3: Reconciliation | Jeanette | 10
+Wrap Up | Jeanette | 5
+Total Duration |  | 120
+
+--- PAGE 8 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Course Introduction
+
+--- PAGE 9 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Course Objectives
+
+At the end of this course, you will be able to:
+Explain why the A100 profit center exists including the       impacts.
+Understand the chart of account used within A100.
+Identify the scenarios that flow through A100 profit center.
+Understand the requirements for reconciling A100.
+
+--- PAGE 10 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+What are my responsibilities and why is this important for me?
+
+Understand the purpose of the A100 profit center.
+Understand the accounts used within the  A100 profit center and be able to decide, which account needs to be used in which situation.
+Understand the several scenario’s that flow through A100 and be able to apply them to your own situation.
+Reconcile the A100 accounts in line with Cargill’s balance sheet reconciliation policy.
+
+10
+
+--- PAGE 11 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+What will change for you?
+
+Previously
+
+Today
+
+Several cash accounts in SAP compared one to JDE
+Cash, equity and debt are in separate profit center, which will have its own balance sheet & p/l
+IHC structures for NL
+Different groups responsible for the account reconciliation.
+
+Please discuss in class the process that is used today.
+
+--- PAGE 12 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Q&A
+
+--- PAGE 13 ---
+
+Module 1 – Profit Center A100 Overview
+including COA
+
+--- PAGE 14 ---
+
+Profit centers in TCL
+
+For the corporate functions we have in TCL the following profit centers:
+A100 Operating cash and equity (mandated for each company code in TCL)
+A526 BOSC
+A527 R&D
+A528 IT
+A529 Finance
+A530 HR
+A531 Law
+A532 Remaining functions
+A533 Holding companies
+A585 Insurance
+A598 Global services
+A601 Corporate general (mandated for each company code in TCL)
+A818: Treasury
+A819: TMG
+For TCM Bulgaria:
+AB22
+
+14
+
+--- PAGE 15 ---
+
+Why does A100 profit center exists?
+
+A100 is the SAP admin profit center that is intended for Operating Cash & Equity use only. A100 is a shared profit center across all legal entities in the same instance and holds the cash, debt and equity of the legal entity. Cash-in-bank, petty cash, short-term debt, long-term debt, short term & long term receivable loans and certain equity G/L account balances will be held in A100 for every legal entity by instance. Exception will be the Treasury loans.
+A100 does not have cost centers
+The same company code may exist across different TCx instances. There will be one A100 per company code per instance. As an example: company code 1019 has been deployed in TC2,  TCL,TCC and TCD. Company code 1019 will have A100 in all 4 instances.
+The rationale behind the A100 design is as follows:
+The leading industry practice is to manage cash and debt at the corporate/legal entity level rather than at a BG level. The rationale for this is to streamline common processes, drive efficiency, automation, and to focus businesses on managing items within their control (i.e. operating working capital rather than cash/debt).
+This is recommended by SAP’s Best Practices.
+There would be significant customization involved if cash, debt, and equity were to be assigned to the BG or profit center level, as it is done today.
+
+15
+
+Profit Center A100 Admin
+
+© 2018 Cargill, Incorporated. All rights reserved.
+
+--- PAGE 16 ---
+
+Equity accounts used in A100
+
+Certain equity G/L accounts are booked in A100.
+In the next slides you can find which equity accounts are frequently used in the A100 profit center. Please note that in certain situations other equity accounts might apply.
+Capital invested for legal entity:
+31100010  Preferred stock
+31200010  Special preferred stock
+31300010  Common stock
+31400010  ESOP common stock
+31500010  Management stock
+31530010  Retiree stock
+31560010  Special management stock
+31600010  Additional paid in capital
+
+--- PAGE 17 ---
+
+Equity accounts used in A100
+
+Retained Earnings:
+35100010  Beginning R/E current year retained earnings (result year-end program; each PC)
+35150015  Beginning R/E current year retained earnings equity close (used with data load)
+36000010  Retained earnings others (case by case basis)
+36020010  Retained earnings others SOP/RSU (should be A601)
+36040010  Retained earnings OCI transfers (depends per situation; can be A533/A601 as well)
+36050010  Retained earnings entity reorganizations (depends per situation; can be A533/A601 as well)
+Dividends declared to and from parent:
+35310010  Dividends on common/cash
+35330010  Dividends on ESOP/common
+35340010  Dividends on ESOP/preference
+35350010  Dividends on preferred/cash
+35360010  Dividends on management/cash
+35510010  Dividends on common stock
+35520010  Dividends on preferred stock
+
+--- PAGE 18 ---
+
+Equity accounts used in A100
+
+OCI:
+OCI accounts can be used in each profit center. It will depend on the activity the OCI is related to. For example OCI accounts related to pension will be in A601 as all the pension accounts are booked in A601.
+OCI accounts are rarely needed for A100.
+For North America/EMEA we only use the following OCI account in A100:
+39070010 Accumulated translation adjustment pre-tax
+In case you are not sure in which profit center an OCI account should be booked, please contact the CRP owner and/or Rebecca Weires after September close.
+
+--- PAGE 19 ---
+
+Cash accounts used in A100
+
+All cash accounts should be booked in A100.
+In the next slides you can find which cash accounts are frequently used in the A100 profit center. Please note that in certain situations other cash accounts might apply.
+Bank accounts:
+11091002   Cash lockbox clearing OIM
+11091010   Autobank cash clearing OIM
+11091015   Autobank cash clearing currency adjustments
+1111xxxx    Bank accounts with several banks
+11030010   Petty Cash
+11040010   Cash in transit
+47290010   Interest income short term other
+691xxxxx    Revaluation result
+69835010   Bank fees
+77310010   Short term interest expense recourse
+
+--- PAGE 20 ---
+
+Cash accounts used in A100
+
+Bank accounts:
+1111xxxx    Bank accounts with several banks
+0: main bank account
+1: applied non cheques in
+2: applied cheques in
+3: unapplied receipts
+4: Trade deals in
+5: trade deals out
+6: cheques out
+7: non cheques out
+8: misc credits
+9: misc debit
+Ultimately everything should be booked on the account ending with zero. Balances on the accounts not ending with zero means that some money is not allocated yet.
+
+--- PAGE 21 ---
+
+Cash accounts used in A100
+
+213xxxxx accounts:
+21311xxx    All in house cash accounts.
+21390001   Wrong pocket cash between JDE and TCL.
+21380004   Wrong pocket cash between TC2 and TCL.
+21390004   Accounts for recording ZBA activity between SAP external bank account and main header
+bank account which is typically in CMM.
+21380012   Account used for cash sweep entries between BG with same LE across TC2 & TCL
+21380013   Cross instance cash funding TCC/TCL (Romania/Bulgaria)
+21390007   Legacy interim cross system cash #IRIS (forex); forex booked trough a balance sheet               		account
+21390050   Cross system cash management AR
+21390051   Cross system cash management mgmt. funding
+21390052    Legacy take on cross system management account
+21390054    Cross system cash management AP
+21390008   Cross instance payroll accounts
+89999999   PC balancing account.
+
+--- PAGE 22 ---
+
+Cash accounts used in A100
+
+P/L  accounts related to 213xxxxx accounts:
+47280010   Interest income short term cash management
+77320010   Short term interest expense cash management
+691xxxxx    Revaluation result
+A link to a more detailed overview of the 213xxxxx can be found in the “Related content” slide at the end of this slide deck.
+
+--- PAGE 23 ---
+
+Debt accounts used in A100
+
+All accounts should be booked in A100. Exception are treasury loans.
+In the next slides you can find which debt accounts are frequently used in the A100 profit center. Please note that in certain situations other accounts might apply.
+Accounts:
+12225010 principal amount short term receivable loans
+13090020 accrued income related to short term receivable loans
+13099020 accrued income related to long term receivable loans paid within a year
+14310010 principal amount long term receivable loans (incl. accr. if interest paymt is > 1 year)
+21300020 principal amount short term payable loans
+22997030 accrued expense related to short term payable loans
+22997030 accrued expense related to long term payable loans paid within a year
+24110005 principal amount long term payable loans (incl. accr. if interest paymt is > 1 year)
+22920050 withholding tax
+
+--- PAGE 24 ---
+
+Other accounts used in A100
+
+Intercompany receivable & payable accounts not related to loans
+Should normally be zero in A100.
+Account 12210100 (A/R Trade NIB I/C) will be used when money is received from a certain intercompany counterparty, but it is unknown for which invoices the money is received. With month-end this accounts need to be made zero. See for an example module 2.
+On account 12210100 will also be used for issuing the Long term interest invoices.
+Account 22210010 ( A/P trade NIB I/C) has been used in a few cases as interim solution, but this should be rare. Account should be zero with the month-end close.
+Other accounts:
+Do not belong in A100 and should be booked to the correct profit center.
+Do not only review your balance sheet in total but also per profit center. In this way you should avoid that you have balance sheet accounts that do not belong in A100.
+
+--- PAGE 25 ---
+
+Q&A
+
+--- PAGE 26 ---
+
+Module 2 – Most common scenarios flowing             through A100
+
+--- PAGE 27 ---
+
+Example 1: Payment of an invoice
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+--- PAGE 28 ---
+
+Example 2: Receipt of cash for issued invoice
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+--- PAGE 29 ---
+
+Example 3: Wrong pocket cash
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+--- PAGE 30 ---
+
+Example 4: Capital infusion in a subsidiary outside TCL
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+--- PAGE 31 ---
+
+Example 5: Dividend receipt from a subsidiary outside      TCL
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+--- PAGE 32 ---
+
+Example 6: sub admin accounts
+
+Following SAP company codes do have sub admin accounts:
+CFSC Capital Corp. L (CC 1748)
+CFSC Capital Corp. LVII (CC 1903)
+Cargill Financial Services Corporation (CC 1102)
+Cargill Financial Services International Inc (CC 1113)
+The accounting for sub admin accounts have been explained before, therefore it is excluded from this training. The link to the example can be found in the “Related content” slide at the end of this slide deck.
+
+--- PAGE 33 ---
+
+Q&A
+
+--- PAGE 34 ---
+
+Module 3 – Reconciliation
+
+--- PAGE 35 ---
+
+Reconciliation requirements
+
+All balance sheet accounts that have balances in the A100 profit center must be reconciled according to the balance sheet reconciliation policy.
+Cash accounts are considered to be high risk and need to be reconciled monthly.
+Intercompany loans are considered to be low risk and need to be reconciled quarterly.
+Equity accounts are considered to be low risk and need to be reconciled once per year unless there is a change in the amount. In this case a quarterly reconciliation is required.
+Although the deadline for reconciliation in Black Line is after the close, please reconcile your balances prior to submitting FC-10.
+For more details about the reconciliation requirements, please refer to the balance sheet reconciliation policy.
+
+35
+
+Profit Center A100 Admin
+
+© 2018 Cargill, Incorporated. All rights reserved.
+
+--- PAGE 36 ---
+
+Action points prior to the quarter-end close
+
+Ensure that all equity accounts are reported in the correct profit center prior to the August close.
+Ensure that all balance sheet & pl accounts related to cash and are reported in A100 prior to the August close.
+Ensure that all cash balances (213xxxxx accounts) are booked with the correct PPC/trading partner and are reconciled with the Cargill counterparties.
+Do as much as you can prior to the close.
+
+--- PAGE 37 ---
+
+Q&A
+
+--- PAGE 38 ---
+
+Wrap up
+
+--- PAGE 39 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Related Content
+
+Overview 213xxxxx accounts
+Balance sheet reconciliation policy
+
+--- PAGE 40 ---
+
+[IMAGE BLOCK]
+Image skipped.
+Reason:image type unsupported. Probably an illustration.
+
+Support
+
+If you encounter an issue that has the potential to cause a risk to the business or customers, access the following resources:
+Community of Practice (CoP)
+Group chat
+
+--- PAGE 41 ---
+
+--- PAGE 42 ---
+
+Cargill RGB Color Palette
+
+Use color with intention — to guide audience to key content and information.
+Always use color in the order of the color palette.
+Use color at 100% whenever possible. See next slide for tints.
+For tints, (use only for charts and data visualizations) follow color gradients in the following chart — not the tints in the drop-down ribbon, which do not follow Cargill brand standards.
+See brand guidelines for full details.
+
+R   G     B
+
+218
+170
+0
+
+171
+173
+35
+
+39
+153
+137
+
+0
+118
+129
+
+0
+95
+134
+
+158
+42
+47
+
+190
+83
+28
+
+207
+127
+0
+
+101
+141
+27
+
+Yellow
+PMS 110
+
+Light Green
+PMS 7745
+
+Aqua
+PMS 7473
+
+Light Blue
+PMS 7474
+(skip when using spectrum for data comparison)
+
+Blue
+PMS 7469
+
+Red
+PMS 704
+
+Orange
+PMS 167
+(skip when using spectrum for data comparison)
+
+Gold
+PMS 145
+
+Green
+PMS 370
+
+Follow sequence (do not wrap blue-red at ends)
+
+Warm
+
+Cool
+
+R
+
+G
+
+B
+
+255
+255
+255
+
+204
+204
+204
+
+0
+0
+0
+
+128
+128
+128
+
+50% Black
+
+20% Black
+
+Black
+
+White
+
+R
+
+G
+
+B
+
+Presentation title (Insert Tab > Header & Footer > [type presentation title in text area] Check the Box)
+
+42
+
+--- PAGE 43 ---
+
+Cargill Color Palette
+
+Use main colors (top line) first, then lighter tints at 10% increments to help organize information, demonstrate a change in data or highlight a key attribute.
+For tints other than 100%, use colors in this chart — not the tints in the drop-down ribbon, which do not follow Cargill brand standards.
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+R   G   B
+
+100% | 158 42 47 | 190 83 28 | 207 127 0 | 218 170 0 | 171 173 37 | 101 141 27 | 39 153 137 | 0 118 129 | 0 95 134 | 0 0 0
+90% | 168 63 68 | 197 100 52 | 212 140 26 | 222 179 26 | 179 181 59 | 116 152 50 | 61 163 149 | 26 132 142 | 26 111 146 | 26 26 26
+80% | 177 85 89 | 203 117 74 | 217 153 51 | 225 187 51 | 188 189 81 | 132 164 73 | 82 173 161 | 51 145 154 | 51 127 158 | 51 51 51
+70% | 187 106 109 | 210 135 97 | 221 165 77 | 229 196 77 | 196 198 102 | 147 175 95 | 104 184 172 | 77 159 167 | 77 143 170 | 77 77 77
+60% | 197 127 130 | 216 152 119 | 226 178 102 | 233 204 102 | 205 206 127 | 163 187 118 | 125 194 184 | 102 173 179 | 102 159 182 | 102 102 102
+50% | 207 149 151 | 223 169 142 | 231 191 128 | 237 213 128 | 213 214 146 | 178 198 141 | 147 204 196 | 128 187 192 | 128 175 195 | 128 128 128
+40% | 216 170 172 | 229 186 165 | 236 204 153 | 240 221 153 | 221 222 168 | 193 209 164 | 169 214 208 | 153 200 205 | 153 191 207 | 153 153 153
+30% | 226 191 193 | 236 203 187 | 241 217 179 | 244 230 179 | 230 230 190 | 209 221 187 | 190 224 220 | 179 214 217 | 179 207 219 | 179 179 179
+20% | 236 212 213 | 242 221 210 | 245 229 204 | 248 238 204 | 238 239 211 | 224 232 209 | 212 235 231 | 204 228 230 | 204 223 231 | 204 204 204
+10% | 245 234 234 | 249 238 232 | 250 242 230 | 251 247 230 | 247 247 233 | 240 244 232 | 233 245 243 | 230 241 242 | 230 239 243 | 230 230 230
+
+R   G   B
+
+Presentation title (Insert Tab > Header & Footer > [type presentation title in text area] Check the Box)
+
+43

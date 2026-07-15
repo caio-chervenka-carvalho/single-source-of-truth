@@ -1,0 +1,1526 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-clearing-assignment-correction-fb02",
+  "candidate_id": "clearing-assignment-correction-fb02",
+  "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+  "source_document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_status": "ready_for_docx",
+  "l4_title": "Correct Assignment Fields with FB02",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "Use this guide when clearing cannot be completed because Assignment values differ, but the other clearing details match. The procedure explains how to use FB02 to update allowed document header or line-item fields so the relevant items can be cleared after the Assignment values match.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-9",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "Only fields that are highlighted can be changed. In the document header, the Reference and Document Header Text fields may be highlighted for change. In line-item detail, the Assignment field is highlighted when it can be changed. For journal documents, the changeable fields are limited; use the highlighted fields only.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-5"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "If clearing cannot be completed because Assignment values differ, identify the issue by running FAGLL03 and summarizing by Assignment. When the Assignment field is the only difference, decide whether to correct the Assignment values in FB02 or use an approved alternative clearing approach. Once Assignment values match, F.13 can be run again to clear the items.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Related reference points:\n- Clearing selections can be refined by entering specific documents or Assignment values against the G/L within the general selections.\n- If you are reviewing items in FAGLL03, you can access a document from the G/L account line-item display example.\n- From the G/L account line-item display, tick the document you want to review and use the display document glasses icon to open the display document.\n- Once Assignment values match, F.13 can be run again to clear the items.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-8",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "Assignment/document field correction before clearing",
+    "primary_t_code_or_app": {
+      "name": "FB02",
+      "reference_type": "t_code",
+      "role": "primary",
+      "description": "SAP document-change transaction used to update allowed assignment fields."
+    },
+    "normalized_text": "# Correct Assignment Fields with FB02\n\n## Procedure\n\n1. In FB02, enter the document you want to change for the Assignment field.\n\n2. Press Enter to pull up the document.\n\n3. If document header values need correction, open the document header. Update only highlighted Reference or Document Header Text values that require correction.\n\n{{image_011}}\n\n4. After changing the document header values, choose the green tick, then save the document.\n\n5. To change the Assignment field on a line item, double-click the document line that needs correction. The line-item detail displays.\n\n6. Confirm the Assignment field is highlighted, then overtype the highlighted Assignment field with the required value.\n\n{{image_017}}\n\n7. Choose Save. If the transaction returns to the data entry view, save there as well so the document updates. When working from the line-item change screen, Save returns the document back from the change screen.",
+    "images": {
+      "image_011": {
+        "image_id": "image_011",
+        "placeholder": "{{image_011}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_011.png",
+        "source_page": 9,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-assignment-correction-fb02-3",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer record. The screen includes fields such as document type RV for billing doc...",
+        "visual_description": "This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer record. The screen includes fields such as document type RV for billing document transfer, reference and billing document numbers, document date and posting date, posting period, currencies EUR/GBP, exchange rate, reference transaction VBRK, logical system, batch user entry details, and entry timestamps. The layout suggests a finance or order-to-cash process context in which billing documents are transferred into financial accounting, likely for accounts receivable posting, intercompany processing, or invoice-related ledger updates within SAP.",
+        "metadata": {
+          "sha256": "49cc40b99f4e2b592433036c6d8d487bd295780d7653f3c6a205e452c34e5682",
+          "width": 624,
+          "height": 443,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [
+            "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+            "ctx-clearing-assignment-correction-fb02-page-9-block-2"
+          ],
+          "boundary_range_ids": [
+            "step-clearing-assignment-correction-fb02-3"
+          ],
+          "image_ids": [
+            "image_011"
+          ],
+          "image_placeholders": [
+            "{{image_011}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_017": {
+        "image_id": "image_017",
+        "placeholder": "{{image_017}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_017.png",
+        "source_page": 13,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-assignment-correction-fb02-6",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 003.\" The screen references G/L accoun...",
+        "visual_description": "This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 003.\" The screen references G/L account 22997010 labeled \"ACCRUED EXPENSE-OTHER-OS-OIM\" for company code 1036, SUN VALLEY FOODS LTD, and document number 1200530559. It shows a credit line item amount of 871,633.15 GBP with additional account assignment fields such as profit center A251, value date 01.08.2022, and descriptive assignment/text entries of \"Duty accrual P02.\" The layout and fields suggest this is part of an accounts/finance process for posting or adjusting accruals, likely within general ledger, month-end close, expense accrual management, or duty-related accounting entries handled by a finance or shared services team.",
+        "metadata": {
+          "sha256": "f1c0665807ee22d728011f41b0c872a5b5582a4cabe028803109ac42691d80b3",
+          "width": 624,
+          "height": 368,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [
+            "ctx-clearing-assignment-correction-fb02-page-13-block-1",
+            "ctx-clearing-assignment-correction-fb02-page-13-block-2"
+          ],
+          "boundary_range_ids": [
+            "step-clearing-assignment-correction-fb02-6"
+          ],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      }
+    },
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [
+        "step-clearing-assignment-correction-fb02-1",
+        "step-clearing-assignment-correction-fb02-2",
+        "step-clearing-assignment-correction-fb02-3",
+        "step-clearing-assignment-correction-fb02-4",
+        "step-clearing-assignment-correction-fb02-5",
+        "step-clearing-assignment-correction-fb02-6"
+      ],
+      "covered_context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-7-block-10",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-7-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-5",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-7-block-9",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-7-block-8",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+      "context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-7-block-9",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          7,
+          13
+        ],
+        "source_unit_ids": [
+          "page-7",
+          "page-13"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-9",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3",
+          "primary_t_code_or_app"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+      "context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-12-block-5"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          8,
+          10,
+          12
+        ],
+        "source_unit_ids": [
+          "page-8",
+          "page-10",
+          "page-12"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-5"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_009",
+          "image_010",
+          "image_012",
+          "image_014",
+          "image_015",
+          "image_016"
+        ],
+        "image_placeholders": [
+          "{{image_009}}",
+          "{{image_010}}",
+          "{{image_012}}",
+          "{{image_014}}",
+          "{{image_015}}",
+          "{{image_016}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+      "context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-7-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          7,
+          13
+        ],
+        "source_unit_ids": [
+          "page-7",
+          "page-13"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+      "context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-7-block-8",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          7,
+          10,
+          11,
+          13
+        ],
+        "source_unit_ids": [
+          "page-7",
+          "page-10",
+          "page-11",
+          "page-13"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-8",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-3"
+        ],
+        "boundary_range_ids": [
+          "step-clearing-assignment-correction-fb02-1",
+          "step-clearing-assignment-correction-fb02-5"
+        ],
+        "image_ids": [
+          "image_013"
+        ],
+        "image_placeholders": [
+          "{{image_013}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "clearing-assignment-correction-fb02",
+      "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+      "context_block_ids": [
+        "ctx-clearing-assignment-correction-fb02-page-7-block-10",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-3",
+        "ctx-clearing-assignment-correction-fb02-page-9-block-4",
+        "ctx-clearing-assignment-correction-fb02-page-10-block-2",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-1",
+        "ctx-clearing-assignment-correction-fb02-page-13-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          7,
+          8,
+          9,
+          10,
+          13
+        ],
+        "source_unit_ids": [
+          "page-7",
+          "page-8",
+          "page-9",
+          "page-10",
+          "page-13"
+        ],
+        "text_span_ids": [],
+        "evidence_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-7-block-10",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-9-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-9-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-9-block-4",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-2",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-13-block-2",
+          "primary_t_code_or_app"
+        ],
+        "boundary_range_ids": [
+          "step-clearing-assignment-correction-fb02-1",
+          "step-clearing-assignment-correction-fb02-2",
+          "step-clearing-assignment-correction-fb02-3",
+          "step-clearing-assignment-correction-fb02-4",
+          "step-clearing-assignment-correction-fb02-6"
+        ],
+        "image_ids": [
+          "image_011",
+          "image_017"
+        ],
+        "image_placeholders": [
+          "{{image_011}}",
+          "{{image_017}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [
+        "image_011",
+        "image_017"
+      ],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {
+      "image_011": {
+        "candidate_id": "clearing-assignment-correction-fb02",
+        "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [
+            "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+            "ctx-clearing-assignment-correction-fb02-page-9-block-2"
+          ],
+          "boundary_range_ids": [
+            "step-clearing-assignment-correction-fb02-3"
+          ],
+          "image_ids": [
+            "image_011"
+          ],
+          "image_placeholders": [
+            "{{image_011}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_011"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_017": {
+        "candidate_id": "clearing-assignment-correction-fb02",
+        "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [],
+          "evidence_ids": [
+            "ctx-clearing-assignment-correction-fb02-page-13-block-1",
+            "ctx-clearing-assignment-correction-fb02-page-13-block-2"
+          ],
+          "boundary_range_ids": [
+            "step-clearing-assignment-correction-fb02-6"
+          ],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_017"
+        ],
+        "table_ids": [],
+        "notes": []
+      }
+    },
+    "validation_statements": [
+      {
+        "candidate_id": "clearing-assignment-correction-fb02",
+        "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-4"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            8,
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "page-10",
+            "page-11",
+            "page-12",
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_009",
+            "image_010",
+            "image_012",
+            "image_013",
+            "image_014",
+            "image_016"
+          ],
+          "image_placeholders": [
+            "{{image_009}}",
+            "{{image_010}}",
+            "{{image_012}}",
+            "{{image_013}}",
+            "{{image_014}}",
+            "{{image_016}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "clearing-assignment-correction-fb02",
+        "generation_plan_id": "plan-clearing-assignment-correction-fb02",
+        "context_block_ids": [
+          "ctx-clearing-assignment-correction-fb02-page-12-block-3",
+          "ctx-clearing-assignment-correction-fb02-page-12-block-5"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [
+            "page-12"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_015"
+          ],
+          "image_placeholders": [
+            "{{image_015}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-8-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-8-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an ERP application screenshot titled \"Change Document: Initial Screen,\" likely from an SAP financial accounting or document management transaction u",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-8-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-8-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-8-block-2",
+        "explanation": "Enter to pull the document up",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-8-block-3",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-8-block-3",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting screenshot showing a \"Change Document: Data Entry View\" screen for a posted accounting document. The header include",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_010"
+          ],
+          "image_placeholders": [
+            "{{image_010}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-8-block-4",
+        "explanation": "Go into the document header and you will see the reference field and doc Header text fields are highlighted both these can therefore be changed by overtyping the existing values.",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-9-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-9-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer record. The screen includes fields suc",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_011"
+          ],
+          "image_placeholders": [
+            "{{image_011}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-9-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-9-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-9-block-2",
+        "explanation": "Once changed enter green tick and then save document",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-9-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-9-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-9-block-3",
+        "explanation": "To change the assignment field double click the document line you want to change, and the line-item detail will display",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-9-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-9-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-9-block-4",
+        "explanation": "Again, all fields that can be altered will show as highlighted including the assignment field",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-10-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-10-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a Change Document screen for invoice line item maintenance, likely used by accounts receivable",
+        "traceability": {
+          "source_pages": [
+            10
+          ],
+          "source_unit_ids": [
+            "page-10"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-10-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-10-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-10-block-2",
+        "explanation": "To change overtype and then save, this will return you to the data entry view which you then save, and the document should update.",
+        "traceability": {
+          "source_pages": [
+            10
+          ],
+          "source_unit_ids": [
+            "page-10"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-11-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-11-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP accounting screen titled \"G/L Account Line Item Display G/L View,\" which appears to be a finance operations screenshot used to review det",
+        "traceability": {
+          "source_pages": [
+            11
+          ],
+          "source_unit_ids": [
+            "page-11"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-11-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-11-block-2",
+        "explanation": "Enter a tick on the document you want to change and display document (glasses icon). You will get the display document see below",
+        "traceability": {
+          "source_pages": [
+            11
+          ],
+          "source_unit_ids": [
+            "page-11"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-12-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-12-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a posted journal document line item in display mode, likely used by the finance or accounting ",
+        "traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [
+            "page-12"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_014"
+          ],
+          "image_placeholders": [
+            "{{image_014}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-assignment-correction-fb02-page-12-block-4",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-assignment-correction-fb02-page-12-block-4",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a document line item in display mode for a general ledger posting. The screen is titled \"Displ",
+        "traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [
+            "page-12"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_016"
+          ],
+          "image_placeholders": [
+            "{{image_016}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-1",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-1",
+        "explanation": "Plan source instructions from page 7. You can restrict clearing by entering specific documents or assignments against the GL within the general selections to refine the clearing.; Enter the document you want to change th",
+        "traceability": {
+          "source_pages": [
+            7
+          ],
+          "source_unit_ids": [
+            "page-7"
+          ],
+          "text_span_ids": [
+            "clearing-fagll03-support",
+            "clearing-fb02-condition",
+            "clearing-fbb1-mention"
+          ],
+          "evidence_ids": [
+            "clearing-fagll03-support",
+            "clearing-fb02-condition",
+            "clearing-fbb1-mention"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-transition-1",
+            "clearing-automatic-f13-transition-1",
+            "clearing-fagll03-investigation-support-unresolved-1",
+            "clearing-fbb1-journal-support-unresolved-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-2",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-2",
+        "explanation": "Plan source instructions from page 8. Enter to pull the document up; Go into the document header and you will see the reference field and doc Header text fields are highlighted both these can therefore be changed by over",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [
+            "page-8"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-3",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-3",
+        "explanation": "Plan source instructions from page 9. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer ",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [
+            "image_011"
+          ],
+          "image_placeholders": [
+            "{{image_011}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-4",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-4",
+        "explanation": "Plan source instructions from page 10. To change overtype and then save, this will return you to the data entry view which you then save, and the document should update.",
+        "traceability": {
+          "source_pages": [
+            10
+          ],
+          "source_unit_ids": [
+            "page-10"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-5",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-5",
+        "explanation": "Plan source instructions from page 11. Enter a tick on the document you want to change and display document (glasses icon). You will get the display document see below",
+        "traceability": {
+          "source_pages": [
+            11
+          ],
+          "source_unit_ids": [
+            "page-11"
+          ],
+          "text_span_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "evidence_ids": [
+            "clearing-fb02-field",
+            "clearing-fb02-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-assignment-correction-fb02-6",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-assignment-correction-fb02-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-assignment-correction-fb02-6",
+        "explanation": "Plan source instructions from page 13. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line ite",
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "evidence_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-transition-2",
+            "clearing-manual-gl-f03-transition-1"
+          ],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_009",
+        "item_type": "image",
+        "source_reference_id": "image_009",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an ERP application screenshot titled \"Change Document: Initial Screen,\" likely from an SAP financial accounting or document management transaction u",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_009"
+          ],
+          "image_placeholders": [
+            "{{image_009}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_010",
+        "item_type": "image",
+        "source_reference_id": "image_010",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting screenshot showing a \"Change Document: Data Entry View\" screen for a posted accounting document. The header include",
+        "traceability": {
+          "source_pages": [
+            8
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_010"
+          ],
+          "image_placeholders": [
+            "{{image_010}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_011",
+        "item_type": "image",
+        "source_reference_id": "image_011",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_011",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP document header screen for company code 1036 showing an accounting or billing document transfer record. The screen includes fields suc",
+        "traceability": {
+          "source_pages": [
+            9
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_011"
+          ],
+          "image_placeholders": [
+            "{{image_011}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_012",
+        "item_type": "image",
+        "source_reference_id": "image_012",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a Change Document screen for invoice line item maintenance, likely used by accounts receivable",
+        "traceability": {
+          "source_pages": [
+            10
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_013",
+        "item_type": "image",
+        "source_reference_id": "image_013",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP accounting screen titled \"G/L Account Line Item Display G/L View,\" which appears to be a finance operations screenshot used to review det",
+        "traceability": {
+          "source_pages": [
+            11
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_013"
+          ],
+          "image_placeholders": [
+            "{{image_013}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_014",
+        "item_type": "image",
+        "source_reference_id": "image_014",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a posted journal document line item in display mode, likely used by the finance or accounting ",
+        "traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_014"
+          ],
+          "image_placeholders": [
+            "{{image_014}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_015",
+        "item_type": "image",
+        "source_reference_id": "image_015",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a very small cropped screenshot of a software interface toolbar, showing a key or tool-style icon next to a small orange square indicator. T",
+        "traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_015"
+          ],
+          "image_placeholders": [
+            "{{image_015}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_016",
+        "item_type": "image",
+        "source_reference_id": "image_016",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot showing a document line item in display mode for a general ledger posting. The screen is titled \"Displ",
+        "traceability": {
+          "source_pages": [
+            12
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_016"
+          ],
+          "image_placeholders": [
+            "{{image_016}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_017",
+        "item_type": "image",
+        "source_reference_id": "image_017",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_017",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 0",
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 1,
+    "validation_passed": true,
+    "summary": "All normalized L4 quality checks passed."
+  },
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp\\Clearing job aids\\Processed\\text.txt",
+    "processed_images_dir": "temp\\Clearing job aids\\Processed\\images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 1,
+    "notes": [
+      "Only fields highlighted in the document can be changed; if the needed field is not highlighted, this guide does not provide an override method.",
+      "The alternative clearing approach referenced for cases where Assignment is the only difference is not detailed here.",
+      "FAGLL03 review, clearing-selection refinement, and running F.13 are related activities and are not included as executable steps in this FB02 correction procedure."
+    ]
+  }
+}

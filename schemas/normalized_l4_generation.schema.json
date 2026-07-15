@@ -1,0 +1,1026 @@
+{
+  "$defs": {
+    "CoverageItem": {
+      "additionalProperties": false,
+      "description": "Information-loss coverage result for one required source item.",
+      "properties": {
+        "coverage_item_id": {
+          "title": "Coverage Item Id",
+          "type": "string"
+        },
+        "item_type": {
+          "title": "Item Type",
+          "type": "string"
+        },
+        "source_reference_id": {
+          "title": "Source Reference Id",
+          "type": "string"
+        },
+        "required": {
+          "title": "Required",
+          "type": "boolean"
+        },
+        "status": {
+          "$ref": "#/$defs/CoverageStatus"
+        },
+        "generated_content_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generated Content Reference"
+        },
+        "explanation": {
+          "title": "Explanation",
+          "type": "string"
+        },
+        "traceability": {
+          "$ref": "#/$defs/SourceTraceability"
+        }
+      },
+      "required": [
+        "coverage_item_id",
+        "item_type",
+        "source_reference_id",
+        "required",
+        "status",
+        "explanation",
+        "traceability"
+      ],
+      "title": "CoverageItem",
+      "type": "object"
+    },
+    "CoverageStatus": {
+      "description": "Coverage state for one required source item.",
+      "enum": [
+        "preserved",
+        "merged",
+        "rewritten",
+        "represented_by_image",
+        "intentionally_excluded",
+        "missing",
+        "uncertain"
+      ],
+      "title": "CoverageStatus",
+      "type": "string"
+    },
+    "ImageRegistryItem": {
+      "additionalProperties": false,
+      "description": "One image that appears in normalized L4 text.",
+      "properties": {
+        "image_id": {
+          "title": "Image Id",
+          "type": "string"
+        },
+        "placeholder": {
+          "title": "Placeholder",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "source_page": {
+          "minimum": 1,
+          "title": "Source Page",
+          "type": "integer"
+        },
+        "placement_type": {
+          "title": "Placement Type",
+          "type": "string"
+        },
+        "target_section_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Section Id"
+        },
+        "target_step_group_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Step Group Id"
+        },
+        "instructional_purpose": {
+          "title": "Instructional Purpose",
+          "type": "string"
+        },
+        "visual_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Visual Description"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        },
+        "traceability": {
+          "$ref": "#/$defs/SourceTraceability"
+        }
+      },
+      "required": [
+        "image_id",
+        "placeholder",
+        "path",
+        "source_page",
+        "placement_type",
+        "instructional_purpose",
+        "traceability"
+      ],
+      "title": "ImageRegistryItem",
+      "type": "object"
+    },
+    "IssueSeverity": {
+      "description": "Severity for review flags and validation issues.",
+      "enum": [
+        "info",
+        "warning",
+        "error"
+      ],
+      "title": "IssueSeverity",
+      "type": "string"
+    },
+    "L4DocumentStatus": {
+      "description": "Readiness status for one normalized L4 document.",
+      "enum": [
+        "ready_for_docx",
+        "ready_with_warnings",
+        "requires_review",
+        "blocked"
+      ],
+      "title": "L4DocumentStatus",
+      "type": "string"
+    },
+    "L4InstructionalInformation": {
+      "additionalProperties": false,
+      "description": "The executable L4 instructional body.",
+      "properties": {
+        "primary_action": {
+          "title": "Primary Action",
+          "type": "string"
+        },
+        "primary_t_code_or_app": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SystemReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "normalized_text": {
+          "title": "Normalized Text",
+          "type": "string"
+        },
+        "images": {
+          "additionalProperties": {
+            "$ref": "#/$defs/ImageRegistryItem"
+          },
+          "title": "Images",
+          "type": "object"
+        },
+        "tables": {
+          "additionalProperties": {
+            "$ref": "#/$defs/TableRegistryItem"
+          },
+          "title": "Tables",
+          "type": "object"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "primary_action",
+        "normalized_text"
+      ],
+      "title": "L4InstructionalInformation",
+      "type": "object"
+    },
+    "NormalizedL4Metadata": {
+      "additionalProperties": false,
+      "description": "Source and execution metadata for a normalized L4 document.",
+      "properties": {
+        "source_file_type": {
+          "$ref": "#/$defs/SourceFileType"
+        },
+        "page_count": {
+          "minimum": 1,
+          "title": "Page Count",
+          "type": "integer"
+        },
+        "processed_text_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Text Path"
+        },
+        "processed_images_dir": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Processed Images Dir"
+        },
+        "source_document_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Document Id"
+        },
+        "source_schema_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Schema Version"
+        },
+        "used_ai": {
+          "title": "Used Ai",
+          "type": "boolean"
+        },
+        "ai_model_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ai Model Name"
+        },
+        "retry_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Retry Count",
+          "type": "integer"
+        },
+        "repair_attempt_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Repair Attempt Count",
+          "type": "integer"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_file_type",
+        "page_count",
+        "used_ai"
+      ],
+      "title": "NormalizedL4Metadata",
+      "type": "object"
+    },
+    "NormalizedL4ReviewFlag": {
+      "additionalProperties": false,
+      "description": "Structured reviewer-facing issue.",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/NormalizedL4ReviewFlagCode"
+        },
+        "severity": {
+          "$ref": "#/$defs/IssueSeverity"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "candidate_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Candidate Id"
+        },
+        "affected_section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Affected Section"
+        },
+        "source_evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceTraceability"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "generated_content_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generated Content Reference"
+        },
+        "recommended_action": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Recommended Action"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "title": "NormalizedL4ReviewFlag",
+      "type": "object"
+    },
+    "NormalizedL4ReviewFlagCode": {
+      "description": "Review flags raised by normalized L4 generation and validation.",
+      "enum": [
+        "missing_required_information",
+        "unsupported_generated_claim",
+        "incomplete_procedure",
+        "incorrect_instruction_order",
+        "multiple_actions_detected",
+        "primary_process_drift",
+        "missing_image",
+        "unregistered_image_placeholder",
+        "image_placement_uncertain",
+        "image_context_mismatch",
+        "missing_validation_step",
+        "missing_warning",
+        "shared_context_uncertain",
+        "conflicting_source_information",
+        "weak_source_evidence",
+        "training_conversion_uncertain",
+        "source_text_corruption",
+        "encoding_issue",
+        "completeness_validation_failed",
+        "groundedness_validation_failed",
+        "procedure_validation_failed",
+        "human_review_required",
+        "ai_generation_failed",
+        "retry_exhausted"
+      ],
+      "title": "NormalizedL4ReviewFlagCode",
+      "type": "string"
+    },
+    "NormalizedL4Traceability": {
+      "additionalProperties": false,
+      "description": "Section-level traceability for a normalized L4 document.",
+      "properties": {
+        "introduction_purpose": {
+          "$ref": "#/$defs/TraceabilityReference"
+        },
+        "sub_process_general_concepts": {
+          "$ref": "#/$defs/TraceabilityReference"
+        },
+        "exceptions_and_troubleshooting": {
+          "$ref": "#/$defs/TraceabilityReference"
+        },
+        "appendix": {
+          "$ref": "#/$defs/TraceabilityReference"
+        },
+        "l4_instructional_content": {
+          "$ref": "#/$defs/TraceabilityReference"
+        },
+        "image_placements": {
+          "additionalProperties": {
+            "$ref": "#/$defs/TraceabilityReference"
+          },
+          "title": "Image Placements",
+          "type": "object"
+        },
+        "validation_statements": {
+          "items": {
+            "$ref": "#/$defs/TraceabilityReference"
+          },
+          "title": "Validation Statements",
+          "type": "array"
+        },
+        "warnings_and_tips": {
+          "items": {
+            "$ref": "#/$defs/TraceabilityReference"
+          },
+          "title": "Warnings And Tips",
+          "type": "array"
+        }
+      },
+      "required": [
+        "introduction_purpose",
+        "sub_process_general_concepts",
+        "exceptions_and_troubleshooting",
+        "appendix",
+        "l4_instructional_content"
+      ],
+      "title": "NormalizedL4Traceability",
+      "type": "object"
+    },
+    "NormalizedTextBlock": {
+      "additionalProperties": false,
+      "description": "Word-ready normalized text with lightweight metadata.",
+      "properties": {
+        "normalized_text": {
+          "default": "",
+          "title": "Normalized Text",
+          "type": "string"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "title": "NormalizedTextBlock",
+      "type": "object"
+    },
+    "QualityValidation": {
+      "additionalProperties": false,
+      "description": "Quality validation summary for one normalized L4.",
+      "properties": {
+        "completeness": {
+          "$ref": "#/$defs/ValidationCheckResult"
+        },
+        "groundedness": {
+          "$ref": "#/$defs/ValidationCheckResult"
+        },
+        "procedure_integrity": {
+          "$ref": "#/$defs/ValidationCheckResult"
+        },
+        "image_placement": {
+          "$ref": "#/$defs/ValidationCheckResult"
+        },
+        "coverage_report": {
+          "items": {
+            "$ref": "#/$defs/CoverageItem"
+          },
+          "title": "Coverage Report",
+          "type": "array"
+        },
+        "repair_attempt_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Repair Attempt Count",
+          "type": "integer"
+        },
+        "validation_passed": {
+          "title": "Validation Passed",
+          "type": "boolean"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "completeness",
+        "groundedness",
+        "procedure_integrity",
+        "image_placement",
+        "validation_passed",
+        "summary"
+      ],
+      "title": "QualityValidation",
+      "type": "object"
+    },
+    "SourceFileType": {
+      "description": "Supported processed source file types.",
+      "enum": [
+        "pdf",
+        "docx",
+        "pptx",
+        "unknown"
+      ],
+      "title": "SourceFileType",
+      "type": "string"
+    },
+    "SourceTraceability": {
+      "additionalProperties": false,
+      "description": "Traceability references for a context block or plan item.",
+      "properties": {
+        "source_pages": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Source Pages",
+          "type": "array"
+        },
+        "source_unit_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Unit Ids",
+          "type": "array"
+        },
+        "text_span_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Text Span Ids",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "boundary_range_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Boundary Range Ids",
+          "type": "array"
+        },
+        "image_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Ids",
+          "type": "array"
+        },
+        "image_placeholders": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Placeholders",
+          "type": "array"
+        },
+        "table_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Table Ids",
+          "type": "array"
+        }
+      },
+      "title": "SourceTraceability",
+      "type": "object"
+    },
+    "SupportInformation": {
+      "additionalProperties": false,
+      "description": "Support information and context for a normalized L4.",
+      "properties": {
+        "introduction_purpose": {
+          "$ref": "#/$defs/NormalizedTextBlock"
+        },
+        "sub_process_general_concepts": {
+          "$ref": "#/$defs/NormalizedTextBlock"
+        },
+        "exceptions_and_troubleshooting": {
+          "$ref": "#/$defs/NormalizedTextBlock"
+        },
+        "appendix": {
+          "$ref": "#/$defs/NormalizedTextBlock"
+        }
+      },
+      "title": "SupportInformation",
+      "type": "object"
+    },
+    "SystemReference": {
+      "additionalProperties": false,
+      "description": "Reference to a system, SAP transaction, application, report, or course.",
+      "properties": {
+        "name": {
+          "description": "Display name such as F.13, F-03, FB02, FAGLL03, or ZFIN60.",
+          "title": "Name",
+          "type": "string"
+        },
+        "reference_type": {
+          "$ref": "#/$defs/SystemReferenceType",
+          "description": "Type of referenced system artifact."
+        },
+        "role": {
+          "$ref": "#/$defs/SystemReferenceRole",
+          "description": "How this reference relates to the candidate."
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional description of why the reference matters.",
+          "title": "Description"
+        }
+      },
+      "required": [
+        "name",
+        "reference_type",
+        "role"
+      ],
+      "title": "SystemReference",
+      "type": "object"
+    },
+    "SystemReferenceRole": {
+      "description": "Role a system reference plays in a candidate decision.",
+      "enum": [
+        "primary",
+        "supporting",
+        "mentioned_only"
+      ],
+      "title": "SystemReferenceRole",
+      "type": "string"
+    },
+    "SystemReferenceType": {
+      "description": "Type of referenced enterprise system, transaction, app, or artifact.",
+      "enum": [
+        "t_code",
+        "sap_app",
+        "report",
+        "system",
+        "course",
+        "other"
+      ],
+      "title": "SystemReferenceType",
+      "type": "string"
+    },
+    "TableRegistryItem": {
+      "additionalProperties": false,
+      "description": "One table planned for normalized L4 output.",
+      "properties": {
+        "table_id": {
+          "title": "Table Id",
+          "type": "string"
+        },
+        "source_page": {
+          "minimum": 1,
+          "title": "Source Page",
+          "type": "integer"
+        },
+        "placement_type": {
+          "title": "Placement Type",
+          "type": "string"
+        },
+        "target_section_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Section Id"
+        },
+        "target_step_group_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Step Group Id"
+        },
+        "instructional_purpose": {
+          "title": "Instructional Purpose",
+          "type": "string"
+        },
+        "normalized_summary": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Normalized Summary"
+        },
+        "traceability": {
+          "$ref": "#/$defs/SourceTraceability"
+        }
+      },
+      "required": [
+        "table_id",
+        "source_page",
+        "placement_type",
+        "instructional_purpose",
+        "traceability"
+      ],
+      "title": "TableRegistryItem",
+      "type": "object"
+    },
+    "TraceabilityReference": {
+      "additionalProperties": false,
+      "description": "Traceability references for generated content.",
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "generation_plan_id": {
+          "title": "Generation Plan Id",
+          "type": "string"
+        },
+        "context_block_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Block Ids",
+          "type": "array"
+        },
+        "source_traceability": {
+          "$ref": "#/$defs/SourceTraceability"
+        },
+        "image_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Image Ids",
+          "type": "array"
+        },
+        "table_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Table Ids",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "generation_plan_id"
+      ],
+      "title": "TraceabilityReference",
+      "type": "object"
+    },
+    "ValidationCheckResult": {
+      "additionalProperties": false,
+      "description": "Result of one validation family.",
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/ValidationCheckStatus"
+        },
+        "findings": {
+          "items": {
+            "$ref": "#/$defs/ValidationFinding"
+          },
+          "title": "Findings",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "ValidationCheckResult",
+      "type": "object"
+    },
+    "ValidationCheckStatus": {
+      "description": "Status of one quality validation check.",
+      "enum": [
+        "passed",
+        "warning",
+        "failed",
+        "not_applicable"
+      ],
+      "title": "ValidationCheckStatus",
+      "type": "string"
+    },
+    "ValidationFinding": {
+      "additionalProperties": false,
+      "description": "One quality validation finding.",
+      "properties": {
+        "finding_id": {
+          "title": "Finding Id",
+          "type": "string"
+        },
+        "severity": {
+          "$ref": "#/$defs/IssueSeverity"
+        },
+        "code": {
+          "$ref": "#/$defs/NormalizedL4ReviewFlagCode"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "affected_section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Affected Section"
+        },
+        "source_evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceTraceability"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "generated_content_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generated Content Reference"
+        },
+        "repairable": {
+          "default": true,
+          "title": "Repairable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "finding_id",
+        "severity",
+        "code",
+        "message"
+      ],
+      "title": "ValidationFinding",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Word-ready normalized L4 JSON document.",
+  "properties": {
+    "schema_version": {
+      "const": "normalized_l4.v1",
+      "default": "normalized_l4.v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "l4_document_id": {
+      "title": "L4 Document Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "generation_plan_id": {
+      "title": "Generation Plan Id",
+      "type": "string"
+    },
+    "source_document_id": {
+      "title": "Source Document Id",
+      "type": "string"
+    },
+    "source_file_name": {
+      "title": "Source File Name",
+      "type": "string"
+    },
+    "document_status": {
+      "$ref": "#/$defs/L4DocumentStatus"
+    },
+    "l4_title": {
+      "title": "L4 Title",
+      "type": "string"
+    },
+    "support_information": {
+      "$ref": "#/$defs/SupportInformation"
+    },
+    "l4_information": {
+      "$ref": "#/$defs/L4InstructionalInformation"
+    },
+    "traceability": {
+      "$ref": "#/$defs/NormalizedL4Traceability"
+    },
+    "quality_validation": {
+      "$ref": "#/$defs/QualityValidation"
+    },
+    "review_flags": {
+      "items": {
+        "$ref": "#/$defs/NormalizedL4ReviewFlag"
+      },
+      "title": "Review Flags",
+      "type": "array"
+    },
+    "metadata": {
+      "$ref": "#/$defs/NormalizedL4Metadata"
+    }
+  },
+  "required": [
+    "l4_document_id",
+    "candidate_id",
+    "generation_plan_id",
+    "source_document_id",
+    "source_file_name",
+    "document_status",
+    "l4_title",
+    "support_information",
+    "l4_information",
+    "traceability",
+    "quality_validation",
+    "metadata"
+  ],
+  "title": "NormalizedL4Document",
+  "type": "object"
+}

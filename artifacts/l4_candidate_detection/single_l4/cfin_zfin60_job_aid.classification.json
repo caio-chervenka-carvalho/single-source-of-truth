@@ -1,0 +1,248 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "implementation_output",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "document_role": {
+    "primary_role": "single_l4",
+    "roles": [
+      "single_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a job aid focused on a single SAP app/report (Business Validation Report ZFIN60) with a clear procedural scope, numbered steps, screenshots, and repeated system references without evidence of multiple distinct procedures."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-numbered-step",
+      "evidence-system-reference"
+    ],
+    "notes": [
+      "The document is a 6-page job aid titled 'CFIN Business Validation Report \u2013 ZFIN60' with 7 numbered steps, 5 screenshots, and 16 system references all related to the same app/report. It includes procedural verbs and instructions for executing the report, with no indication of multiple distinct procedures or broad training content. The presence of a single dominant system and app, repeated procedural steps, and clear procedural focus supports classification as single_l4."
+    ]
+  },
+  "detected_candidates": [
+    {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "candidate_title": "Execute Business Validation Report ZFIN60",
+      "process_name": "Business Validation Report ZFIN60 execution and variance review",
+      "candidate_type": "primary_l4_candidate",
+      "primary_t_code_or_app": {
+        "name": "ZFIN60",
+        "reference_type": "report",
+        "role": "primary",
+        "description": "Business Validation Report used to compare source TCX and CFIN data."
+      },
+      "supporting_t_codes_or_apps": [
+        {
+          "name": "CFIN",
+          "reference_type": "system",
+          "role": "supporting",
+          "description": "Central Finance target system where the report is executed."
+        }
+      ],
+      "business_domain": "Record-to-Report / Finance Reporting",
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "zfin60-purpose",
+          "evidence_type": "text_span",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 61,
+          "line_end": 61,
+          "heading": null,
+          "text_snippet": "Purpose",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "zfin60-app-name",
+          "evidence_type": "bullet_list",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 63,
+          "line_end": 63,
+          "heading": null,
+          "text_snippet": "The purpose of this job aid is to understand how to use the Business Validation Report ZFIN60 app to review and validate data",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "zfin60-execution-steps",
+          "evidence_type": "numbered_step",
+          "page_number": 2,
+          "source_unit_id": "page-2",
+          "line_start": 90,
+          "line_end": 90,
+          "heading": null,
+          "text_snippet": "The following steps guide you to execute the report:",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "zfin60-report-screen",
+          "evidence_type": "image_description",
+          "page_number": 3,
+          "source_unit_id": "page-3",
+          "line_start": 104,
+          "line_end": 104,
+          "heading": null,
+          "text_snippet": "Business Validation Report \u2013 ZFIN60",
+          "image_id": "image_004",
+          "image_placeholder": "{{image_004}}",
+          "image_description": "Business Validation Report \u2013 ZFIN60",
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "zfin60-review-guidance",
+          "evidence_type": "bullet_list",
+          "page_number": 5,
+          "source_unit_id": "page-5",
+          "line_start": 273,
+          "line_end": 273,
+          "heading": null,
+          "text_snippet": "4. Once report is run, review the last two columns for any differences between source system (TCX) and CFIN.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "zfin60-difference-review-table",
+          "evidence_type": "table",
+          "page_number": 6,
+          "source_unit_id": "page-6",
+          "line_start": 374,
+          "line_end": 374,
+          "heading": null,
+          "text_snippet": "Actual_HSL_DIFF  Final difference between source & CIFIN in",
+          "image_id": "image_034",
+          "image_placeholder": "{{image_034}}",
+          "image_description": null,
+          "table_reference": "zfin60-difference-review",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        }
+      ],
+      "evidence_summary": "The source has one ZFIN60 procedure with purpose, conditions, roles, execution steps, screenshots, report-field guidance, and validation review evidence.",
+      "procedural_strength": {
+        "score": 0.92,
+        "label": "high",
+        "rationale": "Strong job-aid evidence."
+      },
+      "confidence": {
+        "score": 0.92,
+        "label": "high",
+        "rationale": "One coherent ZFIN60 candidate."
+      },
+      "should_generate_l4": true,
+      "generation_priority": "high",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 2,
+          "end_page": 6,
+          "included_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "zfin60-purpose",
+          "end_evidence_id": "zfin60-difference-review-table",
+          "rationale": "Pages 2-6 contain the complete ZFIN60 procedure.",
+          "confidence": {
+            "score": 0.9,
+            "label": "high",
+            "rationale": "Pages 2-6 contain the complete ZFIN60 procedure."
+          }
+        }
+      ],
+      "missing_information": [],
+      "review_flags": [],
+      "rejection_reason": null
+    }
+  ],
+  "rejected_candidates": [],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [],
+  "confidence_summary": {
+    "score": 0.92,
+    "label": "high",
+    "rationale": "One strong primary L4 candidate is supported by procedural evidence."
+  },
+  "traceability_summary": {
+    "candidate_count": 1,
+    "generatable_candidate_count": 1,
+    "rejected_candidate_count": 0,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 6,
+    "pages_with_evidence_count": 4,
+    "image_evidence_count": 2,
+    "table_evidence_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Candidate detection output uses traceable source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pdf",
+    "page_count": 6,
+    "processed_text_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\text.txt",
+    "processed_images_dir": "temp\\CFIN ZFIN60 job Aid\\Processed\\images",
+    "source_document_id": "CFIN ZFIN60 job Aid",
+    "source_schema_version": null,
+    "notes": [
+      "Deterministic candidate detection fallback used.",
+      "input_fingerprint=ea30197a9a92a28e61a7bad3155d77ff8db879ad79053c7d2cb51631ae5b5296"
+    ]
+  }
+}

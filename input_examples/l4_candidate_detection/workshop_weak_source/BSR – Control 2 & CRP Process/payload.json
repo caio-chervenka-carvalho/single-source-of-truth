@@ -1,0 +1,154 @@
+{
+  "document_id": "BSR \u2013 Control 2 & CRP Process",
+  "source_file_name": "BSR \u2013 Control 2 & CRP Process.pptx",
+  "source_file_path": "inputs\\testing data\\General ledger transactions general\\BSR \u2013 Control 2 & CRP Process.pptx",
+  "raw_copy_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Raw\\document.pptx",
+  "processed_text_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\text.txt",
+  "processed_images_dir": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\images",
+  "file_type": "pptx",
+  "page_count": 11,
+  "pages": [
+    {
+      "page_number": 1,
+      "text_length": 56,
+      "image_count_detected": 1,
+      "image_count_unique": 1,
+      "block_count": 4
+    },
+    {
+      "page_number": 2,
+      "text_length": 10,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 2
+    },
+    {
+      "page_number": 3,
+      "text_length": 10,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 3
+    },
+    {
+      "page_number": 4,
+      "text_length": 12,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 3
+    },
+    {
+      "page_number": 5,
+      "text_length": 182,
+      "image_count_detected": 1,
+      "image_count_unique": 1,
+      "block_count": 5
+    },
+    {
+      "page_number": 6,
+      "text_length": 866,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 19
+    },
+    {
+      "page_number": 7,
+      "text_length": 128,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 5
+    },
+    {
+      "page_number": 8,
+      "text_length": 27,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 4
+    },
+    {
+      "page_number": 9,
+      "text_length": 349,
+      "image_count_detected": 1,
+      "image_count_unique": 1,
+      "block_count": 10
+    },
+    {
+      "page_number": 10,
+      "text_length": 5,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 2
+    },
+    {
+      "page_number": 11,
+      "text_length": 0,
+      "image_count_detected": 0,
+      "image_count_unique": 0,
+      "block_count": 0
+    }
+  ],
+  "images": [
+    {
+      "image_id": "image_001",
+      "placeholder": "{{image_001}}",
+      "page_number": 1,
+      "bbox": [
+        0,
+        3346450,
+        6535738,
+        4381500
+      ],
+      "saved_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\images\\image_001.png",
+      "sha256": "7c819857c327031f535210d3b486a99df5b77807670a8e996eb2b513233f9d75",
+      "width": 1596,
+      "height": 1109,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_002",
+      "placeholder": "{{image_002}}",
+      "page_number": 5,
+      "bbox": [
+        6234903,
+        2495279,
+        8687136,
+        4262993
+      ],
+      "saved_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\images\\image_002.png",
+      "sha256": "f4e8de36a7fab22441656720c9f66377da8cf4d78a1230b351589129e46bc2a5",
+      "width": 326,
+      "height": 235,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_003",
+      "placeholder": "{{image_003}}",
+      "page_number": 9,
+      "bbox": [
+        6110326,
+        3492763,
+        8096514,
+        4671482
+      ],
+      "saved_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\images\\image_003.png",
+      "sha256": "294b3549175ff2014ceab171c2d52d3739716065031e22af726cf8bb919ba663",
+      "width": 642,
+      "height": 381,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    }
+  ],
+  "summary": {
+    "total_pages": 11,
+    "total_images_detected": 3,
+    "total_images_saved": 3,
+    "total_duplicate_images_removed_from_text": 0,
+    "full_text_length": 1938,
+    "deduplicate_images": true
+  },
+  "document_base_len": 1938
+}

@@ -1,0 +1,1217 @@
+{
+  "schema_version": "primary_support_boundary_detection.v1",
+  "status": "implementation_output",
+  "resolution_status": "requires_review",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a 43-page PowerPoint slide deck with heavy training and workshop indicators, no numbered procedural steps or screenshots, and many conceptual and training signals. It is clearly training material rather than a procedural source. The presence of multiple system references is minimal and not tied to distinct procedures. The document is not image-heavy in a procedural sense but contains many logos and icons supporting training content. Thus, it fits best as training_reference with unknown L4 cardinality."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-system-reference",
+      "evidence-training-indicator"
+    ],
+    "notes": [
+      "The document is a 43-page PowerPoint slide deck titled 'Cascade Training' with many training and workshop indicators, no numbered steps or screenshots, and mostly conceptual and training content. It contains multiple logos and icons but no clear procedural boundaries or detailed step-by-step instructions. System references are minimal and not linked to distinct procedures. The content is focused on training participants, ground rules, and conceptual understanding rather than executable procedures."
+    ]
+  },
+  "upstream_artifacts": {
+    "classification_schema_version": "source_document_role_classification.v1",
+    "candidate_schema_version": "l4_candidate_detection.v1",
+    "diagnostics_module_version": "l4_candidate_detection.v1",
+    "classification_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/source_document_role_classification/training_reference/a100_slide_deck.classification.json",
+    "candidate_artifact_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/l4_candidate_detection/training_reference/a100_slide_deck.candidates.json",
+    "diagnostics_artifact_path": null,
+    "input_fingerprint": "f39b8ff25dea7436210a01f39d2c1ecdb16d5b588389ce3641a205ef5c3bd136"
+  },
+  "candidate_resolutions": [
+    {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "candidate_title": "A100 Account Usage Guidance",
+      "upstream_candidate_type": "reference_candidate",
+      "candidate_status": "requires_review",
+      "should_generate_l4": false,
+      "primary_process": "A100 account usage and profit center guidance",
+      "primary_t_code_or_app": null,
+      "supporting_relationship_ids": [],
+      "final_boundaries": [
+        {
+          "range_id": "a100-account-usage-guidance-reference-support-1",
+          "range_type": "support",
+          "start_page": 15,
+          "end_page": 24,
+          "included_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-15",
+            "page-16",
+            "page-17",
+            "page-18",
+            "page-19",
+            "page-20",
+            "page-21",
+            "page-22",
+            "page-23",
+            "page-24"
+          ],
+          "text_span_ids": [
+            "a100-purpose",
+            "a100-usage-guidance",
+            "a100-cash-accounts"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": [],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "unresolved_pages": [],
+          "start_evidence_id": "a100-purpose",
+          "end_evidence_id": "a100-cash-accounts",
+          "rationale": "Reference/support scope is preserved but not finalized as an L4.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Reference/support scope is preserved but not finalized as an L4."
+          },
+          "review_flags": []
+        }
+      ],
+      "core_pages": [],
+      "support_pages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "shared_pages": [],
+      "excluded_pages": [],
+      "transition_pages": [],
+      "unresolved_pages": [],
+      "evidence_ids": [
+        "a100-purpose",
+        "a100-usage-guidance",
+        "a100-cash-accounts"
+      ],
+      "confidence": {
+        "score": 0.72,
+        "label": "high",
+        "rationale": "Reference scope is identifiable."
+      },
+      "review_flags": [
+        {
+          "code": "mostly_training_material",
+          "severity": "info",
+          "message": "Source is mostly training material.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate lacks approved executable boundary for generation.",
+          "evidence_ids": []
+        }
+      ],
+      "resolution_notes": [
+        "Candidate is preserved as reference/support context and requires review."
+      ]
+    },
+    {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "candidate_title": "A100 Reconciliation Responsibilities",
+      "upstream_candidate_type": "reference_candidate",
+      "candidate_status": "requires_review",
+      "should_generate_l4": false,
+      "primary_process": "A100 profit center review and reconciliation responsibilities",
+      "primary_t_code_or_app": null,
+      "supporting_relationship_ids": [],
+      "final_boundaries": [
+        {
+          "range_id": "a100-reconciliation-responsibilities-reference-support-1",
+          "range_type": "support",
+          "start_page": 9,
+          "end_page": 9,
+          "included_pages": [
+            9
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-9"
+          ],
+          "text_span_ids": [
+            "a100-objectives"
+          ],
+          "image_ids": [
+            "image_012"
+          ],
+          "image_placeholders": [
+            "{{image_012}}"
+          ],
+          "table_ids": [],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [
+            9
+          ],
+          "unresolved_pages": [],
+          "start_evidence_id": "a100-objectives",
+          "end_evidence_id": "a100-objectives",
+          "rationale": "Reference/support scope is preserved but not finalized as an L4.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Reference/support scope is preserved but not finalized as an L4."
+          },
+          "review_flags": []
+        },
+        {
+          "range_id": "a100-reconciliation-responsibilities-reference-support-2",
+          "range_type": "support",
+          "start_page": 34,
+          "end_page": 36,
+          "included_pages": [
+            34,
+            35,
+            36
+          ],
+          "excluded_pages": [],
+          "source_unit_ids": [
+            "page-34",
+            "page-35",
+            "page-36"
+          ],
+          "text_span_ids": [
+            "a100-reconciliation",
+            "a100-action-points"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": [],
+          "transition_pages": [],
+          "shared_pages": [],
+          "overlap_pages": [],
+          "support_only_pages": [
+            34,
+            35,
+            36
+          ],
+          "unresolved_pages": [],
+          "start_evidence_id": "a100-reconciliation",
+          "end_evidence_id": "a100-action-points",
+          "rationale": "Reference/support scope is preserved but not finalized as an L4.",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Reference/support scope is preserved but not finalized as an L4."
+          },
+          "review_flags": []
+        }
+      ],
+      "core_pages": [],
+      "support_pages": [
+        9,
+        34,
+        35,
+        36
+      ],
+      "shared_pages": [],
+      "excluded_pages": [],
+      "transition_pages": [],
+      "unresolved_pages": [],
+      "evidence_ids": [
+        "a100-objectives",
+        "a100-reconciliation",
+        "a100-action-points"
+      ],
+      "confidence": {
+        "score": 0.72,
+        "label": "high",
+        "rationale": "Reference scope is identifiable."
+      },
+      "review_flags": [
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Executable steps are missing.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Candidate lacks approved executable boundary for generation.",
+          "evidence_ids": []
+        }
+      ],
+      "resolution_notes": [
+        "Candidate is preserved as reference/support context and requires review."
+      ]
+    }
+  ],
+  "process_relationships": [],
+  "page_assignments": [
+    {
+      "page_number": 1,
+      "source_unit_id": "page-1",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 2,
+      "source_unit_id": "page-2",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 3,
+      "source_unit_id": "page-3",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 4,
+      "source_unit_id": "page-4",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_001",
+        "image_002",
+        "image_003",
+        "image_004",
+        "image_005"
+      ],
+      "image_placeholders": [
+        "{{image_001}}",
+        "{{image_002}}",
+        "{{image_003}}",
+        "{{image_004}}",
+        "{{image_005}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 5,
+      "source_unit_id": "page-5",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_006"
+      ],
+      "image_placeholders": [
+        "{{image_006}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 6,
+      "source_unit_id": "page-6",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_007",
+        "image_008",
+        "image_009",
+        "image_010"
+      ],
+      "image_placeholders": [
+        "{{image_007}}",
+        "{{image_008}}",
+        "{{image_009}}",
+        "{{image_010}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 7,
+      "source_unit_id": "page-7",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 8,
+      "source_unit_id": "page-8",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_011"
+      ],
+      "image_placeholders": [
+        "{{image_011}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 9,
+      "source_unit_id": "page-9",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-reconciliation-responsibilities-reference"
+      ],
+      "evidence_ids": [
+        "a100-objectives"
+      ],
+      "image_ids": [
+        "image_012"
+      ],
+      "image_placeholders": [
+        "{{image_012}}"
+      ],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 10,
+      "source_unit_id": "page-10",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_013"
+      ],
+      "image_placeholders": [
+        "{{image_013}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 11,
+      "source_unit_id": "page-11",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_014"
+      ],
+      "image_placeholders": [
+        "{{image_014}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 12,
+      "source_unit_id": "page-12",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_015"
+      ],
+      "image_placeholders": [
+        "{{image_015}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 13,
+      "source_unit_id": "page-13",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 14,
+      "source_unit_id": "page-14",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 15,
+      "source_unit_id": "page-15",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [
+        "a100-purpose"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 16,
+      "source_unit_id": "page-16",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 17,
+      "source_unit_id": "page-17",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 18,
+      "source_unit_id": "page-18",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [
+        "a100-usage-guidance"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 19,
+      "source_unit_id": "page-19",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 20,
+      "source_unit_id": "page-20",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 21,
+      "source_unit_id": "page-21",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 22,
+      "source_unit_id": "page-22",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 23,
+      "source_unit_id": "page-23",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 24,
+      "source_unit_id": "page-24",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-account-usage-guidance-reference"
+      ],
+      "evidence_ids": [
+        "a100-cash-accounts"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 25,
+      "source_unit_id": "page-25",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 26,
+      "source_unit_id": "page-26",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 27,
+      "source_unit_id": "page-27",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_019"
+      ],
+      "image_placeholders": [
+        "{{image_019}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 28,
+      "source_unit_id": "page-28",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_020"
+      ],
+      "image_placeholders": [
+        "{{image_020}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 29,
+      "source_unit_id": "page-29",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_021"
+      ],
+      "image_placeholders": [
+        "{{image_021}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 30,
+      "source_unit_id": "page-30",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_022"
+      ],
+      "image_placeholders": [
+        "{{image_022}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 31,
+      "source_unit_id": "page-31",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_023"
+      ],
+      "image_placeholders": [
+        "{{image_023}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 32,
+      "source_unit_id": "page-32",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 33,
+      "source_unit_id": "page-33",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 34,
+      "source_unit_id": "page-34",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-reconciliation-responsibilities-reference"
+      ],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 35,
+      "source_unit_id": "page-35",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-reconciliation-responsibilities-reference"
+      ],
+      "evidence_ids": [
+        "a100-reconciliation"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 36,
+      "source_unit_id": "page-36",
+      "ownership_type": "candidate_support",
+      "candidate_ids": [
+        "a100-reconciliation-responsibilities-reference"
+      ],
+      "evidence_ids": [
+        "a100-action-points"
+      ],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "Page contains support or reference context for a non-generatable scope.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Page contains support or reference context for a non-generatable scope."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 37,
+      "source_unit_id": "page-37",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 38,
+      "source_unit_id": "page-38",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 39,
+      "source_unit_id": "page-39",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_028"
+      ],
+      "image_placeholders": [
+        "{{image_028}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 40,
+      "source_unit_id": "page-40",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [
+        "image_029"
+      ],
+      "image_placeholders": [
+        "{{image_029}}"
+      ],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 41,
+      "source_unit_id": "page-41",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 42,
+      "source_unit_id": "page-42",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    },
+    {
+      "page_number": 43,
+      "source_unit_id": "page-43",
+      "ownership_type": "noise",
+      "candidate_ids": [],
+      "evidence_ids": [],
+      "image_ids": [],
+      "image_placeholders": [],
+      "table_ids": [],
+      "rationale": "No accepted candidate boundary claims this page.",
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "No accepted candidate boundary claims this page."
+      },
+      "review_flags": []
+    }
+  ],
+  "unassigned_pages": [],
+  "global_review_flags": [
+    {
+      "code": "mostly_training_material",
+      "severity": "info",
+      "message": "Source is training material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Executable steps are missing.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.58,
+    "label": "medium",
+    "rationale": "Result remains review-required."
+  },
+  "traceability_summary": {
+    "candidate_resolution_count": 2,
+    "confirmed_candidate_count": 0,
+    "review_required_candidate_count": 2,
+    "rejected_candidate_count": 0,
+    "relationship_count": 0,
+    "page_assignment_count": 43,
+    "unassigned_page_count": 0,
+    "pages_with_candidate_ownership_count": 14,
+    "overlap_page_count": 0,
+    "transition_page_count": 0,
+    "image_reference_count": 22,
+    "table_reference_count": 0,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Every source page is assigned or explicitly unassigned."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp\\A100 slide deck\\Processed\\text.txt",
+    "processed_images_dir": "temp\\A100 slide deck\\Processed\\images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "used_ai": false,
+    "fallback_used": true,
+    "ai_model_name": null,
+    "retry_count": 0,
+    "notes": [
+      "Deterministic primary/support boundary reconciliation used.",
+      "input_fingerprint=542c3c92e41ea37ee8852039871c3e6651f0dadab2a68b094947ec3428174635"
+    ]
+  },
+  "diagnostics": {
+    "ai_attempted": false,
+    "validation_error_count": 1,
+    "repair_attempt_count": 0,
+    "fallback_reason": "AI boundary resolver unavailable.",
+    "analyzed_page_count": 43,
+    "input_validation_notes": [],
+    "reconciliation_notes": [
+      "Reference or weak candidates remain review-required."
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "schema_version": "source_document_role_classification.v1",
+  "status": "implementation_output",
+  "document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_role": {
+    "primary_role": "multi_l4",
+    "roles": [
+      "multi_l4"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document contains multiple distinct procedural scopes related to clearing in ECC and S4 SAP systems, with numerous system references (F-03, F.13, FAGLL03, FB02), repeated procedure headings, high procedural verb density, and many screenshots illustrating different steps and reports. This strongly indicates multiple procedural job aids rather than a single procedure."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-system-reference",
+      "evidence-training-indicator"
+    ],
+    "notes": [
+      "The document is a 25-page job aid for clearing in ECC and S4 SAP systems, covering multiple procedures such as automatic clearing (F.13), manual clearing (F-03), and related reports (FAGLL03, FB02). It includes 29 repeated procedure headings, 14 system references to distinct t-codes, 224 procedural verbs, and 34 screenshots illustrating different steps and outputs. The presence of multiple distinct clearing methods and system transactions with detailed procedural content supports classification as multi_l4."
+    ]
+  },
+  "confidence": {
+    "score": 0.95,
+    "label": "very_high",
+    "rationale": "The document contains multiple distinct procedural scopes related to clearing in ECC and S4 SAP systems, with numerous system references (F-03, F.13, FAGLL03, FB02), repeated procedure headings, high procedural verb density, and many screenshots illustrating different steps and reports. This strongly indicates multiple procedural job aids rather than a single procedure."
+  },
+  "classification_evidence": [
+    {
+      "evidence_id": "evidence-document-start",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "Job Aid for clearing in ECC and S4 SAP systems.",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "First non-empty source text."
+      }
+    },
+    {
+      "evidence_id": "evidence-job-aid-indicator",
+      "evidence_type": "heading",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "Job Aid for clearing in ECC and S4 SAP systems.",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Job aid or procedural-document indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-procedural-action",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-13",
+      "line_start": 13,
+      "line_end": 13,
+      "heading": null,
+      "text_snippet": "In order to run automatic clearing outside of the batch jobs",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Executable action or procedural instruction."
+      }
+    },
+    {
+      "evidence_id": "evidence-system-reference",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-9",
+      "line_start": 9,
+      "line_end": 9,
+      "heading": null,
+      "text_snippet": "Automatic clearing \ufffd manually triggered by the user \ufffd F.13 t-code",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "System, app, report, or transaction reference."
+      }
+    },
+    {
+      "evidence_id": "evidence-training-indicator",
+      "evidence_type": "text_span",
+      "page_number": 15,
+      "source_unit_id": "line-285",
+      "line_start": 285,
+      "line_end": 285,
+      "heading": null,
+      "text_snippet": "Image description: The image shows a small user interface tab or button labeled \"Items,\" likely from a business application or ERP-style system where users navigate to an item master, product list, line items, or inventory-related section. The icon next to the label suggests a fu",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Training or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-conceptual-indicator",
+      "evidence_type": "text_span",
+      "page_number": 2,
+      "source_unit_id": "line-29",
+      "line_start": 29,
+      "line_end": 29,
+      "heading": null,
+      "text_snippet": "Image description: This appears to be an SAP ERP financial accounting screen for the Automatic Clearing process, likely used by an accounting or shared services team to automatically match and clear open items in the general ledger, customer, or vendor accounts. The screen shows ",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Conceptual or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-screenshot-indicator",
+      "evidence_type": "image_description",
+      "page_number": 2,
+      "source_unit_id": "line-28",
+      "line_start": 28,
+      "line_end": 28,
+      "heading": null,
+      "text_snippet": "Image type: screenshot",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Screenshot indicator from extracted image metadata."
+      }
+    }
+  ],
+  "role_signals": [
+    {
+      "category": "procedural_density",
+      "name": "procedural_verb_density",
+      "present": true,
+      "count": 224,
+      "score": 1.0,
+      "rationale": "Counts executable verbs such as enter, select, run, execute, and save.",
+      "evidence_ids": [
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "category": "operational_actions",
+      "name": "distinct_operational_action_indicators",
+      "present": true,
+      "count": 61,
+      "score": 1.0,
+      "rationale": "Looks for repeated action phrases and procedure headings.",
+      "evidence_ids": [
+        "evidence-procedural-action",
+        "evidence-job-aid-indicator"
+      ]
+    },
+    {
+      "category": "system_references",
+      "name": "system_reference_mentions",
+      "present": true,
+      "count": 14,
+      "score": 0.8333333333333334,
+      "rationale": "Counts unique systems, reports, and transaction-like references.",
+      "evidence_ids": [
+        "evidence-system-reference"
+      ]
+    },
+    {
+      "category": "numbered_instructions",
+      "name": "numbered_steps",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts explicit numbered procedural steps.",
+      "evidence_ids": []
+    },
+    {
+      "category": "screenshots",
+      "name": "instructional_screenshots",
+      "present": true,
+      "count": 34,
+      "score": 1.0,
+      "rationale": "Counts screenshots connected to extracted source content.",
+      "evidence_ids": [
+        "evidence-screenshot-indicator"
+      ]
+    },
+    {
+      "category": "training_indicators",
+      "name": "training_language",
+      "present": true,
+      "count": 2,
+      "score": 0.16666666666666666,
+      "rationale": "Counts training, participant, agenda, course, and practice language.",
+      "evidence_ids": [
+        "evidence-training-indicator"
+      ]
+    },
+    {
+      "category": "workshop_indicators",
+      "name": "workshop_language",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts workshop, Q&A, discussion, and contribution-point language.",
+      "evidence_ids": []
+    },
+    {
+      "category": "conceptual_density",
+      "name": "conceptual_language",
+      "present": true,
+      "count": 18,
+      "score": 1.0,
+      "rationale": "Counts policy, control, overview, responsibility, and conceptual terms.",
+      "evidence_ids": [
+        "evidence-conceptual-indicator"
+      ]
+    },
+    {
+      "category": "source_quality",
+      "name": "source_quality_issues",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Tracks missing payload, missing page markers, or unknown file type.",
+      "evidence_ids": []
+    }
+  ],
+  "estimated_l4_cardinality": "multiple",
+  "review_flags": [
+    {
+      "code": "multiple_processes_in_candidate",
+      "severity": "info",
+      "message": "Document appears to contain multiple procedural scopes.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    }
+  ],
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp\\Clearing job aids\\Processed\\text.txt",
+    "processed_images_dir": "temp\\Clearing job aids\\Processed\\images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "used_ai": true,
+    "fallback_used": false,
+    "ai_model_name": "gpt-4.1-mini",
+    "retry_count": 1,
+    "notes": []
+  }
+}

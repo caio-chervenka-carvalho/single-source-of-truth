@@ -1,0 +1,129 @@
+{
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "generation_status": "completed",
+  "generated_l4_count": 2,
+  "generated_l4_documents": [
+    {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "l4_document_id": "l4-a100-account-usage-guidance-reference",
+      "output_path": "artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_account_usage_guidance.normalized_l4.json",
+      "document_status": "ready_with_warnings"
+    },
+    {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "l4_document_id": "l4-a100-reconciliation-responsibilities-reference",
+      "output_path": "artifacts/normalized_l4_generation/training_reference/a100_slide_deck/a100_reconciliation_responsibilities.normalized_l4.json",
+      "document_status": "ready_with_warnings"
+    }
+  ],
+  "blocked_candidates": [],
+  "skipped_candidates": [],
+  "review_flags": [
+    {
+      "code": "human_review_required",
+      "severity": "warning",
+      "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "affected_section": "l4_information.normalized_text",
+      "source_evidence": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-18",
+          "page-19",
+          "page-20",
+          "page-21",
+          "page-22",
+          "page-23",
+          "page-24"
+        ],
+        "text_span_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "evidence_ids": [
+          "a100-cash-accounts",
+          "a100-purpose",
+          "a100-usage-guidance"
+        ],
+        "boundary_range_ids": [
+          "a100-account-usage-guidance-reference-support-1"
+        ],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "generated_content_reference": "l4_information.normalized_text",
+      "recommended_action": "Repair the generated L4 content using only the referenced source evidence."
+    },
+    {
+      "code": "human_review_required",
+      "severity": "warning",
+      "message": "Training-reference guide was generated from review-required source context. Review before DOCX publication.",
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "affected_section": "l4_information.normalized_text",
+      "source_evidence": {
+        "source_pages": [
+          9,
+          34,
+          35,
+          36
+        ],
+        "source_unit_ids": [
+          "page-9",
+          "page-34",
+          "page-35",
+          "page-36"
+        ],
+        "text_span_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "evidence_ids": [
+          "a100-objectives",
+          "a100-action-points",
+          "a100-reconciliation"
+        ],
+        "boundary_range_ids": [
+          "a100-reconciliation-responsibilities-reference-support-1",
+          "a100-reconciliation-responsibilities-reference-support-2"
+        ],
+        "image_ids": [
+          "image_012"
+        ],
+        "image_placeholders": [
+          "{{image_012}}"
+        ],
+        "table_ids": []
+      },
+      "generated_content_reference": "l4_information.normalized_text",
+      "recommended_action": "Repair the generated L4 content using only the referenced source evidence."
+    }
+  ],
+  "diagnostics_path": "artifacts/normalized_l4_generation/training_reference/a100_slide_deck/diagnostics.json",
+  "manifest_path": "artifacts/normalized_l4_generation/training_reference/a100_slide_deck/manifest.json",
+  "metadata": {
+    "planning_status": "requires_review",
+    "document_role": "training_reference",
+    "input_fingerprint": "b4877d1330a0786587ba05773401570a3f731bea5c3a1d17a47ad4b8e5968bee",
+    "ai_attempted": true,
+    "ai_model_name": "gpt-5.5"
+  }
+}

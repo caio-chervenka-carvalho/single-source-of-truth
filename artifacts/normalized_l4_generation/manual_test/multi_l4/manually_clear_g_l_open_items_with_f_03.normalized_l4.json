@@ -1,0 +1,2223 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-clearing-manual-gl-f03",
+  "candidate_id": "clearing-manual-gl-f03",
+  "generation_plan_id": "plan-clearing-manual-gl-f03",
+  "source_document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_status": "ready_for_docx",
+  "l4_title": "Manually Clear G/L Open Items with F-03",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "Use this guide to manually clear G/L open items in SAP transaction F-03. F-03 is for Open Item Managed G/L accounts and is not used for GRIR, AR, or AP accounts.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-7",
+          "ctx-clearing-manual-gl-f03-page-13-block-5"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "F-03 supports manual G/L clearing for Open Item Managed G/L accounts. If you do not want to change assignments and the assignment is the only difference, F-03 can be used for clearing. Additional selections can help limit the data pulled into the clearing screen, especially when profit-centre restrictions matter. During clearing, you may build a larger clearing document by adding matching items, or clear individual items. When you know an offset should exist, highlight one or more transactions that should offset.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-4",
+          "ctx-clearing-manual-gl-f03-page-13-block-5",
+          "ctx-clearing-manual-gl-f03-page-22-block-3",
+          "ctx-clearing-manual-gl-f03-page-22-block-5",
+          "ctx-clearing-manual-gl-f03-page-24-block-5",
+          "ctx-clearing-manual-gl-f03-page-25-block-1"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "Validate that the transaction is showing the expected Clear G/L Account process-open-items or header-data screen before continuing. If the selected-item balance is below tolerance, save the clearing; a clearing document will generate. For further assistance, reach out to the PDS RTR team member for support.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-15-block-1",
+          "ctx-clearing-manual-gl-f03-page-17-block-1",
+          "ctx-clearing-manual-gl-f03-page-16-block-2",
+          "ctx-clearing-manual-gl-f03-page-25-block-4"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Example use case: highlight the documents that should clear against each other. Examples may come from another account when demonstrating the same clearing behavior.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-15-block-7",
+          "ctx-clearing-manual-gl-f03-page-25-block-2"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "Manual G/L account clearing",
+    "primary_t_code_or_app": {
+      "name": "F-03",
+      "reference_type": "t_code",
+      "role": "primary",
+      "description": "SAP manual G/L clearing transaction."
+    },
+    "normalized_text": "# Manually Clear G/L Open Items with F-03\n\n## Procedure\n\n1. Start transaction **F-03 – Clear G/L account**.\n   - For accounts with a small number of transactions, enter the account on the front screen.\n   - Enter the **Clearing date**. Use the date you want the clearing to occur; this can be the current date or a date during the relevant period.\n   - If **Currency** is left blank, the system assumes the local currency and auto-populates it.\n\n   {{image_017}}\n\n2. On **Clear G/L Account: Header Data**, enter the required header details for the G/L clearing.\n   - After you enter the details, the relevant documents display.\n   - The displayed documents are highlighted in blue automatically.\n\n   {{image_018}}\n\n3. In the item list, use **Select All** when you need to manage the displayed items together.\n   - If the account has many items, use the deactivate/unselect action to unselect everything, then select only the items needed for the clearing.\n\n   {{image_021}}\n\n4. On **Clear G/L Account Process open items**, highlight the documents that should clear against each other.\n   - If the resulting balance is below tolerance, save the clearing. A clearing document will generate.\n\n   {{image_022}}\n\n5. If the G/L account pulls too much data, use **Additional Selections** to restrict the data pulled into F-03.\n   - This is particularly useful when working with profit centres, because two different profit centres cannot be cleared against each other.\n\n   {{image_031}}\n\n6. On **Clear G/L Account Enter selection criteria**, enter the selection values.\n   - Either enter values in **From** and **To**, or enter individual values in **From** and press **Enter**.\n\n   {{image_032}}\n\n7. After you enter the selection criteria, the screen details may disappear, but the selection is saved.\n   - You can then apply a further restriction or continue the clearing activity.\n   - Once you are in the process screen, you can also select and sort within that screen by using select/search criteria.\n\n   {{image_033}}\n\n   {{image_034}}\n\n8. Identify the items to clear.\n   - If you know there should be an offset, highlight the transaction or several transactions that should offset.\n   - Continue adding items that match off if you want to create a larger clearing document, or clear individual items where appropriate.\n\n   {{image_035}}",
+    "images": {
+      "image_017": {
+        "image_id": "image_017",
+        "placeholder": "{{image_017}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_017.png",
+        "source_page": 13,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-1",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 003.\" The screen references G/L accoun...",
+        "visual_description": "This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 003.\" The screen references G/L account 22997010 labeled \"ACCRUED EXPENSE-OTHER-OS-OIM\" for company code 1036, SUN VALLEY FOODS LTD, and document number 1200530559. It shows a credit line item amount of 871,633.15 GBP with additional account assignment fields such as profit center A251, value date 01.08.2022, and descriptive assignment/text entries of \"Duty accrual P02.\" The layout and fields suggest this is part of an accounts/finance process for posting or adjusting accruals, likely within general ledger, month-end close, expense accrual management, or duty-related accounting entries handled by a finance or shared services team.",
+        "metadata": {
+          "sha256": "f1c0665807ee22d728011f41b0c872a5b5582a4cabe028803109ac42691d80b3",
+          "width": 624,
+          "height": 368,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-13-block-1",
+            "ctx-clearing-manual-gl-f03-page-13-block-11",
+            "ctx-clearing-manual-gl-f03-page-13-block-12",
+            "ctx-clearing-manual-gl-f03-page-13-block-13",
+            "ctx-clearing-manual-gl-f03-page-13-block-7",
+            "ctx-clearing-manual-gl-f03-page-13-block-8",
+            "ctx-clearing-manual-gl-f03-page-13-block-9"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_018": {
+        "image_id": "image_018",
+        "placeholder": "{{image_018}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_018.png",
+        "source_page": 14,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-2",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general ledger account. The page shows fields for account number, company code, cle...",
+        "visual_description": "This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general ledger account. The page shows fields for account number, company code, clearing date, period, and currency, along with open item selection and additional selection criteria such as profit center, reference, assignment, posting key, amount, document number, posting date, currency, contract number, and sales document. The screen suggests an accounting or shared services process for clearing outstanding G/L items during period-end or routine financial reconciliation, likely used by finance operations, general accounting, or record-to-report teams.",
+        "metadata": {
+          "sha256": "2ae8d9d225435f95d754afff36ac3cb13e18e03a8e15054eb5143c1df70a52ad",
+          "width": 624,
+          "height": 405,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [
+            "page-14"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-14-block-1",
+            "ctx-clearing-manual-gl-f03-page-14-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_021": {
+        "image_id": "image_021",
+        "placeholder": "{{image_021}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_021.png",
+        "source_page": 15,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-3",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a small user interface tab or button labeled \"Items,\" likely from a business application or ERP-style system where users navigate to an item master, product list, line items, or invento...",
+        "visual_description": "The image shows a small user interface tab or button labeled \"Items,\" likely from a business application or ERP-style system where users navigate to an item master, product list, line items, or inventory-related section. The icon next to the label suggests a functional menu or module entry, indicating the surrounding document may relate to system navigation, transaction processing, procurement, inventory management, sales order entry, or application training material that references how to access item-level records within an operational system.",
+        "metadata": {
+          "sha256": "da8b2af1b45052cea1f4118215d1a57be9be755ec6ab649229cf27b7a868ac22",
+          "width": 41,
+          "height": 24,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-15-block-2",
+            "ctx-clearing-manual-gl-f03-page-15-block-4",
+            "ctx-clearing-manual-gl-f03-page-15-block-5",
+            "ctx-clearing-manual-gl-f03-page-15-block-6"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_021"
+          ],
+          "image_placeholders": [
+            "{{image_021}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_022": {
+        "image_id": "image_022",
+        "placeholder": "{{image_022}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_022.png",
+        "source_page": 16,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction titled \"Clear G/L Account Process open items,\" displaying open-item clearing activity for a general ledger account related to accrued exp...",
+        "visual_description": "This screenshot shows an SAP ERP finance/accounting transaction titled \"Clear G/L Account Process open items,\" displaying open-item clearing activity for a general ledger account related to accrued expenses. The screen lists accounting line items with fields such as assignment, document number, posting date, document date, reference, text description, profit center, and GBP gross amount, with entries referencing admin recharge, services, export transactions, and RSU actuals/reversals. Tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, along with actions like Distribute Difference and Charge Off Difference, suggest this is part of a month-end or reconciliation process performed by finance or shared services teams to clear unmatched balances, allocate differences, and reconcile intercompany or expense accrual postings within SAP Financial Accounting.",
+        "metadata": {
+          "sha256": "b06e555cf8c3de13265fe5411981a7197056b20a9401afc23200cf2df531e6ce",
+          "width": 624,
+          "height": 506,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-16-block-1",
+            "ctx-clearing-manual-gl-f03-page-16-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_031": {
+        "image_id": "image_031",
+        "placeholder": "{{image_031}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_031.png",
+        "source_page": 22,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-5",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial system configuration screen titled \"Additional Selections,\" showing radio-button options such as Profit Center, Reference, Assignment, Postin...",
+        "visual_description": "The image appears to be a screenshot of an ERP or financial system configuration screen titled \"Additional Selections,\" showing radio-button options such as Profit Center, Reference, Assignment, Posting Key, Amount, Document Number, Posting Date, Currency, Contract Number, and Sales Document, with \"None\" currently selected. This suggests a parameter or filtering setup used in finance or accounting processes to control how accounting documents, postings, or reports are selected, sorted, or matched. The fields shown are typical of SAP-style financial transaction processing and indicate likely use by accounting, controlling, or shared services teams working with general ledger entries, document lookup, reconciliation, or posting-related reporting.",
+        "metadata": {
+          "sha256": "21bec7812c833058c35806e699c9bc2eb5aa30e6658ca4cc2a02e4801d27afd0",
+          "width": 624,
+          "height": 295,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [
+            "page-22"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-22-block-2",
+            "ctx-clearing-manual-gl-f03-page-22-block-3",
+            "ctx-clearing-manual-gl-f03-page-22-block-4",
+            "ctx-clearing-manual-gl-f03-page-22-block-5"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_031"
+          ],
+          "image_placeholders": [
+            "{{image_031}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_032": {
+        "image_id": "image_032",
+        "placeholder": "{{image_032}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_032.png",
+        "source_page": 23,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-6",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a �Clear G/L Account Enter selection criteria� page used in financial accounting operations. The scre...",
+        "visual_description": "This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a �Clear G/L Account Enter selection criteria� page used in financial accounting operations. The screen shows parameters such as Company Code 1036, Account 22920015, Account Type S, and a checkbox for Standard OIs, along with a large selection area for Profit Center ranges using From/To fields and related string or initial value options. The layout suggests a finance or accounting process guide or system screenshot related to open item clearing, account reconciliation, and profit center-based filtering within SAP Financial Accounting, likely used by shared services, controllership, or accounting teams.",
+        "metadata": {
+          "sha256": "5c91b40cd0bc9882b32b82cd4b4681d4af3b07aa2ba2a6618aa405cacaf76577",
+          "width": 624,
+          "height": 588,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-23-block-1",
+            "ctx-clearing-manual-gl-f03-page-23-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_032"
+          ],
+          "image_placeholders": [
+            "{{image_032}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_033": {
+        "image_id": "image_033",
+        "placeholder": "{{image_033}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_033.png",
+        "source_page": 24,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-7",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP-style transaction screen titled \"Clear G/L Account Enter selection criteria,\" which appears to be part of a finance or accounting process for clearing general ledger accounts...",
+        "visual_description": "The image shows an SAP ERP-style transaction screen titled \"Clear G/L Account Enter selection criteria,\" which appears to be part of a finance or accounting process for clearing general ledger accounts and processing open items. The screen includes fields for Company Code, Account, Account Type, Special G/L indicator, and a Profit Center range, suggesting configuration or data entry used by accounting operations, shared services, or controllership teams to filter and reconcile ledger postings. The presence of tabs such as \"Other selection,\" \"Other account,\" and \"Process Open Items\" indicates a workflow for selecting and clearing financial transactions, likely within SAP Financial Accounting (FI) for account reconciliation, open-item management, or period-end processing.",
+        "metadata": {
+          "sha256": "1bf9af1f59f694dabd0edd5a60c06dea76b04acdd70ce6ce0b5a23f7e3384313",
+          "width": 624,
+          "height": 263,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-24-block-1",
+            "ctx-clearing-manual-gl-f03-page-24-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_033"
+          ],
+          "image_placeholders": [
+            "{{image_033}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_034": {
+        "image_id": "image_034",
+        "placeholder": "{{image_034}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_034.png",
+        "source_page": 24,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-7",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot appears to show an SAP ERP finance/accounting transaction screen for clearing G/L account open items, specifically for a VAT payable account labeled \"TAXES PAY-FINAL VAT PAYABLE-OIM.\" T...",
+        "visual_description": "This screenshot appears to show an SAP ERP finance/accounting transaction screen for clearing G/L account open items, specifically for a VAT payable account labeled \"TAXES PAY-FINAL VAT PAYABLE-OIM.\" The interface includes tabs such as Standard, Partial Pmt, Res.Items, and WH Tax, along with actions like Distribute Difference and Charge Off Difference, which suggests an accounts reconciliation or period-end clearing process handled by the finance or tax team. A pop-up search criteria window lists selectable fields such as Profit Center, Document Date, Amount, Document Number, Sales Document, Posting Date, and Account Type, indicating the user is filtering accounting line items to match and clear postings. The visible columns and values, including assignment numbers, document numbers, profit center, and GBP gross amounts, suggest this is part of SAP open-item management, likely related...",
+        "metadata": {
+          "sha256": "4aacbe7642ff2b0de74a1eff2e3fe073a3974d8aad45ff172be441d218417e6b",
+          "width": 624,
+          "height": 360,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-24-block-3",
+            "ctx-clearing-manual-gl-f03-page-24-block-4"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        }
+      },
+      "image_035": {
+        "image_id": "image_035",
+        "placeholder": "{{image_035}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_035.png",
+        "source_page": 25,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-manual-gl-f03-8",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot for the �Clear G/L Account Process open items� transaction, showing open-item clearing activity for a general ledger account labeled �TAXES...",
+        "visual_description": "This appears to be an SAP ERP financial accounting screenshot for the �Clear G/L Account Process open items� transaction, showing open-item clearing activity for a general ledger account labeled �TAXES PAY-FINAL VAT PAYABLE-OIM.� The screen lists accounting documents with posting dates, references, profit center, and GBP gross amounts, and includes controls for distributing differences, charging off differences, and editing clearing options. A pop-up titled �Proposal for clearing� indicates that the amount searched for was not found exactly, showing a small variance between the searched amount and the found amount, which suggests a reconciliation or manual clearing process for tax-related payable balances. Overall, the screen is likely related to accounts payable, VAT liability reconciliation, and month-end or transaction-level finance operations performed by accounting or shared serv...",
+        "metadata": {
+          "sha256": "5531426be92b2c9322822199335f0aa4079079ea983a22484b8924ef58ddb287",
+          "width": 624,
+          "height": 371,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            25
+          ],
+          "source_unit_ids": [
+            "page-25"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-25-block-1",
+            "ctx-clearing-manual-gl-f03-page-25-block-3"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_035"
+          ],
+          "image_placeholders": [
+            "{{image_035}}"
+          ],
+          "table_ids": []
+        }
+      }
+    },
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [
+        "step-clearing-manual-gl-f03-1",
+        "step-clearing-manual-gl-f03-2",
+        "step-clearing-manual-gl-f03-3",
+        "step-clearing-manual-gl-f03-4",
+        "step-clearing-manual-gl-f03-5",
+        "step-clearing-manual-gl-f03-6",
+        "step-clearing-manual-gl-f03-7",
+        "step-clearing-manual-gl-f03-8"
+      ],
+      "covered_context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-14-block-1",
+        "ctx-clearing-manual-gl-f03-page-14-block-2",
+        "ctx-clearing-manual-gl-f03-page-15-block-1",
+        "ctx-clearing-manual-gl-f03-page-15-block-2",
+        "ctx-clearing-manual-gl-f03-page-15-block-5",
+        "ctx-clearing-manual-gl-f03-page-15-block-6",
+        "ctx-clearing-manual-gl-f03-page-16-block-1",
+        "ctx-clearing-manual-gl-f03-page-17-block-1",
+        "ctx-clearing-manual-gl-f03-page-23-block-1",
+        "ctx-clearing-manual-gl-f03-page-23-block-2",
+        "ctx-clearing-manual-gl-f03-page-24-block-1",
+        "ctx-clearing-manual-gl-f03-page-24-block-2",
+        "ctx-clearing-manual-gl-f03-page-24-block-3",
+        "ctx-clearing-manual-gl-f03-page-24-block-4",
+        "ctx-clearing-manual-gl-f03-page-25-block-3",
+        "ctx-clearing-manual-gl-f03-page-13-block-1",
+        "ctx-clearing-manual-gl-f03-page-13-block-7",
+        "ctx-clearing-manual-gl-f03-page-13-block-9",
+        "ctx-clearing-manual-gl-f03-page-13-block-11",
+        "ctx-clearing-manual-gl-f03-page-13-block-12",
+        "ctx-clearing-manual-gl-f03-page-13-block-13",
+        "ctx-clearing-manual-gl-f03-page-22-block-4",
+        "ctx-clearing-manual-gl-f03-page-13-block-5",
+        "ctx-clearing-manual-gl-f03-page-15-block-7",
+        "ctx-clearing-manual-gl-f03-page-25-block-2",
+        "ctx-clearing-manual-gl-f03-page-13-block-4",
+        "ctx-clearing-manual-gl-f03-page-16-block-2",
+        "ctx-clearing-manual-gl-f03-page-24-block-5",
+        "ctx-clearing-manual-gl-f03-page-25-block-1",
+        "ctx-clearing-manual-gl-f03-page-13-block-8",
+        "ctx-clearing-manual-gl-f03-page-22-block-2",
+        "ctx-clearing-manual-gl-f03-page-22-block-3",
+        "ctx-clearing-manual-gl-f03-page-22-block-5",
+        "ctx-clearing-manual-gl-f03-page-15-block-4",
+        "ctx-clearing-manual-gl-f03-page-25-block-4"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "clearing-manual-gl-f03",
+      "generation_plan_id": "plan-clearing-manual-gl-f03",
+      "context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-13-block-7",
+        "ctx-clearing-manual-gl-f03-page-13-block-5"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          13
+        ],
+        "source_unit_ids": [
+          "page-13"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-7",
+          "ctx-clearing-manual-gl-f03-page-13-block-5"
+        ],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "clearing-manual-gl-f03",
+      "generation_plan_id": "plan-clearing-manual-gl-f03",
+      "context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-13-block-4",
+        "ctx-clearing-manual-gl-f03-page-13-block-5",
+        "ctx-clearing-manual-gl-f03-page-22-block-3",
+        "ctx-clearing-manual-gl-f03-page-22-block-5",
+        "ctx-clearing-manual-gl-f03-page-24-block-5",
+        "ctx-clearing-manual-gl-f03-page-25-block-1"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          13,
+          22,
+          24,
+          25
+        ],
+        "source_unit_ids": [
+          "page-13",
+          "page-22",
+          "page-24",
+          "page-25"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-4",
+          "ctx-clearing-manual-gl-f03-page-13-block-5",
+          "ctx-clearing-manual-gl-f03-page-22-block-3",
+          "ctx-clearing-manual-gl-f03-page-22-block-5",
+          "ctx-clearing-manual-gl-f03-page-24-block-5",
+          "ctx-clearing-manual-gl-f03-page-25-block-1"
+        ],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "clearing-manual-gl-f03",
+      "generation_plan_id": "plan-clearing-manual-gl-f03",
+      "context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-15-block-1",
+        "ctx-clearing-manual-gl-f03-page-17-block-1",
+        "ctx-clearing-manual-gl-f03-page-16-block-2",
+        "ctx-clearing-manual-gl-f03-page-25-block-4"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          25
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-16",
+          "page-17",
+          "page-25"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-manual-gl-f03-page-15-block-1",
+          "ctx-clearing-manual-gl-f03-page-17-block-1",
+          "ctx-clearing-manual-gl-f03-page-16-block-2",
+          "ctx-clearing-manual-gl-f03-page-25-block-4"
+        ],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_019",
+          "image_023"
+        ],
+        "image_placeholders": [
+          "{{image_019}}",
+          "{{image_023}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "clearing-manual-gl-f03",
+      "generation_plan_id": "plan-clearing-manual-gl-f03",
+      "context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-15-block-7",
+        "ctx-clearing-manual-gl-f03-page-25-block-2"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          15,
+          25
+        ],
+        "source_unit_ids": [
+          "page-15",
+          "page-25"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-manual-gl-f03-page-15-block-7",
+          "ctx-clearing-manual-gl-f03-page-25-block-2"
+        ],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "clearing-manual-gl-f03",
+      "generation_plan_id": "plan-clearing-manual-gl-f03",
+      "context_block_ids": [
+        "ctx-clearing-manual-gl-f03-page-13-block-1",
+        "ctx-clearing-manual-gl-f03-page-13-block-7",
+        "ctx-clearing-manual-gl-f03-page-13-block-8",
+        "ctx-clearing-manual-gl-f03-page-13-block-9",
+        "ctx-clearing-manual-gl-f03-page-13-block-11",
+        "ctx-clearing-manual-gl-f03-page-13-block-12",
+        "ctx-clearing-manual-gl-f03-page-13-block-13",
+        "ctx-clearing-manual-gl-f03-page-14-block-1",
+        "ctx-clearing-manual-gl-f03-page-14-block-2",
+        "ctx-clearing-manual-gl-f03-page-15-block-2",
+        "ctx-clearing-manual-gl-f03-page-15-block-4",
+        "ctx-clearing-manual-gl-f03-page-15-block-5",
+        "ctx-clearing-manual-gl-f03-page-15-block-6",
+        "ctx-clearing-manual-gl-f03-page-15-block-7",
+        "ctx-clearing-manual-gl-f03-page-16-block-1",
+        "ctx-clearing-manual-gl-f03-page-16-block-2",
+        "ctx-clearing-manual-gl-f03-page-22-block-2",
+        "ctx-clearing-manual-gl-f03-page-22-block-3",
+        "ctx-clearing-manual-gl-f03-page-22-block-4",
+        "ctx-clearing-manual-gl-f03-page-22-block-5",
+        "ctx-clearing-manual-gl-f03-page-23-block-1",
+        "ctx-clearing-manual-gl-f03-page-23-block-2",
+        "ctx-clearing-manual-gl-f03-page-24-block-1",
+        "ctx-clearing-manual-gl-f03-page-24-block-2",
+        "ctx-clearing-manual-gl-f03-page-24-block-3",
+        "ctx-clearing-manual-gl-f03-page-24-block-4",
+        "ctx-clearing-manual-gl-f03-page-24-block-5",
+        "ctx-clearing-manual-gl-f03-page-25-block-1",
+        "ctx-clearing-manual-gl-f03-page-25-block-3"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          13,
+          14,
+          15,
+          16,
+          22,
+          23,
+          24,
+          25
+        ],
+        "source_unit_ids": [
+          "page-13",
+          "page-14",
+          "page-15",
+          "page-16",
+          "page-22",
+          "page-23",
+          "page-24",
+          "page-25"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-1",
+          "ctx-clearing-manual-gl-f03-page-13-block-7",
+          "ctx-clearing-manual-gl-f03-page-13-block-8",
+          "ctx-clearing-manual-gl-f03-page-13-block-9",
+          "ctx-clearing-manual-gl-f03-page-13-block-11",
+          "ctx-clearing-manual-gl-f03-page-13-block-12",
+          "ctx-clearing-manual-gl-f03-page-13-block-13",
+          "ctx-clearing-manual-gl-f03-page-14-block-1",
+          "ctx-clearing-manual-gl-f03-page-14-block-2",
+          "ctx-clearing-manual-gl-f03-page-15-block-2",
+          "ctx-clearing-manual-gl-f03-page-15-block-4",
+          "ctx-clearing-manual-gl-f03-page-15-block-5",
+          "ctx-clearing-manual-gl-f03-page-15-block-6",
+          "ctx-clearing-manual-gl-f03-page-15-block-7",
+          "ctx-clearing-manual-gl-f03-page-16-block-1",
+          "ctx-clearing-manual-gl-f03-page-16-block-2",
+          "ctx-clearing-manual-gl-f03-page-22-block-2",
+          "ctx-clearing-manual-gl-f03-page-22-block-3",
+          "ctx-clearing-manual-gl-f03-page-22-block-4",
+          "ctx-clearing-manual-gl-f03-page-22-block-5",
+          "ctx-clearing-manual-gl-f03-page-23-block-1",
+          "ctx-clearing-manual-gl-f03-page-23-block-2",
+          "ctx-clearing-manual-gl-f03-page-24-block-1",
+          "ctx-clearing-manual-gl-f03-page-24-block-2",
+          "ctx-clearing-manual-gl-f03-page-24-block-3",
+          "ctx-clearing-manual-gl-f03-page-24-block-4",
+          "ctx-clearing-manual-gl-f03-page-24-block-5",
+          "ctx-clearing-manual-gl-f03-page-25-block-1",
+          "ctx-clearing-manual-gl-f03-page-25-block-3"
+        ],
+        "evidence_ids": [],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_017",
+          "image_018",
+          "image_021",
+          "image_022",
+          "image_031",
+          "image_032",
+          "image_033",
+          "image_034",
+          "image_035"
+        ],
+        "image_placeholders": [
+          "{{image_017}}",
+          "{{image_018}}",
+          "{{image_021}}",
+          "{{image_022}}",
+          "{{image_031}}",
+          "{{image_032}}",
+          "{{image_033}}",
+          "{{image_034}}",
+          "{{image_035}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [
+        "image_017",
+        "image_018",
+        "image_021",
+        "image_022",
+        "image_031",
+        "image_032",
+        "image_033",
+        "image_034",
+        "image_035"
+      ],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {
+      "image_017": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-13-block-1",
+            "ctx-clearing-manual-gl-f03-page-13-block-7",
+            "ctx-clearing-manual-gl-f03-page-13-block-8",
+            "ctx-clearing-manual-gl-f03-page-13-block-9",
+            "ctx-clearing-manual-gl-f03-page-13-block-11",
+            "ctx-clearing-manual-gl-f03-page-13-block-12",
+            "ctx-clearing-manual-gl-f03-page-13-block-13"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_017"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_018": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [
+            "page-14"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-14-block-1",
+            "ctx-clearing-manual-gl-f03-page-14-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_018"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_021": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-15-block-2",
+            "ctx-clearing-manual-gl-f03-page-15-block-5",
+            "ctx-clearing-manual-gl-f03-page-15-block-6",
+            "ctx-clearing-manual-gl-f03-page-15-block-4"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_021"
+          ],
+          "image_placeholders": [
+            "{{image_021}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_021"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_022": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-16-block-1",
+            "ctx-clearing-manual-gl-f03-page-16-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_022"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_031": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [
+            "page-22"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-22-block-2",
+            "ctx-clearing-manual-gl-f03-page-22-block-3",
+            "ctx-clearing-manual-gl-f03-page-22-block-4",
+            "ctx-clearing-manual-gl-f03-page-22-block-5"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_031"
+          ],
+          "image_placeholders": [
+            "{{image_031}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_031"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_032": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-23-block-1",
+            "ctx-clearing-manual-gl-f03-page-23-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_032"
+          ],
+          "image_placeholders": [
+            "{{image_032}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_032"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_033": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-24-block-1",
+            "ctx-clearing-manual-gl-f03-page-24-block-2"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_033"
+          ],
+          "image_placeholders": [
+            "{{image_033}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_033"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_034": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-24-block-3",
+            "ctx-clearing-manual-gl-f03-page-24-block-4"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_034"
+        ],
+        "table_ids": [],
+        "notes": []
+      },
+      "image_035": {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            25
+          ],
+          "source_unit_ids": [
+            "page-25"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-manual-gl-f03-page-25-block-1",
+            "ctx-clearing-manual-gl-f03-page-25-block-3"
+          ],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_035"
+          ],
+          "image_placeholders": [
+            "{{image_035}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_035"
+        ],
+        "table_ids": [],
+        "notes": []
+      }
+    },
+    "validation_statements": [
+      {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-15-block-1",
+          "ctx-clearing-manual-gl-f03-page-17-block-1"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            15,
+            17
+          ],
+          "source_unit_ids": [
+            "page-15",
+            "page-17"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_019",
+            "image_023"
+          ],
+          "image_placeholders": [
+            "{{image_019}}",
+            "{{image_023}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "clearing-manual-gl-f03",
+        "generation_plan_id": "plan-clearing-manual-gl-f03",
+        "context_block_ids": [
+          "ctx-clearing-manual-gl-f03-page-13-block-5"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "evidence_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-transition-2",
+            "clearing-manual-gl-f03-transition-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-14-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-14-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-14-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general ledger account. The page shows fields ",
+        "traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [
+            "page-14"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-14-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-14-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-14-block-2",
+        "explanation": "This will display all relevant documents which are highlighted in blue automatically when you enter",
+        "traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [
+            "page-14"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-15-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-15-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-15-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" showing open-item clearing activity for a general",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_019"
+          ],
+          "image_placeholders": [
+            "{{image_019}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-15-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-15-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-15-block-2",
+        "explanation": "Use the select all button",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-15-block-5",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-15-block-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-15-block-5",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a small user interface tab or button labeled \"Items,\" likely from a business application or ERP-style system where users navigate to an item master,",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_021"
+          ],
+          "image_placeholders": [
+            "{{image_021}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-15-block-6",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-15-block-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-15-block-6",
+        "explanation": "to unselect everything � this is useful on accounts with lots of items",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-16-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-16-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-16-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction titled \"Clear G/L Account Process open items,\" displaying open-item clearing activity for a general ",
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-17-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-17-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-17-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an ERP finance system screenshot titled \"Clear G/L Account: Header Data\" for a process labeled \"Process Open Items,\" which appears to be part of SAP",
+        "traceability": {
+          "source_pages": [
+            17
+          ],
+          "source_unit_ids": [
+            "page-17"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_023"
+          ],
+          "image_placeholders": [
+            "{{image_023}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-23-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-23-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-23-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a �Clear G/L Account Enter selection criteria� page used in fina",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_032"
+          ],
+          "image_placeholders": [
+            "{{image_032}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-23-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-23-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-23-block-2",
+        "explanation": "You can either enter the values in the from and to or just enter individual values in the from and enter,",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-24-block-1",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-24-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-24-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP-style transaction screen titled \"Clear G/L Account Enter selection criteria,\" which appears to be part of a finance or accounting process",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_033"
+          ],
+          "image_placeholders": [
+            "{{image_033}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-24-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-24-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-24-block-2",
+        "explanation": "Once you enter the screen details disappear, but the selection has saved, and you can now either do a further restriction by making a second and/or third selection or simply press process open items to go the processing ",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-24-block-3",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-24-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-24-block-3",
+        "explanation": "Once you are in the process screen you can also select and sort within this screen as well by using select search criteria which gives several options.",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-24-block-4",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-24-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-24-block-4",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot appears to show an SAP ERP finance/accounting transaction screen for clearing G/L account open items, specifically for a VAT payable account labeled",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-manual-gl-f03-page-25-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-manual-gl-f03-page-25-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-manual-gl-f03-page-25-block-3",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot for the �Clear G/L Account Process open items� transaction, showing open-item clearing activity for a ",
+        "traceability": {
+          "source_pages": [
+            25
+          ],
+          "source_unit_ids": [
+            "page-25"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_035"
+          ],
+          "image_placeholders": [
+            "{{image_035}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-1",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-1",
+        "explanation": "Plan source instructions from page 13. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line ite",
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [
+            "page-13"
+          ],
+          "text_span_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "evidence_ids": [
+            "clearing-f03-condition",
+            "clearing-fb02-save"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-transition-2",
+            "clearing-manual-gl-f03-transition-1"
+          ],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-2",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-2",
+        "explanation": "Plan source instructions from page 14. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general",
+        "traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [
+            "page-14"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-3",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-3",
+        "explanation": "Plan source instructions from page 15. Use the select all button; [IMAGE BLOCK] Image type: screenshot Image description: The image shows a small user interface tab or button labeled \"Items,\" likely from a business appli",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [
+            "page-15"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_021"
+          ],
+          "image_placeholders": [
+            "{{image_021}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-4",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-4",
+        "explanation": "Plan source instructions from page 16. [IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction titled \"Clear G/L Account Process open items,\" displaying ope",
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [
+            "page-16"
+          ],
+          "text_span_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "evidence_ids": [
+            "clearing-f03-process-open",
+            "clearing-f03-screen",
+            "clearing-f03-select-items"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-1"
+          ],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-5",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-5",
+        "explanation": "Plan source instructions from page 22. Other ways to use F-03 to clear; It can be useful when using F-03 to restrict the amount of data within a general ledger that is pulled by using the additional selections; [IMAGE BL",
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [
+            "page-22"
+          ],
+          "text_span_ids": [
+            "clearing-chargeoff-posted-doc"
+          ],
+          "evidence_ids": [
+            "clearing-chargeoff-posted-doc"
+          ],
+          "boundary_range_ids": [
+            "clearing-charge-off-write-off-difference-shared-1",
+            "clearing-manual-gl-f03-shared-1"
+          ],
+          "image_ids": [
+            "image_031"
+          ],
+          "image_placeholders": [
+            "{{image_031}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-6",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-6",
+        "explanation": "Plan source instructions from page 23. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a �Clear G/L Account Ente",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [
+            "page-23"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_032"
+          ],
+          "image_placeholders": [
+            "{{image_032}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-7",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-7",
+        "explanation": "Plan source instructions from page 24. [IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP-style transaction screen titled \"Clear G/L Account Enter selection criteria,\" which appears to be ",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [
+            "page-24"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_033",
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_033}}",
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-manual-gl-f03-8",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-manual-gl-f03-8",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-manual-gl-f03-8",
+        "explanation": "Plan source instructions from page 25. [IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot for the �Clear G/L Account Process open items� transaction, sho",
+        "traceability": {
+          "source_pages": [
+            25
+          ],
+          "source_unit_ids": [
+            "page-25"
+          ],
+          "text_span_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "evidence_ids": [
+            "clearing-f03-additional-selections"
+          ],
+          "boundary_range_ids": [
+            "clearing-manual-gl-f03-core-2"
+          ],
+          "image_ids": [
+            "image_035"
+          ],
+          "image_placeholders": [
+            "{{image_035}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_017",
+        "item_type": "image",
+        "source_reference_id": "image_017",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_017",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen showing the editing of a general ledger document line item, titled \"Change Document: Line Item 0",
+        "traceability": {
+          "source_pages": [
+            13
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_017"
+          ],
+          "image_placeholders": [
+            "{{image_017}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_018",
+        "item_type": "image",
+        "source_reference_id": "image_018",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_018",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance screen titled 'Clear G/L Account: Header Data' used to process open items for a general ledger account. The page shows fields ",
+        "traceability": {
+          "source_pages": [
+            14
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_018"
+          ],
+          "image_placeholders": [
+            "{{image_018}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_019",
+        "item_type": "image",
+        "source_reference_id": "image_019",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP finance/accounting transaction screen titled \"Clear G/L Account Process open items,\" showing open-item clearing activity for a general",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_019"
+          ],
+          "image_placeholders": [
+            "{{image_019}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_021",
+        "item_type": "image",
+        "source_reference_id": "image_021",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_021",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a small user interface tab or button labeled \"Items,\" likely from a business application or ERP-style system where users navigate to an item master,",
+        "traceability": {
+          "source_pages": [
+            15
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_021"
+          ],
+          "image_placeholders": [
+            "{{image_021}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_022",
+        "item_type": "image",
+        "source_reference_id": "image_022",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_022",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot shows an SAP ERP finance/accounting transaction titled \"Clear G/L Account Process open items,\" displaying open-item clearing activity for a general ",
+        "traceability": {
+          "source_pages": [
+            16
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_022"
+          ],
+          "image_placeholders": [
+            "{{image_022}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_023",
+        "item_type": "image",
+        "source_reference_id": "image_023",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an ERP finance system screenshot titled \"Clear G/L Account: Header Data\" for a process labeled \"Process Open Items,\" which appears to be part of SAP",
+        "traceability": {
+          "source_pages": [
+            17
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_023"
+          ],
+          "image_placeholders": [
+            "{{image_023}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_031",
+        "item_type": "image",
+        "source_reference_id": "image_031",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_031",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image appears to be a screenshot of an ERP or financial system configuration screen titled \"Additional Selections,\" showing radio-button options such as Profit ",
+        "traceability": {
+          "source_pages": [
+            22
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_031"
+          ],
+          "image_placeholders": [
+            "{{image_031}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_032",
+        "item_type": "image",
+        "source_reference_id": "image_032",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_032",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP transaction screen for clearing general ledger accounts, specifically a �Clear G/L Account Enter selection criteria� page used in fina",
+        "traceability": {
+          "source_pages": [
+            23
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_032"
+          ],
+          "image_placeholders": [
+            "{{image_032}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_033",
+        "item_type": "image",
+        "source_reference_id": "image_033",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_033",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows an SAP ERP-style transaction screen titled \"Clear G/L Account Enter selection criteria,\" which appears to be part of a finance or accounting process",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_033"
+          ],
+          "image_placeholders": [
+            "{{image_033}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_034",
+        "item_type": "image",
+        "source_reference_id": "image_034",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_034",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This screenshot appears to show an SAP ERP finance/accounting transaction screen for clearing G/L account open items, specifically for a VAT payable account labeled",
+        "traceability": {
+          "source_pages": [
+            24
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_034"
+          ],
+          "image_placeholders": [
+            "{{image_034}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_035",
+        "item_type": "image",
+        "source_reference_id": "image_035",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_035",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot for the �Clear G/L Account Process open items� transaction, showing open-item clearing activity for a ",
+        "traceability": {
+          "source_pages": [
+            25
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_035"
+          ],
+          "image_placeholders": [
+            "{{image_035}}"
+          ],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 0,
+    "validation_passed": true,
+    "summary": "All normalized L4 quality checks passed."
+  },
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp\\Clearing job aids\\Processed\\text.txt",
+    "processed_images_dir": "temp\\Clearing job aids\\Processed\\images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 0,
+    "notes": [
+      "Use F-03 only for Open Item Managed G/L accounts; it is not used for GRIR, AR, or AP accounts.",
+      "The planned first operational image is described as a Change Document line-item screen rather than a Clear G/L Account initial screen, so use the written F-03 field guidance as the controlling instruction for the first step.",
+      "The available guidance does not specify exact menu paths, all required header fields, button icons, or exact tolerance values."
+    ]
+  }
+}

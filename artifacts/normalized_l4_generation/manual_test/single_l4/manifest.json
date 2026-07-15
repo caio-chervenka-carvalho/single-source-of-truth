@@ -1,0 +1,27 @@
+{
+  "schema_version": "normalized_l4_generation_manifest.v1",
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "generation_status": "completed",
+  "generated_l4_count": 1,
+  "generated_l4_documents": [
+    {
+      "candidate_id": "cfin-zfin60-business-validation-report",
+      "l4_document_id": "l4-cfin-zfin60-business-validation-report",
+      "output_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/manual_test/single_l4/execute_business_validation_report_zfin60.normalized_l4.json",
+      "document_status": "ready_for_docx"
+    }
+  ],
+  "blocked_candidates": [],
+  "skipped_candidates": [],
+  "review_flags": [],
+  "diagnostics_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/manual_test/single_l4/diagnostics.json",
+  "manifest_path": "/Users/caiochervenka/Desktop/CODEX/Single Source of Truth/artifacts/normalized_l4_generation/manual_test/single_l4/manifest.json",
+  "metadata": {
+    "planning_status": "completed",
+    "document_role": "single_l4",
+    "input_fingerprint": "79bb134f5b030a84b0f0abd729d56d7a2f56d1bcecf1fd94989cff0f25899017",
+    "ai_attempted": true,
+    "ai_model_name": "gpt-5.5"
+  }
+}

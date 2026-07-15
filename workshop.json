@@ -1,0 +1,300 @@
+{
+  "schema_version": "source_document_role_classification.v1",
+  "status": "implementation_output",
+  "document_id": "BSR \u2013 Control 2 & CRP Process",
+  "source_file_name": "BSR \u2013 Control 2 & CRP Process.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference",
+      "workshop_weak_source"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.85,
+      "label": "high",
+      "rationale": "The document is a slide deck with branding, conceptual content, workshop indicators, and some policy/job aid elements but lacks procedural steps, numbered instructions, or screenshots typical of a procedural source. The presence of multiple workshop and conceptual indicators and minimal procedural verbs supports classification as training/reference material rather than a procedural source."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-training-indicator",
+      "evidence-workshop-indicator"
+    ],
+    "notes": [
+      "The document is a PowerPoint slide deck with 11 pages, containing branding images, conceptual and workshop indicators, a policy/job aid table, and some procedural terms but no numbered steps or screenshots. It includes multiple workshop and conceptual indicators and minimal procedural verbs, indicating it is primarily training or reference material rather than a clear procedural source for L4 job aids."
+    ]
+  },
+  "confidence": {
+    "score": 0.85,
+    "label": "high",
+    "rationale": "The document is a slide deck with branding, conceptual content, workshop indicators, and some policy/job aid elements but lacks procedural steps, numbered instructions, or screenshots typical of a procedural source. The presence of multiple workshop and conceptual indicators and minimal procedural verbs supports classification as training/reference material rather than a procedural source."
+  },
+  "classification_evidence": [
+    {
+      "evidence_id": "evidence-document-start",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "BSR \u2013 Control 2 \t&",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "First non-empty source text."
+      }
+    },
+    {
+      "evidence_id": "evidence-job-aid-indicator",
+      "evidence_type": "heading",
+      "page_number": 5,
+      "source_unit_id": "line-41",
+      "line_start": 41,
+      "line_end": 41,
+      "heading": null,
+      "text_snippet": "Image description: The image shows a reference table used as a policy or governance job aid for determining precision thresholds based on an organization\ufffds asset size. It lists bands for BGC\ufffds assets, excluding intercompany balances, and maps each band to a CRP level of precision",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Job aid or procedural-document indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-procedural-action",
+      "evidence_type": "text_span",
+      "page_number": 5,
+      "source_unit_id": "line-35",
+      "line_start": 35,
+      "line_end": 35,
+      "heading": null,
+      "text_snippet": "CRP \u2013 Controller\u2019s Review Package",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Executable action or procedural instruction."
+      }
+    },
+    {
+      "evidence_id": "evidence-training-indicator",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-9",
+      "line_start": 9,
+      "line_end": 9,
+      "heading": null,
+      "text_snippet": "Image description: The image shows the Thrive trademarked logo in black text on a plain white background, indicating branding for a system, platform, or corporate program named Thrive. This appears to be a logo or cover graphic rather than a process screenshot or operational scre",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Training or reference-material indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-workshop-indicator",
+      "evidence_type": "text_span",
+      "page_number": 9,
+      "source_unit_id": "line-88",
+      "line_start": 88,
+      "line_end": 88,
+      "heading": null,
+      "text_snippet": "BSR Process Contribution Points",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Workshop or discussion indicator."
+      }
+    },
+    {
+      "evidence_id": "evidence-conceptual-indicator",
+      "evidence_type": "text_span",
+      "page_number": 1,
+      "source_unit_id": "line-3",
+      "line_start": 3,
+      "line_end": 3,
+      "heading": null,
+      "text_snippet": "BSR \u2013 Control 2 \t&",
+      "image_id": null,
+      "image_placeholder": null,
+      "image_description": null,
+      "table_reference": null,
+      "confidence": {
+        "score": 0.82,
+        "label": "high",
+        "rationale": "Conceptual or reference-material indicator."
+      }
+    }
+  ],
+  "role_signals": [
+    {
+      "category": "procedural_density",
+      "name": "procedural_verb_density",
+      "present": true,
+      "count": 2,
+      "score": 0.08,
+      "rationale": "Counts executable verbs such as enter, select, run, execute, and save.",
+      "evidence_ids": [
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "category": "operational_actions",
+      "name": "distinct_operational_action_indicators",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Looks for repeated action phrases and procedure headings.",
+      "evidence_ids": [
+        "evidence-procedural-action",
+        "evidence-job-aid-indicator"
+      ]
+    },
+    {
+      "category": "system_references",
+      "name": "system_reference_mentions",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts unique systems, reports, and transaction-like references.",
+      "evidence_ids": []
+    },
+    {
+      "category": "numbered_instructions",
+      "name": "numbered_steps",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts explicit numbered procedural steps.",
+      "evidence_ids": []
+    },
+    {
+      "category": "screenshots",
+      "name": "instructional_screenshots",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Counts screenshots connected to extracted source content.",
+      "evidence_ids": []
+    },
+    {
+      "category": "training_indicators",
+      "name": "training_language",
+      "present": true,
+      "count": 3,
+      "score": 0.25,
+      "rationale": "Counts training, participant, agenda, course, and practice language.",
+      "evidence_ids": [
+        "evidence-training-indicator"
+      ]
+    },
+    {
+      "category": "workshop_indicators",
+      "name": "workshop_language",
+      "present": true,
+      "count": 9,
+      "score": 1.0,
+      "rationale": "Counts workshop, Q&A, discussion, and contribution-point language.",
+      "evidence_ids": [
+        "evidence-workshop-indicator"
+      ]
+    },
+    {
+      "category": "conceptual_density",
+      "name": "conceptual_language",
+      "present": true,
+      "count": 23,
+      "score": 1.0,
+      "rationale": "Counts policy, control, overview, responsibility, and conceptual terms.",
+      "evidence_ids": [
+        "evidence-conceptual-indicator"
+      ]
+    },
+    {
+      "category": "source_quality",
+      "name": "source_quality_issues",
+      "present": false,
+      "count": 0,
+      "score": 0.0,
+      "rationale": "Tracks missing payload, missing page markers, or unknown file type.",
+      "evidence_ids": []
+    }
+  ],
+  "estimated_l4_cardinality": "zero",
+  "review_flags": [
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Executable step sequence is missing or incomplete.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "code": "mostly_conceptual",
+      "severity": "info",
+      "message": "Source is mostly conceptual or reference material.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "code": "mostly_training_material",
+      "severity": "info",
+      "message": "Source is primarily training material.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required before downstream use.",
+      "evidence_ids": [
+        "evidence-document-start",
+        "evidence-job-aid-indicator",
+        "evidence-procedural-action"
+      ]
+    }
+  ],
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 11,
+    "processed_text_path": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\text.txt",
+    "processed_images_dir": "temp\\BSR \u2013 Control 2 & CRP Process\\Processed\\images",
+    "source_document_id": "BSR \u2013 Control 2 & CRP Process",
+    "source_schema_version": null,
+    "used_ai": true,
+    "fallback_used": false,
+    "ai_model_name": "gpt-4.1-mini",
+    "retry_count": 0,
+    "notes": []
+  }
+}

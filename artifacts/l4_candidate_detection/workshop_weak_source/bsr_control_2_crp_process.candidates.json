@@ -1,0 +1,230 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "implementation_output",
+  "document_id": "BSR – Control 2 & CRP Process",
+  "source_file_name": "BSR – Control 2 & CRP Process.pptx",
+  "document_role": {
+    "primary_role": "workshop_weak_source",
+    "roles": [
+      "workshop_weak_source"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.95,
+      "label": "very_high",
+      "rationale": "The document is a PowerPoint with no numbered steps or screenshots, very low procedural verb count, high conceptual and workshop indicators, and contains mostly conceptual and workshop content rather than clear procedural steps. The presence of some job aid and training indicators is insufficient to classify as training_reference or single_l4. The evidence strongly supports workshop_weak_source."
+    },
+    "evidence_ids": [
+      "evidence-document-start",
+      "evidence-job-aid-indicator",
+      "evidence-procedural-action",
+      "evidence-training-indicator",
+      "evidence-workshop-indicator"
+    ],
+    "notes": [
+      "PowerPoint format with 11 pages, no numbered steps or screenshots, only 2 procedural verbs, 3 images but no screenshots, high conceptual (23) and workshop (9) indicators, minimal procedural content, and presence of job aid and training indicators but no clear procedural scope. The content is mostly conceptual and workshop style rather than clear procedural instructions."
+    ]
+  },
+  "detected_candidates": [],
+  "rejected_candidates": [
+    {
+      "candidate_id": "bsr-crp-process-overview",
+      "candidate_title": "BSR Control 2 and CRP Process Overview",
+      "process_name": null,
+      "candidate_type": "rejected_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": null,
+      "source_pages": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "bsr-title",
+          "evidence_type": "heading",
+          "page_number": 1,
+          "source_unit_id": "page-1",
+          "line_start": 3,
+          "line_end": 3,
+          "heading": null,
+          "text_snippet": "BSR – Control 2 \t&",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "bsr-precision-table",
+          "evidence_type": "table",
+          "page_number": 5,
+          "source_unit_id": "page-5",
+          "line_start": 37,
+          "line_end": 37,
+          "heading": null,
+          "text_snippet": "The required level of precision is specific for CRP control and for a BGC in a consolidated perspective, based on  the  following BGC assets levels:",
+          "image_id": "image_002",
+          "image_placeholder": "{{image_002}}",
+          "image_description": null,
+          "table_reference": "crp-precision-threshold-table",
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "bsr-crp-sections",
+          "evidence_type": "text_span",
+          "page_number": 6,
+          "source_unit_id": "page-6",
+          "line_start": 49,
+          "line_end": 49,
+          "heading": null,
+          "text_snippet": "CRP – Sections",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        },
+        {
+          "evidence_id": "bsr-bsr-points",
+          "evidence_type": "bullet_list",
+          "page_number": 9,
+          "source_unit_id": "page-9",
+          "line_start": 88,
+          "line_end": 88,
+          "heading": null,
+          "text_snippet": "BSR Process Contribution Points",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.82,
+            "label": "high",
+            "rationale": "Deterministic source evidence."
+          }
+        }
+      ],
+      "evidence_summary": "Source contains conceptual workshop content without executable procedural evidence.",
+      "procedural_strength": {
+        "score": 0.28,
+        "label": "low",
+        "rationale": "Insufficient procedure."
+      },
+      "confidence": {
+        "score": 0.78,
+        "label": "high",
+        "rationale": "Rejected decision is supported."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "none",
+      "downstream_boundary_hints": [],
+      "missing_information": [
+        "Executable step sequence"
+      ],
+      "review_flags": [
+        {
+          "code": "mostly_conceptual",
+          "severity": "info",
+          "message": "Source is mostly conceptual.",
+          "evidence_ids": []
+        },
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "Executable steps are missing.",
+          "evidence_ids": []
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is required.",
+          "evidence_ids": []
+        }
+      ],
+      "rejection_reason": {
+        "code": "mostly_conceptual",
+        "explanation": "Source contains conceptual workshop content without executable procedural evidence.",
+        "evidence_ids": [
+          "bsr-title",
+          "bsr-precision-table",
+          "bsr-crp-sections"
+        ]
+      }
+    }
+  ],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [
+    {
+      "code": "weak_procedural_evidence",
+      "severity": "warning",
+      "message": "Executable procedural evidence is weak.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_conceptual",
+      "severity": "info",
+      "message": "Source is mostly conceptual.",
+      "evidence_ids": []
+    },
+    {
+      "code": "mostly_image_based",
+      "severity": "info",
+      "message": "Source relies on image/table material.",
+      "evidence_ids": []
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Human review is required.",
+      "evidence_ids": []
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.81,
+    "label": "high",
+    "rationale": "Weak conceptual content is rejected instead of forced into an L4."
+  },
+  "traceability_summary": {
+    "candidate_count": 1,
+    "generatable_candidate_count": 0,
+    "rejected_candidate_count": 1,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 4,
+    "pages_with_evidence_count": 4,
+    "image_evidence_count": 1,
+    "table_evidence_count": 1,
+    "has_page_traceability": true,
+    "has_visual_traceability": true,
+    "coverage_notes": [
+      "Candidate detection output uses traceable source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 11,
+    "processed_text_path": "temp\\BSR – Control 2 & CRP Process\\Processed\\text.txt",
+    "processed_images_dir": "temp\\BSR – Control 2 & CRP Process\\Processed\\images",
+    "source_document_id": "BSR – Control 2 & CRP Process",
+    "source_schema_version": null,
+    "notes": [
+      "Deterministic candidate detection fallback used.",
+      "input_fingerprint=015c63ca2702968228d3b3eb53ba933f280eefd8b19e9d1c3e2d2a523bb08506"
+    ]
+  }
+}

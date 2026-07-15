@@ -1,0 +1,1669 @@
+{
+  "schema_version": "normalized_l4.v1",
+  "l4_document_id": "l4-clearing-automatic-f13",
+  "candidate_id": "clearing-automatic-f13",
+  "generation_plan_id": "plan-clearing-automatic-f13",
+  "source_document_id": "Clearing job aids",
+  "source_file_name": "Clearing job aids.docx",
+  "document_status": "ready_for_docx",
+  "l4_title": "Run Automatic Clearing with F.13",
+  "support_information": {
+    "introduction_purpose": {
+      "normalized_text": "This guide explains how to manually trigger automatic clearing in SAP using transaction F.13 when clearing needs to be run outside scheduled batch jobs. It is intended for finance, accounting, or shared services users working with clearing in ECC or S/4 SAP systems.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-1",
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-6"
+        ]
+      }
+    },
+    "sub_process_general_concepts": {
+      "normalized_text": "Open item managed GL accounts in ECC and S/4 SAP systems can be cleared in three ways:\n- Automatic clearing through batch jobs, normally run twice a day and during period-end close.\n- Automatic clearing manually triggered by a user with transaction F.13.\n- Manual clearing by a user with transaction F-03.\n\nF.13 can be used to auto clear open item managed accounts including GRIR, AP, and AR accounts.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-2",
+          "ctx-clearing-automatic-f13-page-1-block-3",
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-5",
+          "ctx-clearing-automatic-f13-page-7-block-7"
+        ]
+      }
+    },
+    "exceptions_and_troubleshooting": {
+      "normalized_text": "Run the first execution in test mode where practical, so the items expected to clear can be reviewed before live clearing.\n\nFor the most useful analysis, include output-control information that shows documents that can be cleared, documents that cannot be cleared, and error messages. The run output provides details for review.\n\nIf the output shows no balances by assignment that are zero, clearing cannot take place for those items. Items expected to auto clear during a test run show green dates under the clearing date; in a live run, those items clear.\n\nIn most live SAP systems, two warning messages may appear. One indicates that the run is a production or live-system run. Another normally indicates that the process also runs through an automated batch job. If it is appropriate to continue, proceeding through the warning messages can still allow clearing.\n\nOther errors may occur and should be reviewed in the run output. Certain assignment-related errors can be identified by running FAGLL03 and summarizing by Assignment. One example involved document 900428949 and RV invoices that needed offset review.\n\nWhere the required correction is to create offsetting debit lines, a journal entry may need to be made using FBB1 to offset the documents with trading partner-related information before the items can clear.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-2-block-8",
+          "ctx-clearing-automatic-f13-page-3-block-1",
+          "ctx-clearing-automatic-f13-page-3-block-2",
+          "ctx-clearing-automatic-f13-page-3-block-3",
+          "ctx-clearing-automatic-f13-page-3-block-4",
+          "ctx-clearing-automatic-f13-page-3-block-5",
+          "ctx-clearing-automatic-f13-page-3-block-7",
+          "ctx-clearing-automatic-f13-page-5-block-1",
+          "ctx-clearing-automatic-f13-page-5-block-2",
+          "ctx-clearing-automatic-f13-page-6-block-3",
+          "ctx-clearing-automatic-f13-page-6-block-6",
+          "ctx-clearing-automatic-f13-page-6-block-7",
+          "ctx-clearing-automatic-f13-page-6-block-8",
+          "ctx-clearing-automatic-f13-page-7-block-2",
+          "ctx-clearing-automatic-f13-page-7-block-4",
+          "ctx-clearing-automatic-f13-page-7-block-5"
+        ]
+      }
+    },
+    "appendix": {
+      "normalized_text": "Reference transactions mentioned for this process:\n- F.13: automatic clearing manually triggered by a user.\n- F-03: manual clearing by a user.\n- FAGLL03: can be used to identify certain assignment-related errors by summarizing by Assignment.\n- FBB1: may be used for a journal entry correction where debit lines are needed to offset documents with trading partner-related differences.\n\nF.13 can be used to auto clear open item managed accounts including GRIR, AP, and AR accounts.",
+      "metadata": {
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-5",
+          "ctx-clearing-automatic-f13-page-7-block-7",
+          "ctx-clearing-automatic-f13-page-7-block-2",
+          "ctx-clearing-automatic-f13-page-7-block-5"
+        ]
+      }
+    }
+  },
+  "l4_information": {
+    "primary_action": "Automatic clearing manually triggered by user",
+    "primary_t_code_or_app": {
+      "name": "F.13",
+      "reference_type": "t_code",
+      "role": "primary",
+      "description": "SAP automatic clearing transaction."
+    },
+    "normalized_text": "# Run Automatic Clearing with F.13\n\n## Procedure\n\n1. Use this procedure when automatic clearing needs to be manually triggered outside the normal automatic clearing batch jobs. Automatic clearing batch jobs are normally run twice a day and during period-end close.\n\n2. Go to transaction code F.13.\n\n3. Enter the minimum required clearing criteria:\n   - Company code\n   - GL account\n   - Clearing date\n\n4. If a specific clearing date is required, use the requested date, such as a month-end date or a previous date. If you enter a clearing date, leave Date from most recent document blank.\n\n5. To get the most detail from the run, include and tick Include suppl. account assignment.\n\n6. For output-control information, include the available details for:\n   - Documents that can be cleared\n   - Documents that cannot be cleared\n   - Error messages\n\n7. For the first execution, ideally run in test run mode so you can view what will clear before live clearing.\n\n8. Review the run output details. Items that will auto clear during the test run show green dates under the clearing date. If the run is executed live, those items clear.\n\n9. If the output shows that there are no balances by assignment that are zero, those items cannot be cleared by the F.13 run.\n\n10. If running live, review any SAP warning prompts before continuing. In most live SAP systems, one warning indicates that the run is a production or live-system run.\n\n{{image_006}}\n\n11. You may also receive a prompt stating that the process runs through an automated batch job as well. If it is appropriate to continue, proceed through the warning messages; clearing can still continue after the warnings are accepted.\n\n12. After the run, use the output details to confirm which documents cleared and which documents did not clear. If items do not clear or errors appear, review the output-control details for documents that cannot be cleared and error messages before taking corrective action.",
+    "images": {
+      "image_006": {
+        "image_id": "image_006",
+        "placeholder": "{{image_006}}",
+        "path": "temp\\Clearing job aids\\Processed\\images\\image_006.png",
+        "source_page": 6,
+        "placement_type": "inside_step",
+        "target_section_id": null,
+        "target_step_group_id": "step-clearing-automatic-f13-4",
+        "instructional_purpose": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a software application banner or status message stating 'This program run is a production run' alongside a yellow warning icon, which suggests the screen is part of an enterprise system...",
+        "visual_description": "The image shows a software application banner or status message stating 'This program run is a production run' alongside a yellow warning icon, which suggests the screen is part of an enterprise system, batch job, or operational processing tool running in a live production environment rather than a test environment. This appears to be a screenshot from a business application or ERP-related process screen used by operations, IT, or back-office teams to execute or monitor jobs where environment status and production safeguards are important.",
+        "metadata": {
+          "sha256": "f9fbe78d561d865e7d0a8bb17f4ee7f3cf4c4a04d2025eb19c5b601ec657c485",
+          "width": 624,
+          "height": 84,
+          "extension": "png",
+          "ocr_text": null
+        },
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-automatic-f13-page-6-block-4",
+            "ctx-clearing-automatic-f13-page-6-block-5",
+            "ctx-clearing-automatic-f13-page-6-block-6"
+          ],
+          "evidence_ids": [
+            "Clearing job aids"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        }
+      }
+    },
+    "tables": {},
+    "metadata": {
+      "covered_step_group_ids": [
+        "step-clearing-automatic-f13-1",
+        "step-clearing-automatic-f13-2",
+        "step-clearing-automatic-f13-3",
+        "step-clearing-automatic-f13-4",
+        "step-clearing-automatic-f13-5"
+      ],
+      "covered_context_block_ids": [
+        "ctx-clearing-automatic-f13-page-1-block-1",
+        "ctx-clearing-automatic-f13-page-1-block-2",
+        "ctx-clearing-automatic-f13-page-1-block-3",
+        "ctx-clearing-automatic-f13-page-1-block-4",
+        "ctx-clearing-automatic-f13-page-1-block-5",
+        "ctx-clearing-automatic-f13-page-1-block-6",
+        "ctx-clearing-automatic-f13-page-1-block-7",
+        "ctx-clearing-automatic-f13-page-1-block-8",
+        "ctx-clearing-automatic-f13-page-1-block-9",
+        "ctx-clearing-automatic-f13-page-1-block-10",
+        "ctx-clearing-automatic-f13-page-1-block-11",
+        "ctx-clearing-automatic-f13-page-2-block-4",
+        "ctx-clearing-automatic-f13-page-2-block-7",
+        "ctx-clearing-automatic-f13-page-3-block-2",
+        "ctx-clearing-automatic-f13-page-3-block-5",
+        "ctx-clearing-automatic-f13-page-3-block-7",
+        "ctx-clearing-automatic-f13-page-5-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-4",
+        "ctx-clearing-automatic-f13-page-6-block-6",
+        "ctx-clearing-automatic-f13-page-7-block-5",
+        "ctx-clearing-automatic-f13-page-2-block-1",
+        "ctx-clearing-automatic-f13-page-3-block-1",
+        "ctx-clearing-automatic-f13-page-3-block-3",
+        "ctx-clearing-automatic-f13-page-3-block-4",
+        "ctx-clearing-automatic-f13-page-3-block-6",
+        "ctx-clearing-automatic-f13-page-4-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-8",
+        "ctx-clearing-automatic-f13-page-7-block-1",
+        "ctx-clearing-automatic-f13-page-7-block-2",
+        "ctx-clearing-automatic-f13-page-7-block-4",
+        "ctx-clearing-automatic-f13-page-2-block-8",
+        "ctx-clearing-automatic-f13-page-5-block-2",
+        "ctx-clearing-automatic-f13-page-3-block-8",
+        "ctx-clearing-automatic-f13-page-2-block-2",
+        "ctx-clearing-automatic-f13-page-2-block-3",
+        "ctx-clearing-automatic-f13-page-6-block-7",
+        "ctx-clearing-automatic-f13-page-7-block-7",
+        "ctx-clearing-automatic-f13-page-6-block-3",
+        "ctx-clearing-automatic-f13-page-6-block-5"
+      ]
+    }
+  },
+  "traceability": {
+    "introduction_purpose": {
+      "candidate_id": "clearing-automatic-f13",
+      "generation_plan_id": "plan-clearing-automatic-f13",
+      "context_block_ids": [
+        "ctx-clearing-automatic-f13-page-1-block-1",
+        "ctx-clearing-automatic-f13-page-1-block-4",
+        "ctx-clearing-automatic-f13-page-1-block-6"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          1
+        ],
+        "source_unit_ids": [
+          "page-1"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-1",
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-6"
+        ],
+        "evidence_ids": [
+          "Clearing job aids"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "sub_process_general_concepts": {
+      "candidate_id": "clearing-automatic-f13",
+      "generation_plan_id": "plan-clearing-automatic-f13",
+      "context_block_ids": [
+        "ctx-clearing-automatic-f13-page-1-block-2",
+        "ctx-clearing-automatic-f13-page-1-block-3",
+        "ctx-clearing-automatic-f13-page-1-block-4",
+        "ctx-clearing-automatic-f13-page-1-block-5",
+        "ctx-clearing-automatic-f13-page-7-block-7"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          1,
+          7
+        ],
+        "source_unit_ids": [
+          "page-1",
+          "page-7"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-2",
+          "ctx-clearing-automatic-f13-page-1-block-3",
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-5",
+          "ctx-clearing-automatic-f13-page-7-block-7"
+        ],
+        "evidence_ids": [
+          "Clearing job aids"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "exceptions_and_troubleshooting": {
+      "candidate_id": "clearing-automatic-f13",
+      "generation_plan_id": "plan-clearing-automatic-f13",
+      "context_block_ids": [
+        "ctx-clearing-automatic-f13-page-2-block-8",
+        "ctx-clearing-automatic-f13-page-3-block-1",
+        "ctx-clearing-automatic-f13-page-3-block-2",
+        "ctx-clearing-automatic-f13-page-3-block-3",
+        "ctx-clearing-automatic-f13-page-3-block-4",
+        "ctx-clearing-automatic-f13-page-3-block-5",
+        "ctx-clearing-automatic-f13-page-3-block-7",
+        "ctx-clearing-automatic-f13-page-5-block-1",
+        "ctx-clearing-automatic-f13-page-5-block-2",
+        "ctx-clearing-automatic-f13-page-6-block-3",
+        "ctx-clearing-automatic-f13-page-6-block-6",
+        "ctx-clearing-automatic-f13-page-6-block-7",
+        "ctx-clearing-automatic-f13-page-6-block-8",
+        "ctx-clearing-automatic-f13-page-7-block-2",
+        "ctx-clearing-automatic-f13-page-7-block-4",
+        "ctx-clearing-automatic-f13-page-7-block-5"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "source_unit_ids": [
+          "page-2",
+          "page-3",
+          "page-4",
+          "page-5",
+          "page-6",
+          "page-7"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-automatic-f13-page-2-block-8",
+          "ctx-clearing-automatic-f13-page-3-block-1",
+          "ctx-clearing-automatic-f13-page-3-block-2",
+          "ctx-clearing-automatic-f13-page-3-block-3",
+          "ctx-clearing-automatic-f13-page-3-block-4",
+          "ctx-clearing-automatic-f13-page-3-block-5",
+          "ctx-clearing-automatic-f13-page-3-block-7",
+          "ctx-clearing-automatic-f13-page-5-block-1",
+          "ctx-clearing-automatic-f13-page-5-block-2",
+          "ctx-clearing-automatic-f13-page-6-block-3",
+          "ctx-clearing-automatic-f13-page-6-block-6",
+          "ctx-clearing-automatic-f13-page-6-block-7",
+          "ctx-clearing-automatic-f13-page-6-block-8",
+          "ctx-clearing-automatic-f13-page-7-block-2",
+          "ctx-clearing-automatic-f13-page-7-block-4",
+          "ctx-clearing-automatic-f13-page-7-block-5"
+        ],
+        "evidence_ids": [
+          "Clearing job aids"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_001",
+          "image_002",
+          "image_003",
+          "image_004",
+          "image_005",
+          "image_007"
+        ],
+        "image_placeholders": [
+          "{{image_001}}",
+          "{{image_002}}",
+          "{{image_003}}",
+          "{{image_004}}",
+          "{{image_005}}",
+          "{{image_007}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "appendix": {
+      "candidate_id": "clearing-automatic-f13",
+      "generation_plan_id": "plan-clearing-automatic-f13",
+      "context_block_ids": [
+        "ctx-clearing-automatic-f13-page-1-block-4",
+        "ctx-clearing-automatic-f13-page-1-block-5",
+        "ctx-clearing-automatic-f13-page-7-block-7",
+        "ctx-clearing-automatic-f13-page-7-block-2",
+        "ctx-clearing-automatic-f13-page-7-block-5"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          1,
+          7
+        ],
+        "source_unit_ids": [
+          "page-1",
+          "page-7"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-5",
+          "ctx-clearing-automatic-f13-page-7-block-7",
+          "ctx-clearing-automatic-f13-page-7-block-2",
+          "ctx-clearing-automatic-f13-page-7-block-5"
+        ],
+        "evidence_ids": [
+          "Clearing job aids"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [],
+        "image_placeholders": [],
+        "table_ids": []
+      },
+      "image_ids": [],
+      "table_ids": [],
+      "notes": []
+    },
+    "l4_instructional_content": {
+      "candidate_id": "clearing-automatic-f13",
+      "generation_plan_id": "plan-clearing-automatic-f13",
+      "context_block_ids": [
+        "ctx-clearing-automatic-f13-page-1-block-1",
+        "ctx-clearing-automatic-f13-page-1-block-2",
+        "ctx-clearing-automatic-f13-page-1-block-3",
+        "ctx-clearing-automatic-f13-page-1-block-4",
+        "ctx-clearing-automatic-f13-page-1-block-5",
+        "ctx-clearing-automatic-f13-page-1-block-6",
+        "ctx-clearing-automatic-f13-page-1-block-7",
+        "ctx-clearing-automatic-f13-page-1-block-8",
+        "ctx-clearing-automatic-f13-page-1-block-9",
+        "ctx-clearing-automatic-f13-page-1-block-10",
+        "ctx-clearing-automatic-f13-page-1-block-11",
+        "ctx-clearing-automatic-f13-page-2-block-4",
+        "ctx-clearing-automatic-f13-page-2-block-7",
+        "ctx-clearing-automatic-f13-page-3-block-2",
+        "ctx-clearing-automatic-f13-page-3-block-5",
+        "ctx-clearing-automatic-f13-page-3-block-7",
+        "ctx-clearing-automatic-f13-page-5-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-4",
+        "ctx-clearing-automatic-f13-page-6-block-6",
+        "ctx-clearing-automatic-f13-page-7-block-5",
+        "ctx-clearing-automatic-f13-page-2-block-1",
+        "ctx-clearing-automatic-f13-page-3-block-1",
+        "ctx-clearing-automatic-f13-page-3-block-3",
+        "ctx-clearing-automatic-f13-page-3-block-4",
+        "ctx-clearing-automatic-f13-page-3-block-6",
+        "ctx-clearing-automatic-f13-page-4-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-1",
+        "ctx-clearing-automatic-f13-page-6-block-8",
+        "ctx-clearing-automatic-f13-page-7-block-1",
+        "ctx-clearing-automatic-f13-page-7-block-2",
+        "ctx-clearing-automatic-f13-page-7-block-4",
+        "ctx-clearing-automatic-f13-page-2-block-8",
+        "ctx-clearing-automatic-f13-page-5-block-2",
+        "ctx-clearing-automatic-f13-page-3-block-8",
+        "ctx-clearing-automatic-f13-page-2-block-2",
+        "ctx-clearing-automatic-f13-page-2-block-3",
+        "ctx-clearing-automatic-f13-page-6-block-7",
+        "ctx-clearing-automatic-f13-page-7-block-7",
+        "ctx-clearing-automatic-f13-page-6-block-3",
+        "ctx-clearing-automatic-f13-page-6-block-5"
+      ],
+      "source_traceability": {
+        "source_pages": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "source_unit_ids": [
+          "page-1",
+          "page-2",
+          "page-3",
+          "page-5",
+          "page-6"
+        ],
+        "text_span_ids": [
+          "ctx-clearing-automatic-f13-page-1-block-1",
+          "ctx-clearing-automatic-f13-page-1-block-3",
+          "ctx-clearing-automatic-f13-page-1-block-4",
+          "ctx-clearing-automatic-f13-page-1-block-6",
+          "ctx-clearing-automatic-f13-page-1-block-7",
+          "ctx-clearing-automatic-f13-page-1-block-8",
+          "ctx-clearing-automatic-f13-page-1-block-9",
+          "ctx-clearing-automatic-f13-page-1-block-10",
+          "ctx-clearing-automatic-f13-page-1-block-11",
+          "ctx-clearing-automatic-f13-page-2-block-2",
+          "ctx-clearing-automatic-f13-page-2-block-3",
+          "ctx-clearing-automatic-f13-page-2-block-4",
+          "ctx-clearing-automatic-f13-page-2-block-7",
+          "ctx-clearing-automatic-f13-page-2-block-8",
+          "ctx-clearing-automatic-f13-page-3-block-1",
+          "ctx-clearing-automatic-f13-page-3-block-2",
+          "ctx-clearing-automatic-f13-page-3-block-3",
+          "ctx-clearing-automatic-f13-page-3-block-4",
+          "ctx-clearing-automatic-f13-page-3-block-5",
+          "ctx-clearing-automatic-f13-page-3-block-7",
+          "ctx-clearing-automatic-f13-page-5-block-1",
+          "ctx-clearing-automatic-f13-page-5-block-2",
+          "ctx-clearing-automatic-f13-page-6-block-3",
+          "ctx-clearing-automatic-f13-page-6-block-4",
+          "ctx-clearing-automatic-f13-page-6-block-5",
+          "ctx-clearing-automatic-f13-page-6-block-6",
+          "ctx-clearing-automatic-f13-page-6-block-7"
+        ],
+        "evidence_ids": [
+          "Clearing job aids"
+        ],
+        "boundary_range_ids": [],
+        "image_ids": [
+          "image_006"
+        ],
+        "image_placeholders": [
+          "{{image_006}}"
+        ],
+        "table_ids": []
+      },
+      "image_ids": [
+        "image_006"
+      ],
+      "table_ids": [],
+      "notes": []
+    },
+    "image_placements": {
+      "image_006": {
+        "candidate_id": "clearing-automatic-f13",
+        "generation_plan_id": "plan-clearing-automatic-f13",
+        "context_block_ids": [],
+        "source_traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "ctx-clearing-automatic-f13-page-6-block-4",
+            "ctx-clearing-automatic-f13-page-6-block-5",
+            "ctx-clearing-automatic-f13-page-6-block-6"
+          ],
+          "evidence_ids": [
+            "Clearing job aids"
+          ],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [
+          "image_006"
+        ],
+        "table_ids": [],
+        "notes": []
+      }
+    },
+    "validation_statements": [
+      {
+        "candidate_id": "clearing-automatic-f13",
+        "generation_plan_id": "plan-clearing-automatic-f13",
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-3-block-5",
+          "ctx-clearing-automatic-f13-page-5-block-1"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            3,
+            5
+          ],
+          "source_unit_ids": [
+            "page-3",
+            "page-5"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [
+            "image_004"
+          ],
+          "image_placeholders": [
+            "{{image_004}}"
+          ],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ],
+    "warnings_and_tips": [
+      {
+        "candidate_id": "clearing-automatic-f13",
+        "generation_plan_id": "plan-clearing-automatic-f13",
+        "context_block_ids": [
+          "ctx-clearing-automatic-f13-page-2-block-8",
+          "ctx-clearing-automatic-f13-page-5-block-2"
+        ],
+        "source_traceability": {
+          "source_pages": [
+            2,
+            5
+          ],
+          "source_unit_ids": [
+            "page-2",
+            "page-5"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        },
+        "image_ids": [],
+        "table_ids": [],
+        "notes": []
+      }
+    ]
+  },
+  "quality_validation": {
+    "completeness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "groundedness": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "procedure_integrity": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "image_placement": {
+      "status": "passed",
+      "findings": [],
+      "notes": []
+    },
+    "coverage_report": [
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-1",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-1",
+        "explanation": "Job Aid for clearing in ECC and S4 SAP systems.",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-2",
+        "explanation": "Within ECC and S4 SAP systems open item manged GL accounts can be cleared in three ways",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-3",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-3",
+        "explanation": "Automatic clearing via batch jobs which is normally done twice a day and during the period end close",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-4",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-4",
+        "explanation": "Automatic clearing � manually triggered by the user � F.13 t-code",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-5",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-5",
+        "explanation": "Manual clearing by a user � F-03 t-code",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-6",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-6",
+        "explanation": "In order to run automatic clearing outside of the batch jobs",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-7",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-7",
+        "explanation": "Go into t-code F.13",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-8",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-8",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-8",
+        "explanation": "Enter minimum of",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-9",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-9",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-9",
+        "explanation": "Company code",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-10",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-10",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-10",
+        "explanation": "GL account",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-1-block-11",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-1-block-11",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-1-block-11",
+        "explanation": "Clearing date",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-2-block-4",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-2-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-2-block-4",
+        "explanation": "In order to get the most detail when running this you should include and tick the following",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-2-block-7",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-2-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-2-block-7",
+        "explanation": "Include suppl. account assignment",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-3-block-2",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-3-block-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-3-block-2",
+        "explanation": "Documents that can be cleared",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-3-block-5",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-3-block-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-3-block-5",
+        "explanation": "Output details will appear on the run as follows.",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-3-block-7",
+        "item_type": "context:input_requirement",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-3-block-7",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-3-block-7",
+        "explanation": "In the above there are no balances by assignment that are zero so no clearing could take place",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-5-block-1",
+        "item_type": "context:validation",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-5-block-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-5-block-1",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP financial accounting report screen titled \"Detail list of open and cleared items\" for SUN VALLEY FOODS LTD, showing company code 1036 and ",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [
+            "page-5"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [
+            "image_004"
+          ],
+          "image_placeholders": [
+            "{{image_004}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-6-block-4",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-6-block-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-6-block-4",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a software application banner or status message stating 'This program run is a production run' alongside a yellow warning icon, which suggests the s",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-ctx-clearing-automatic-f13-page-6-block-6",
+        "item_type": "context:core_instruction",
+        "source_reference_id": "ctx-clearing-automatic-f13-page-6-block-6",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "ctx-clearing-automatic-f13-page-6-block-6",
+        "explanation": "Normally you will also get a prompt to tell you that this runs through an automated batch job as well.",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-automatic-f13-1",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-automatic-f13-1",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-automatic-f13-1",
+        "explanation": "Plan source instructions from page 1. Job Aid for clearing in ECC and S4 SAP systems.; Within ECC and S4 SAP systems open item manged GL accounts can be cleared in three ways; Automatic clearing via batch jobs which is n",
+        "traceability": {
+          "source_pages": [
+            1
+          ],
+          "source_unit_ids": [
+            "page-1"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-automatic-f13-2",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-automatic-f13-2",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-automatic-f13-2",
+        "explanation": "Plan source instructions from page 2. In order to get the most detail when running this you should include and tick the following; Include suppl. account assignment",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [
+            "page-2"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-automatic-f13-3",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-automatic-f13-3",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-automatic-f13-3",
+        "explanation": "Plan source instructions from page 3. Documents that can be cleared; In the above there are no balances by assignment that are zero so no clearing could take place",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [
+            "page-3"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-automatic-f13-4",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-automatic-f13-4",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-automatic-f13-4",
+        "explanation": "Plan source instructions from page 6. [IMAGE BLOCK] Image type: screenshot Image description: The image shows a software application banner or status message stating 'This program run is a production run' alongside a yel",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [
+            "page-6"
+          ],
+          "text_span_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "evidence_ids": [
+            "clearing-f13-inputs",
+            "clearing-f13-output-control",
+            "clearing-f13-overview",
+            "clearing-f13-screen"
+          ],
+          "boundary_range_ids": [
+            "clearing-automatic-f13-core-1"
+          ],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-step-clearing-automatic-f13-5",
+        "item_type": "procedure_step_group",
+        "source_reference_id": "step-clearing-automatic-f13-5",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "step-clearing-automatic-f13-5",
+        "explanation": "Plan source instructions from page 7. To clear in these circumstances a journal enter will need to be made using an FBB1 to enter debit lines to offset the documents with trading partner and partner profit centre and the",
+        "traceability": {
+          "source_pages": [
+            7
+          ],
+          "source_unit_ids": [
+            "page-7"
+          ],
+          "text_span_ids": [
+            "clearing-fagll03-support",
+            "clearing-fb02-condition",
+            "clearing-fbb1-mention"
+          ],
+          "evidence_ids": [
+            "clearing-fagll03-support",
+            "clearing-fb02-condition",
+            "clearing-fbb1-mention"
+          ],
+          "boundary_range_ids": [
+            "clearing-assignment-correction-fb02-transition-1",
+            "clearing-automatic-f13-transition-1",
+            "clearing-fagll03-investigation-support-unresolved-1",
+            "clearing-fbb1-journal-support-unresolved-1"
+          ],
+          "image_ids": [],
+          "image_placeholders": [],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_001",
+        "item_type": "image",
+        "source_reference_id": "image_001",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screen for the Automatic Clearing process, likely used by an accounting or shared services team to automatically ",
+        "traceability": {
+          "source_pages": [
+            2
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_001"
+          ],
+          "image_placeholders": [
+            "{{image_001}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_002",
+        "item_type": "image",
+        "source_reference_id": "image_002",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP-style ERP report screenshot for an Automatic Clearing test run, likely used by finance or accounting teams to review open and cleared gene",
+        "traceability": {
+          "source_pages": [
+            3
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_002"
+          ],
+          "image_placeholders": [
+            "{{image_002}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_003",
+        "item_type": "image",
+        "source_reference_id": "image_003",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP financial accounting screenshot for the Automatic Clearing transaction, likely used by an accounting or finance operations team to cle",
+        "traceability": {
+          "source_pages": [
+            4
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_003"
+          ],
+          "image_placeholders": [
+            "{{image_003}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_004",
+        "item_type": "image",
+        "source_reference_id": "image_004",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP financial accounting report screen titled \"Detail list of open and cleared items\" for SUN VALLEY FOODS LTD, showing company code 1036 and ",
+        "traceability": {
+          "source_pages": [
+            5
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_004"
+          ],
+          "image_placeholders": [
+            "{{image_004}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_005",
+        "item_type": "image",
+        "source_reference_id": "image_005",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP finance/accounting system report or spool screenshot for an Automatic Clearing test run at SUN VALLEY FOODS LTD, showing a detailed list o",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_005"
+          ],
+          "image_placeholders": [
+            "{{image_005}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_006",
+        "item_type": "image",
+        "source_reference_id": "image_006",
+        "required": true,
+        "status": "rewritten",
+        "generated_content_reference": "image_006",
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: The image shows a software application banner or status message stating 'This program run is a production run' alongside a yellow warning icon, which suggests the s",
+        "traceability": {
+          "source_pages": [
+            6
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_006"
+          ],
+          "image_placeholders": [
+            "{{image_006}}"
+          ],
+          "table_ids": []
+        }
+      },
+      {
+        "coverage_item_id": "coverage-image_007",
+        "item_type": "image",
+        "source_reference_id": "image_007",
+        "required": false,
+        "status": "missing",
+        "generated_content_reference": null,
+        "explanation": "[IMAGE BLOCK] Image type: screenshot Image description: This appears to be an SAP ERP screenshot showing an Automatic Clearing update run error log for Sun Valley Foods Ltd, likely from the finance or accounts receivable",
+        "traceability": {
+          "source_pages": [
+            7
+          ],
+          "source_unit_ids": [],
+          "text_span_ids": [],
+          "evidence_ids": [],
+          "boundary_range_ids": [],
+          "image_ids": [
+            "image_007"
+          ],
+          "image_placeholders": [
+            "{{image_007}}"
+          ],
+          "table_ids": []
+        }
+      }
+    ],
+    "repair_attempt_count": 0,
+    "validation_passed": true,
+    "summary": "All normalized L4 quality checks passed."
+  },
+  "review_flags": [],
+  "metadata": {
+    "source_file_type": "docx",
+    "page_count": 25,
+    "processed_text_path": "temp\\Clearing job aids\\Processed\\text.txt",
+    "processed_images_dir": "temp\\Clearing job aids\\Processed\\images",
+    "source_document_id": "Clearing job aids",
+    "source_schema_version": null,
+    "used_ai": true,
+    "ai_model_name": "gpt-5.5",
+    "retry_count": 0,
+    "repair_attempt_count": 0,
+    "notes": [
+      "The available instructions identify the minimum F.13 inputs but do not specify all SAP screen field names or button names for executing test and live runs.",
+      "The date-selection guidance confirms that Date from most recent document should be left blank when a clearing date is entered; it does not provide a complete alternative date-selection path when no clearing date is entered.",
+      "The FBB1 correction guidance is limited to the known circumstance where debit lines are needed to offset documents with trading partner-related information; detailed FBB1 posting steps are not included."
+    ]
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "document_id": "CFIN ZFIN60 job Aid",
+  "source_file_name": "CFIN ZFIN60 job Aid.pdf",
+  "source_file_path": "inputs\\testing data\\CFIN reports\\CFIN ZFIN60 job Aid.pdf",
+  "raw_copy_path": "temp\\CFIN ZFIN60 job Aid\\Raw\\document.pdf",
+  "processed_text_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\text.txt",
+  "processed_images_dir": "temp\\CFIN ZFIN60 job Aid\\Processed\\images",
+  "file_type": "pdf",
+  "page_count": 6,
+  "pages": [
+    {
+      "page_number": 1,
+      "text_length": 1374,
+      "image_count_detected": 1,
+      "image_count_unique": 1,
+      "block_count": 25
+    },
+    {
+      "page_number": 2,
+      "text_length": 1489,
+      "image_count_detected": 1,
+      "image_count_unique": 1,
+      "block_count": 20
+    },
+    {
+      "page_number": 3,
+      "text_length": 227,
+      "image_count_detected": 18,
+      "image_count_unique": 13,
+      "block_count": 38
+    },
+    {
+      "page_number": 4,
+      "text_length": 1499,
+      "image_count_detected": 2,
+      "image_count_unique": 1,
+      "block_count": 10
+    },
+    {
+      "page_number": 5,
+      "text_length": 1001,
+      "image_count_detected": 10,
+      "image_count_unique": 5,
+      "block_count": 35
+    },
+    {
+      "page_number": 6,
+      "text_length": 663,
+      "image_count_detected": 3,
+      "image_count_unique": 1,
+      "block_count": 15
+    }
+  ],
+  "images": [
+    {
+      "image_id": "image_001",
+      "placeholder": "{{image_001}}",
+      "page_number": 1,
+      "bbox": [
+        259.70001220703125,
+        123.780029296875,
+        368.95001220703125,
+        172.530029296875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_001.jpeg",
+      "sha256": "9a4034e159ce234e35664f52fe51375f9aceb951b539cc8dd9579253cdb5894c",
+      "width": 210,
+      "height": 94,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_002",
+      "placeholder": "{{image_002}}",
+      "page_number": 2,
+      "bbox": [
+        12.800000190734863,
+        18.149974822998047,
+        74.33599853515625,
+        51.8499755859375
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_002.jpeg",
+      "sha256": "f970d030a0b6c9a7aec39c4ae21dbf3af242714ca6ae0a14e3fde1848b049d24",
+      "width": 171,
+      "height": 93,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_004",
+      "placeholder": "{{image_004}}",
+      "page_number": 3,
+      "bbox": [
+        31.450000762939453,
+        88.1199951171875,
+        600.7000122070312,
+        309.2200012207031
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_004.jpeg",
+      "sha256": "907b7aa350e9dae6ac67d36484d0d77f20be2e553b15e74df5c91e26ad7f56ef",
+      "width": 1017,
+      "height": 395,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_005",
+      "placeholder": "{{image_005}}",
+      "page_number": 3,
+      "bbox": [
+        28.040000915527344,
+        324.6199951171875,
+        597.25,
+        498.30999755859375
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_005.jpeg",
+      "sha256": "7fb87ff70b79ca586b36ade6b09a5c84d1df39edf95c2d2efaeb19c62313177e",
+      "width": 1029,
+      "height": 314,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_006",
+      "placeholder": "{{image_006}}",
+      "page_number": 3,
+      "bbox": [
+        598.2000122070312,
+        490.32000732421875,
+        601.4400024414062,
+        505.32000732421875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_006.png",
+      "sha256": "3a3803ede23cb66b044b20062995f420cfc68fc42b24e7ba58e507a26077728e",
+      "width": 9,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_008",
+      "placeholder": "{{image_008}}",
+      "page_number": 3,
+      "bbox": [
+        27.360000610351562,
+        517.3199462890625,
+        57.599998474121094,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_008.png",
+      "sha256": "5322ca4c8b9592926a8cd8d56357ef37a8b2530ccc2d859f845532b4c87f23aa",
+      "width": 83,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_009",
+      "placeholder": "{{image_009}}",
+      "page_number": 3,
+      "bbox": [
+        50.15999984741211,
+        517.3199462890625,
+        53.880001068115234,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_009.png",
+      "sha256": "14009f91191923680e7d737a5fe859ec47d764f7b3a16359b3caafed265833ce",
+      "width": 10,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_010",
+      "placeholder": "{{image_010}}",
+      "page_number": 3,
+      "bbox": [
+        52.91999816894531,
+        517.3199462890625,
+        453.719970703125,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_010.png",
+      "sha256": "b290ec2fc163a7529bc8a494b9ccb096a27ae352dbc06714061a5df4e122e332",
+      "width": 1113,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_012",
+      "placeholder": "{{image_012}}",
+      "page_number": 3,
+      "bbox": [
+        362.8800048828125,
+        517.3199462890625,
+        371.0400085449219,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_012.png",
+      "sha256": "fb978c097dc9f9df5efb63edef4ff2ca33ca8acd28c531cfeef10ff6ce4aede5",
+      "width": 22,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_013",
+      "placeholder": "{{image_013}}",
+      "page_number": 3,
+      "bbox": [
+        369.0,
+        517.3199462890625,
+        390.6000061035156,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_013.png",
+      "sha256": "f6bdb54b0a6ecf923793b94167f07b6997c0da352fa57800f9cd772e1acc96f8",
+      "width": 60,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_014",
+      "placeholder": "{{image_014}}",
+      "page_number": 3,
+      "bbox": [
+        385.32000732421875,
+        517.3199462890625,
+        400.08001708984375,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_014.png",
+      "sha256": "46da1de80255248cfb38d5c54aec25a983f2d8860e27fae05a12a6410dc20173",
+      "width": 40,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_015",
+      "placeholder": "{{image_015}}",
+      "page_number": 3,
+      "bbox": [
+        396.3599853515625,
+        517.3199462890625,
+        479.03997802734375,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_015.png",
+      "sha256": "2fc459292b2049e45c4b66060bdf1d0e9e1cce43ceebe2b505b783fd66234e3f",
+      "width": 229,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_016",
+      "placeholder": "{{image_016}}",
+      "page_number": 3,
+      "bbox": [
+        458.5199890136719,
+        517.3199462890625,
+        513.239990234375,
+        532.0799560546875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_016.png",
+      "sha256": "759350080218815e324ae198dd0c726b787dd247a069d741c51d550f928029a4",
+      "width": 151,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_018",
+      "placeholder": "{{image_018}}",
+      "page_number": 3,
+      "bbox": [
+        354.6000061035156,
+        519.0,
+        362.0400085449219,
+        531.47998046875
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_018.png",
+      "sha256": "54dbbc6ded0c1f39807cee8c018d67b3a956f65f67d31048528ccae179d59337",
+      "width": 20,
+      "height": 34,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_019",
+      "placeholder": "{{image_019}}",
+      "page_number": 3,
+      "bbox": [
+        28.040000915527344,
+        529.2449951171875,
+        586.6099853515625,
+        627.239990234375
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_019.jpeg",
+      "sha256": "b85358f42da603d2e3e143b18760556df2e6db21f9e587e0ae733457d64860b7",
+      "width": 1851,
+      "height": 291,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_022",
+      "placeholder": "{{image_022}}",
+      "page_number": 4,
+      "bbox": [
+        63.349998474121094,
+        497.6809997558594,
+        551.0,
+        701.3809814453125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_022.png",
+      "sha256": "43086220a3fdd7c4a9b7cc5204dea9100b29b0aaccf4b01e4a176d9ec6c6f2eb",
+      "width": 948,
+      "height": 396,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_024",
+      "placeholder": "{{image_024}}",
+      "page_number": 5,
+      "bbox": [
+        63.31800079345703,
+        221.030029296875,
+        600.5379638671875,
+        439.6000061035156
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_024.jpeg",
+      "sha256": "679aeba363538329d82d639261b9ef77e545af6403c3f885a5896465d596cae2",
+      "width": 1875,
+      "height": 720,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_027",
+      "placeholder": "{{image_027}}",
+      "page_number": 5,
+      "bbox": [
+        63.36000061035156,
+        461.8800048828125,
+        127.91999816894531,
+        476.8800048828125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_027.png",
+      "sha256": "8a1e40b535b7b187679134b7d3a3a6f508e0cdab3cf614d8b75094f29bf00310",
+      "width": 179,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_028",
+      "placeholder": "{{image_028}}",
+      "page_number": 5,
+      "bbox": [
+        111.95999908447266,
+        461.8800048828125,
+        157.9199981689453,
+        476.8800048828125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_028.png",
+      "sha256": "e40b26ad0c6a439da3474ea327c241344359f69f3f9651a57b33de2f537249f6",
+      "width": 127,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_030",
+      "placeholder": "{{image_030}}",
+      "page_number": 5,
+      "bbox": [
+        149.0399932861328,
+        461.8800048828125,
+        218.87998962402344,
+        476.8800048828125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_030.png",
+      "sha256": "8db79123ac86eaa11a19d85c6fdd015ad6e1d3f87621aeb171d670817811f882",
+      "width": 194,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_031",
+      "placeholder": "{{image_031}}",
+      "page_number": 5,
+      "bbox": [
+        201.60000610351562,
+        461.8800048828125,
+        277.44000244140625,
+        476.8800048828125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_031.png",
+      "sha256": "dd9226d7ffcf5080f6f8f6097207bc6c7c31d6484a3264f6f3353a69d5c78c19",
+      "width": 210,
+      "height": 41,
+      "extension": "png",
+      "ocr_text": null,
+      "visual_description": null
+    },
+    {
+      "image_id": "image_034",
+      "placeholder": "{{image_034}}",
+      "page_number": 6,
+      "bbox": [
+        63.29999923706055,
+        261.09100341796875,
+        593.0399780273438,
+        356.92999267578125
+      ],
+      "saved_path": "temp\\CFIN ZFIN60 job Aid\\Processed\\images\\image_034.jpeg",
+      "sha256": "7417c63278c6612a0dc524898a172adc577edb33acff9533546faa2814fb1f85",
+      "width": 1633,
+      "height": 275,
+      "extension": "jpeg",
+      "ocr_text": null,
+      "visual_description": null
+    }
+  ],
+  "summary": {
+    "total_pages": 6,
+    "total_images_detected": 35,
+    "total_images_saved": 22,
+    "total_duplicate_images_removed_from_text": 13,
+    "full_text_length": 6837,
+    "deduplicate_images": true
+  },
+  "document_base_len": 6837
+}

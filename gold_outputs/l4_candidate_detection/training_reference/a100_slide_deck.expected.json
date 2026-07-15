@@ -1,0 +1,354 @@
+{
+  "schema_version": "l4_candidate_detection.v1",
+  "status": "draft_requires_manual_review",
+  "document_id": "A100 slide deck",
+  "source_file_name": "A100 slide deck.pptx",
+  "document_role": {
+    "primary_role": "training_reference",
+    "roles": [
+      "training_reference"
+    ],
+    "status": "completed",
+    "confidence": {
+      "score": 0.86,
+      "label": "high",
+      "rationale": "Slide deck is training/reference material rather than a clean procedural job aid."
+    },
+    "evidence_ids": [
+      "a100-objectives",
+      "a100-purpose"
+    ],
+    "notes": [
+      "Slide deck is training/reference material rather than a clean procedural job aid."
+    ]
+  },
+  "detected_candidates": [
+    {
+      "candidate_id": "a100-account-usage-guidance-reference",
+      "candidate_title": "A100 Account Usage Guidance",
+      "process_name": "A100 account usage and profit center guidance",
+      "candidate_type": "reference_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / Profit Center Accounting",
+      "source_pages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "a100-purpose",
+          "evidence_type": "text_span",
+          "page_number": 15,
+          "source_unit_id": "page-15",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Why does A100 profit center exist?",
+          "text_snippet": "A100 is the SAP admin profit center intended for Operating Cash & Equity use only.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "a100-equity-accounts",
+          "evidence_type": "bullet_list",
+          "page_number": 16,
+          "source_unit_id": "page-16",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Equity accounts used in A100",
+          "text_snippet": "Certain equity G/L accounts are booked in A100.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "a100-cash-accounts",
+          "evidence_type": "bullet_list",
+          "page_number": 19,
+          "source_unit_id": "page-19",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Cash accounts used in A100",
+          "text_snippet": "All cash accounts should be booked in A100.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The source contains useful A100 account guidance but not an executable procedure.",
+      "procedural_strength": {
+        "score": 0.32,
+        "label": "low",
+        "rationale": "Content is conceptual/reference-heavy."
+      },
+      "confidence": {
+        "score": 0.68,
+        "label": "medium",
+        "rationale": "Reference candidate is useful but not directly generatable."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "low",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 15,
+          "end_page": 24,
+          "included_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "a100-purpose",
+          "end_evidence_id": "a100-cash-accounts",
+          "rationale": "Pages 15-24 are A100 account reference content.",
+          "confidence": {
+            "score": 0.62,
+            "label": "high",
+            "rationale": "Pages 15-24 are A100 account reference content."
+          }
+        }
+      ],
+      "missing_information": [
+        "Executable steps",
+        "Primary system/application",
+        "Validation outcome"
+      ],
+      "review_flags": [
+        {
+          "code": "mostly_training_material",
+          "severity": "warning",
+          "message": "Candidate is reference/training content, not a job aid.",
+          "evidence_ids": [
+            "a100-purpose"
+          ]
+        }
+      ],
+      "rejection_reason": null
+    },
+    {
+      "candidate_id": "a100-reconciliation-responsibilities-reference",
+      "candidate_title": "A100 Reconciliation Responsibilities",
+      "process_name": "A100 profit center review and reconciliation responsibilities",
+      "candidate_type": "reference_candidate",
+      "primary_t_code_or_app": null,
+      "supporting_t_codes_or_apps": [],
+      "business_domain": "Record-to-Report / Reconciliation",
+      "source_pages": [
+        9,
+        35,
+        36
+      ],
+      "evidence_spans": [
+        {
+          "evidence_id": "a100-objectives",
+          "evidence_type": "bullet_list",
+          "page_number": 9,
+          "source_unit_id": "page-9",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Course Objectives",
+          "text_snippet": "Understand the requirements for reconciling A100.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "a100-reconciliation-requirements",
+          "evidence_type": "text_span",
+          "page_number": 35,
+          "source_unit_id": "page-35",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Reconciliation requirements",
+          "text_snippet": "All balance sheet accounts with balances in A100 must be reconciled according to policy.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        },
+        {
+          "evidence_id": "a100-action-points",
+          "evidence_type": "bullet_list",
+          "page_number": 36,
+          "source_unit_id": "page-36",
+          "line_start": null,
+          "line_end": null,
+          "heading": "Action points prior to quarter-end close",
+          "text_snippet": "Ensure cash balances are booked with correct PPC/trading partner and reconciled with counterparties.",
+          "image_id": null,
+          "image_placeholder": null,
+          "image_description": null,
+          "table_reference": null,
+          "confidence": {
+            "score": 0.86,
+            "label": "high",
+            "rationale": "Evidence directly supports the record."
+          }
+        }
+      ],
+      "evidence_summary": "The deck states reconciliation responsibilities and timing but does not provide step-by-step system execution.",
+      "procedural_strength": {
+        "score": 0.36,
+        "label": "low",
+        "rationale": "Responsibilities are clear but executable workflow is missing."
+      },
+      "confidence": {
+        "score": 0.66,
+        "label": "medium",
+        "rationale": "Potential L4 direction requires human review."
+      },
+      "should_generate_l4": false,
+      "generation_priority": "low",
+      "downstream_boundary_hints": [
+        {
+          "start_page": 34,
+          "end_page": 36,
+          "included_pages": [
+            34,
+            35,
+            36
+          ],
+          "excluded_pages": [],
+          "start_evidence_id": "a100-objectives",
+          "end_evidence_id": "a100-action-points",
+          "rationale": "Pages 34-36 contain reconciliation reference content.",
+          "confidence": {
+            "score": 0.6,
+            "label": "high",
+            "rationale": "Pages 34-36 contain reconciliation reference content."
+          }
+        }
+      ],
+      "missing_information": [
+        "Step sequence",
+        "System of record",
+        "Screenshots",
+        "Completion criteria"
+      ],
+      "review_flags": [
+        {
+          "code": "missing_steps",
+          "severity": "warning",
+          "message": "No executable step sequence is present.",
+          "evidence_ids": [
+            "a100-reconciliation-requirements"
+          ]
+        },
+        {
+          "code": "requires_human_review",
+          "severity": "warning",
+          "message": "Human review is needed before deciding whether to author an L4.",
+          "evidence_ids": [
+            "a100-action-points"
+          ]
+        }
+      ],
+      "rejection_reason": null
+    }
+  ],
+  "rejected_candidates": [],
+  "non_l4_mentions": [],
+  "global_supporting_processes": [],
+  "review_flags": [
+    {
+      "code": "mostly_training_material",
+      "severity": "warning",
+      "message": "The document is a training deck.",
+      "evidence_ids": [
+        "a100-objectives"
+      ]
+    },
+    {
+      "code": "missing_steps",
+      "severity": "warning",
+      "message": "Potential L4 directions lack executable steps.",
+      "evidence_ids": [
+        "a100-reconciliation-requirements"
+      ]
+    },
+    {
+      "code": "requires_human_review",
+      "severity": "warning",
+      "message": "Candidate directions require manual review.",
+      "evidence_ids": [
+        "a100-action-points"
+      ]
+    }
+  ],
+  "confidence_summary": {
+    "score": 0.72,
+    "label": "high",
+    "rationale": "The output captures reference candidates without allowing generation from weak procedural evidence."
+  },
+  "traceability_summary": {
+    "candidate_count": 2,
+    "generatable_candidate_count": 0,
+    "rejected_candidate_count": 0,
+    "non_l4_mention_count": 0,
+    "evidence_span_count": 6,
+    "pages_with_evidence_count": 6,
+    "image_evidence_count": 0,
+    "table_evidence_count": 0,
+    "has_page_traceability": true,
+    "has_visual_traceability": false,
+    "coverage_notes": [
+      "Example output uses representative extracted pages and source evidence."
+    ]
+  },
+  "metadata": {
+    "source_file_type": "pptx",
+    "page_count": 43,
+    "processed_text_path": "temp/A100 slide deck/Processed/text.txt",
+    "processed_images_dir": "temp/A100 slide deck/Processed/images",
+    "source_document_id": "A100 slide deck",
+    "source_schema_version": null,
+    "notes": [
+      "Draft placeholder copied from contract example; requires manual business review."
+    ]
+  }
+}

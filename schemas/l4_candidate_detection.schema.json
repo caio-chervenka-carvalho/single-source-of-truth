@@ -1,0 +1,1032 @@
+{
+  "$defs": {
+    "BoundaryHint": {
+      "additionalProperties": false,
+      "description": "Initial source-boundary hint for downstream boundary detection.",
+      "properties": {
+        "start_page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Likely start page.",
+          "title": "Start Page"
+        },
+        "end_page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Likely end page.",
+          "title": "End Page"
+        },
+        "included_pages": {
+          "description": "Pages likely included in the candidate boundary.",
+          "items": {
+            "type": "integer"
+          },
+          "title": "Included Pages",
+          "type": "array"
+        },
+        "excluded_pages": {
+          "description": "Pages likely excluded from the candidate boundary.",
+          "items": {
+            "type": "integer"
+          },
+          "title": "Excluded Pages",
+          "type": "array"
+        },
+        "start_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Evidence ID likely marking the candidate start.",
+          "title": "Start Evidence Id"
+        },
+        "end_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Evidence ID likely marking the candidate end.",
+          "title": "End Evidence Id"
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Reason for the boundary hint.",
+          "title": "Rationale"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in this boundary hint."
+        }
+      },
+      "required": [
+        "confidence"
+      ],
+      "title": "BoundaryHint",
+      "type": "object"
+    },
+    "CandidateType": {
+      "description": "Candidate or mention category.",
+      "enum": [
+        "primary_l4_candidate",
+        "supporting_process",
+        "reference_candidate",
+        "compound_candidate",
+        "rejected_candidate",
+        "non_l4_mention"
+      ],
+      "title": "CandidateType",
+      "type": "string"
+    },
+    "ConfidenceLabel": {
+      "description": "Qualitative confidence labels used with optional numeric scores.",
+      "enum": [
+        "very_high",
+        "high",
+        "medium",
+        "low",
+        "very_low",
+        "unknown"
+      ],
+      "title": "ConfidenceLabel",
+      "type": "string"
+    },
+    "ConfidenceScore": {
+      "additionalProperties": false,
+      "description": "Confidence score, label, and rationale for auditable decisions.",
+      "properties": {
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional numeric confidence score from 0.0 to 1.0.",
+          "title": "Score"
+        },
+        "label": {
+          "$ref": "#/$defs/ConfidenceLabel",
+          "description": "Qualitative confidence label."
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Short reason for the confidence.",
+          "title": "Rationale"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "title": "ConfidenceScore",
+      "type": "object"
+    },
+    "DecisionStatus": {
+      "description": "Status of a decision represented by an upstream or local contract record.",
+      "enum": [
+        "completed",
+        "ambiguous",
+        "abstained"
+      ],
+      "title": "DecisionStatus",
+      "type": "string"
+    },
+    "DocumentRole": {
+      "description": "Document-role categories consumed by candidate detection.",
+      "enum": [
+        "single_l4",
+        "multi_l4",
+        "training_reference",
+        "workshop_weak_source",
+        "unknown"
+      ],
+      "title": "DocumentRole",
+      "type": "string"
+    },
+    "DocumentRoleReference": {
+      "additionalProperties": false,
+      "description": "Reference to document-role classification consumed by candidate detection.",
+      "properties": {
+        "primary_role": {
+          "$ref": "#/$defs/DocumentRole",
+          "description": "Primary role assigned to the source document."
+        },
+        "roles": {
+          "description": "All applicable role labels for the source document.",
+          "items": {
+            "$ref": "#/$defs/DocumentRole"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "status": {
+          "$ref": "#/$defs/DecisionStatus",
+          "description": "Status of the document-role decision."
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in the document-role reference."
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs supporting the document-role reference.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "notes": {
+          "description": "Document-role notes.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "primary_role",
+        "status",
+        "confidence"
+      ],
+      "title": "DocumentRoleReference",
+      "type": "object"
+    },
+    "EvidenceSpan": {
+      "additionalProperties": false,
+      "description": "Traceable evidence supporting a candidate decision.",
+      "properties": {
+        "evidence_id": {
+          "description": "Stable evidence identifier within the result.",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "evidence_type": {
+          "$ref": "#/$defs/EvidenceType",
+          "description": "Type of source evidence."
+        },
+        "page_number": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based source page number, if available.",
+          "title": "Page Number"
+        },
+        "source_unit_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Stable extraction source-unit identifier, if available.",
+          "title": "Source Unit Id"
+        },
+        "line_start": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based line start in extracted text, if available.",
+          "title": "Line Start"
+        },
+        "line_end": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "One-based line end in extracted text, if available.",
+          "title": "Line End"
+        },
+        "heading": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Nearest source heading.",
+          "title": "Heading"
+        },
+        "text_snippet": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Short source text excerpt.",
+          "title": "Text Snippet"
+        },
+        "image_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Processed image identifier.",
+          "title": "Image Id"
+        },
+        "image_placeholder": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Image placeholder from extracted text, such as {{image_001}}.",
+          "title": "Image Placeholder"
+        },
+        "image_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Visual description produced by the upstream extraction pipeline.",
+          "title": "Image Description"
+        },
+        "table_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Table identifier or label.",
+          "title": "Table Reference"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence that this evidence is relevant."
+        }
+      },
+      "required": [
+        "evidence_id",
+        "evidence_type",
+        "confidence"
+      ],
+      "title": "EvidenceSpan",
+      "type": "object"
+    },
+    "EvidenceType": {
+      "description": "Source evidence category.",
+      "enum": [
+        "heading",
+        "text_span",
+        "numbered_step",
+        "bullet_list",
+        "image_placeholder",
+        "image_description",
+        "table",
+        "metadata",
+        "page_marker"
+      ],
+      "title": "EvidenceType",
+      "type": "string"
+    },
+    "GenerationPriority": {
+      "description": "Downstream L4 generation priority.",
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "none"
+      ],
+      "title": "GenerationPriority",
+      "type": "string"
+    },
+    "IssueSeverity": {
+      "description": "Severity for review flags and validation issues.",
+      "enum": [
+        "info",
+        "warning",
+        "error"
+      ],
+      "title": "IssueSeverity",
+      "type": "string"
+    },
+    "L4CandidateDetectionCandidate": {
+      "additionalProperties": false,
+      "description": "Candidate-level output from L4 candidate detection.",
+      "properties": {
+        "candidate_id": {
+          "description": "Stable unique identifier within the document result.",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "candidate_title": {
+          "description": "Human-readable proposed title or mention title.",
+          "title": "Candidate Title",
+          "type": "string"
+        },
+        "process_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Business process or action name.",
+          "title": "Process Name"
+        },
+        "candidate_type": {
+          "$ref": "#/$defs/CandidateType",
+          "description": "Candidate category."
+        },
+        "primary_t_code_or_app": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SystemReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Primary T-code, SAP app, report, or system for this candidate."
+        },
+        "supporting_t_codes_or_apps": {
+          "description": "Supporting or mention-only references.",
+          "items": {
+            "$ref": "#/$defs/SystemReference"
+          },
+          "title": "Supporting T Codes Or Apps",
+          "type": "array"
+        },
+        "business_domain": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Business domain or function.",
+          "title": "Business Domain"
+        },
+        "source_pages": {
+          "description": "Source pages that support the candidate decision.",
+          "items": {
+            "type": "integer"
+          },
+          "title": "Source Pages",
+          "type": "array"
+        },
+        "evidence_spans": {
+          "description": "Evidence spans supporting the candidate decision.",
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          },
+          "title": "Evidence Spans",
+          "type": "array"
+        },
+        "evidence_summary": {
+          "description": "Short evidence-based candidate rationale.",
+          "title": "Evidence Summary",
+          "type": "string"
+        },
+        "procedural_strength": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Confidence in the executable procedural evidence."
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceScore",
+          "description": "Overall confidence in this candidate record."
+        },
+        "should_generate_l4": {
+          "description": "Whether downstream planning/generation may proceed.",
+          "title": "Should Generate L4",
+          "type": "boolean"
+        },
+        "generation_priority": {
+          "$ref": "#/$defs/GenerationPriority",
+          "description": "Generation priority."
+        },
+        "downstream_boundary_hints": {
+          "description": "Boundary hints for the downstream boundary-detection stage.",
+          "items": {
+            "$ref": "#/$defs/BoundaryHint"
+          },
+          "title": "Downstream Boundary Hints",
+          "type": "array"
+        },
+        "missing_information": {
+          "description": "Information missing before safe downstream L4 generation.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Information",
+          "type": "array"
+        },
+        "review_flags": {
+          "description": "Candidate flags.",
+          "items": {
+            "$ref": "#/$defs/ReviewFlag"
+          },
+          "title": "Review Flags",
+          "type": "array"
+        },
+        "rejection_reason": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RejectionReason"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Structured rejection reason for rejected and non-L4 records."
+        }
+      },
+      "required": [
+        "candidate_id",
+        "candidate_title",
+        "candidate_type",
+        "evidence_summary",
+        "procedural_strength",
+        "confidence",
+        "should_generate_l4",
+        "generation_priority"
+      ],
+      "title": "L4CandidateDetectionCandidate",
+      "type": "object"
+    },
+    "L4CandidateDetectionMetadata": {
+      "additionalProperties": false,
+      "description": "Metadata copied or summarized from the processed extraction bundle.",
+      "properties": {
+        "source_file_type": {
+          "$ref": "#/$defs/SourceFileType",
+          "description": "Source file type."
+        },
+        "page_count": {
+          "description": "Total page count from extraction metadata.",
+          "minimum": 1,
+          "title": "Page Count",
+          "type": "integer"
+        },
+        "processed_text_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Path to processed text within the extraction bundle.",
+          "title": "Processed Text Path"
+        },
+        "processed_images_dir": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Path to processed images within the extraction bundle.",
+          "title": "Processed Images Dir"
+        },
+        "source_document_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional upstream source document identifier.",
+          "title": "Source Document Id"
+        },
+        "source_schema_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional upstream extraction schema version.",
+          "title": "Source Schema Version"
+        },
+        "notes": {
+          "description": "Metadata notes.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_file_type",
+        "page_count"
+      ],
+      "title": "L4CandidateDetectionMetadata",
+      "type": "object"
+    },
+    "OutputStatus": {
+      "description": "Lifecycle status for a contract output artifact.",
+      "enum": [
+        "contract_example",
+        "draft_requires_manual_review",
+        "reviewed_gold",
+        "implementation_output"
+      ],
+      "title": "OutputStatus",
+      "type": "string"
+    },
+    "RejectionReason": {
+      "additionalProperties": false,
+      "description": "Structured reason a candidate or mention should not become an L4.",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/RejectionReasonCode",
+          "description": "Standard rejection reason category."
+        },
+        "explanation": {
+          "description": "Human-readable rejection rationale.",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs supporting the rejection reason.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "explanation"
+      ],
+      "title": "RejectionReason",
+      "type": "object"
+    },
+    "RejectionReasonCode": {
+      "description": "Structured reasons why a candidate should not proceed to L4 generation.",
+      "enum": [
+        "not_procedural",
+        "supporting_reference_only",
+        "insufficient_evidence",
+        "mostly_training_material",
+        "mostly_conceptual",
+        "mostly_image_based",
+        "compound_scope",
+        "duplicate_candidate",
+        "out_of_scope",
+        "other"
+      ],
+      "title": "RejectionReasonCode",
+      "type": "string"
+    },
+    "ReviewFlag": {
+      "additionalProperties": false,
+      "description": "Standard review flag raised when evidence is incomplete or ambiguous.",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ReviewFlagCode",
+          "description": "Standard review flag category."
+        },
+        "severity": {
+          "$ref": "#/$defs/IssueSeverity",
+          "description": "Severity of the review flag."
+        },
+        "message": {
+          "description": "Reviewer-facing explanation of the flag.",
+          "title": "Message",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "description": "Evidence IDs related to this flag, when available.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "title": "ReviewFlag",
+      "type": "object"
+    },
+    "ReviewFlagCode": {
+      "description": "Standard review flag categories for candidate-detection outputs.",
+      "enum": [
+        "ambiguous_candidate",
+        "weak_procedural_evidence",
+        "multiple_processes_in_candidate",
+        "supporting_tcode_only",
+        "insufficient_boundary_evidence",
+        "missing_steps",
+        "missing_screenshots",
+        "mostly_conceptual",
+        "mostly_training_material",
+        "mostly_image_based",
+        "requires_human_review"
+      ],
+      "title": "ReviewFlagCode",
+      "type": "string"
+    },
+    "SourceFileType": {
+      "description": "Supported processed source file types.",
+      "enum": [
+        "pdf",
+        "docx",
+        "pptx",
+        "unknown"
+      ],
+      "title": "SourceFileType",
+      "type": "string"
+    },
+    "SystemReference": {
+      "additionalProperties": false,
+      "description": "Reference to a system, SAP transaction, application, report, or course.",
+      "properties": {
+        "name": {
+          "description": "Display name such as F.13, F-03, FB02, FAGLL03, or ZFIN60.",
+          "title": "Name",
+          "type": "string"
+        },
+        "reference_type": {
+          "$ref": "#/$defs/SystemReferenceType",
+          "description": "Type of referenced system artifact."
+        },
+        "role": {
+          "$ref": "#/$defs/SystemReferenceRole",
+          "description": "How this reference relates to the candidate."
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional description of why the reference matters.",
+          "title": "Description"
+        }
+      },
+      "required": [
+        "name",
+        "reference_type",
+        "role"
+      ],
+      "title": "SystemReference",
+      "type": "object"
+    },
+    "SystemReferenceRole": {
+      "description": "Role a system reference plays in a candidate decision.",
+      "enum": [
+        "primary",
+        "supporting",
+        "mentioned_only"
+      ],
+      "title": "SystemReferenceRole",
+      "type": "string"
+    },
+    "SystemReferenceType": {
+      "description": "Type of referenced enterprise system, transaction, app, or artifact.",
+      "enum": [
+        "t_code",
+        "sap_app",
+        "report",
+        "system",
+        "course",
+        "other"
+      ],
+      "title": "SystemReferenceType",
+      "type": "string"
+    },
+    "TraceabilitySummary": {
+      "additionalProperties": false,
+      "description": "Summary of source traceability coverage for candidate detection.",
+      "properties": {
+        "candidate_count": {
+          "description": "Total candidate, rejected, and mention count.",
+          "minimum": 0,
+          "title": "Candidate Count",
+          "type": "integer"
+        },
+        "generatable_candidate_count": {
+          "description": "Number of candidates with should_generate_l4=true.",
+          "minimum": 0,
+          "title": "Generatable Candidate Count",
+          "type": "integer"
+        },
+        "rejected_candidate_count": {
+          "description": "Rejected candidate count.",
+          "minimum": 0,
+          "title": "Rejected Candidate Count",
+          "type": "integer"
+        },
+        "non_l4_mention_count": {
+          "description": "Non-L4 mention count.",
+          "minimum": 0,
+          "title": "Non L4 Mention Count",
+          "type": "integer"
+        },
+        "evidence_span_count": {
+          "description": "Total evidence span count.",
+          "minimum": 0,
+          "title": "Evidence Span Count",
+          "type": "integer"
+        },
+        "pages_with_evidence_count": {
+          "description": "Count of pages with evidence.",
+          "minimum": 0,
+          "title": "Pages With Evidence Count",
+          "type": "integer"
+        },
+        "image_evidence_count": {
+          "description": "Evidence spans referencing images.",
+          "minimum": 0,
+          "title": "Image Evidence Count",
+          "type": "integer"
+        },
+        "table_evidence_count": {
+          "description": "Evidence spans referencing tables.",
+          "minimum": 0,
+          "title": "Table Evidence Count",
+          "type": "integer"
+        },
+        "has_page_traceability": {
+          "description": "Whether page-level traceability exists.",
+          "title": "Has Page Traceability",
+          "type": "boolean"
+        },
+        "has_visual_traceability": {
+          "description": "Whether visual evidence is referenced.",
+          "title": "Has Visual Traceability",
+          "type": "boolean"
+        },
+        "coverage_notes": {
+          "description": "Traceability notes.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Coverage Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_count",
+        "generatable_candidate_count",
+        "rejected_candidate_count",
+        "non_l4_mention_count",
+        "evidence_span_count",
+        "pages_with_evidence_count",
+        "image_evidence_count",
+        "table_evidence_count",
+        "has_page_traceability",
+        "has_visual_traceability"
+      ],
+      "title": "TraceabilitySummary",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Top-level L4 candidate detection output contract.",
+  "properties": {
+    "schema_version": {
+      "const": "l4_candidate_detection.v1",
+      "default": "l4_candidate_detection.v1",
+      "description": "L4 candidate detection schema version.",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/OutputStatus",
+      "description": "Lifecycle status of this output artifact."
+    },
+    "document_id": {
+      "description": "Stable source document identifier.",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "source_file_name": {
+      "description": "Original source file name.",
+      "title": "Source File Name",
+      "type": "string"
+    },
+    "document_role": {
+      "$ref": "#/$defs/DocumentRoleReference",
+      "description": "Document-role classification reference consumed by this contract."
+    },
+    "detected_candidates": {
+      "description": "Potential primary, supporting, reference, or compound candidates.",
+      "items": {
+        "$ref": "#/$defs/L4CandidateDetectionCandidate"
+      },
+      "title": "Detected Candidates",
+      "type": "array"
+    },
+    "rejected_candidates": {
+      "description": "Rejected candidates that should not proceed to L4 generation.",
+      "items": {
+        "$ref": "#/$defs/L4CandidateDetectionCandidate"
+      },
+      "title": "Rejected Candidates",
+      "type": "array"
+    },
+    "non_l4_mentions": {
+      "description": "Mention-only references that are not L4 candidates.",
+      "items": {
+        "$ref": "#/$defs/L4CandidateDetectionCandidate"
+      },
+      "title": "Non L4 Mentions",
+      "type": "array"
+    },
+    "global_supporting_processes": {
+      "description": "Document-level supporting references not owned by a single candidate.",
+      "items": {
+        "$ref": "#/$defs/SystemReference"
+      },
+      "title": "Global Supporting Processes",
+      "type": "array"
+    },
+    "review_flags": {
+      "description": "Result-level flags.",
+      "items": {
+        "$ref": "#/$defs/ReviewFlag"
+      },
+      "title": "Review Flags",
+      "type": "array"
+    },
+    "confidence_summary": {
+      "$ref": "#/$defs/ConfidenceScore",
+      "description": "Overall result confidence."
+    },
+    "traceability_summary": {
+      "$ref": "#/$defs/TraceabilitySummary",
+      "description": "Traceability coverage summary."
+    },
+    "metadata": {
+      "$ref": "#/$defs/L4CandidateDetectionMetadata",
+      "description": "Processed-bundle metadata."
+    }
+  },
+  "required": [
+    "status",
+    "document_id",
+    "source_file_name",
+    "document_role",
+    "confidence_summary",
+    "traceability_summary",
+    "metadata"
+  ],
+  "title": "L4CandidateDetectionResult",
+  "type": "object"
+}
